@@ -39,7 +39,7 @@
   <div class="flex items-center gap-2 mb-6 bg-white p-2 rounded-2xl border border-slate-200 shadow-sm w-full md:w-fit">
     <button id="verticalBtn-lending" onclick="switchVertical('lending')" class="flex-1 md:flex-initial flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-black tracking-wide uppercase transition shadow-sm bg-blue-600 text-white cursor-pointer active:scale-98">
       <span>💳 Lending Campaigns</span>
-      <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-800 text-white" id="lendingBadge">237 Leads</span>
+      <span class="px-2 py-0.5 rounded-full text-[10px] font-bold bg-blue-800 text-white" id="lendingBadge">253 Leads</span>
     </button>
     <button id="verticalBtn-saas" onclick="switchVertical('saas')" class="flex-1 md:flex-initial flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-black tracking-wide uppercase transition bg-slate-100 text-slate-700 hover:bg-slate-200 cursor-pointer active:scale-98">
       <span>💻 SaaS Campaigns</span>
@@ -129,14 +129,14 @@
 
         <!-- 1. Month Filter -->
         <select id="globalFilterMonth" onchange="applyGlobalFilters()" class="text-xs font-semibold bg-slate-50 border border-slate-300 text-slate-800 rounded-xl px-2.5 py-1.5 focus:outline-none focus:border-blue-500 focus:bg-white cursor-pointer shadow-2xs">
-          <option value="ALL">📅 Month: All Time (230)</option>
-          <option value="NOV">📅 Month: November 2026 (187)</option>
+          <option value="ALL">📅 Month: All Time (253)</option>
+          <option value="NOV">📅 Month: November 2026 (210)</option>
           <option value="OCT">📅 Month: October 2026 (43)</option>
         </select>
 
         <!-- 2. Product Filter -->
         <select id="globalFilterProduct" onchange="applyGlobalFilters()" class="text-xs font-semibold bg-slate-50 border border-slate-300 text-slate-800 rounded-xl px-2.5 py-1.5 focus:outline-none focus:border-blue-500 focus:bg-white cursor-pointer shadow-2xs">
-          <option value="ALL">🎯 Product: All (230)</option>
+          <option value="ALL">🎯 Product: All (253)</option>
           <option value="PID">🎯 Strict PID &gt;25Cr (185)</option>
           <option value="BL">🎯 Business Loan 10–24Cr (45)</option>
         </select>
@@ -146,7 +146,7 @@
           <button type="button" id="turnoverBucketDropdownBtn" onclick="toggleTurnoverBucketDropdown(event)" class="text-xs font-semibold bg-slate-50 border border-slate-300 text-slate-800 rounded-xl px-2.5 py-1.5 focus:outline-none focus:border-blue-500 focus:bg-white flex items-center justify-between gap-1.5 cursor-pointer shadow-2xs hover:bg-slate-100 transition">
             <span class="flex items-center gap-1">
               <span>💼 Turnover:</span>
-              <span id="turnoverBucketBtnLabel" class="font-bold text-blue-700">All Buckets (230)</span>
+              <span id="turnoverBucketBtnLabel" class="font-bold text-blue-700">All Buckets (253)</span>
             </span>
             <svg id="turnoverBucketCaret" class="w-3.5 h-3.5 text-slate-400 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </button>
@@ -191,7 +191,7 @@
 
         <!-- 4. Stage Filter -->
         <select id="globalFilterStage" onchange="applyGlobalFilters()" class="text-xs font-semibold bg-slate-50 border border-slate-300 text-slate-800 rounded-xl px-2.5 py-1.5 focus:outline-none focus:border-blue-500 focus:bg-white cursor-pointer shadow-2xs">
-          <option value="ALL">⚡ Stage: All Stages (230)</option>
+          <option value="ALL">⚡ Stage: All Stages (253)</option>
           <option value="File Login on LoS">📁 File Login on LoS</option>
           <option value="Meeting Done">🤝 Meeting Done</option>
           <option value="Meeting Scheduled">📅 Meeting Scheduled</option>
@@ -217,7 +217,7 @@
       <!-- Filter Stats & Reset -->
       <div class="flex items-center gap-2 shrink-0">
         <span id="globalFilteredCountBadge" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 shadow-2xs">
-          Showing 230 Leads
+          Showing 253 Leads
         </span>
         <button onclick="resetGlobalFilters()" class="px-3 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-red-700 hover:bg-red-50 hover:border-red-200 transition flex items-center gap-1 border border-slate-300 bg-white shadow-2xs">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
@@ -257,9 +257,9 @@
           <span class="text-[10px] font-bold text-blue-700 bg-blue-50 px-1.5 py-0.5 rounded border border-blue-200">Kylas CRM</span>
         </div>
         <div class="flex items-baseline gap-2 mt-1">
-          <div class="text-2xl font-black text-blue-600" id="kpi-leads-nov">187</div>
+          <div class="text-2xl font-black text-blue-600" id="kpi-leads-nov">210</div>
           <span class="text-[11px] font-extrabold text-blue-800 bg-blue-100 px-1.5 py-0.2 rounded" id="kpi-leads-nov-badge">Nov</span>
-          <span class="text-xs text-slate-400 font-medium" id="kpi-leads-total-wrap">/ <span id="kpi-inbound-leads">230</span> Total</span>
+          <span class="text-xs text-slate-400 font-medium" id="kpi-leads-total-wrap">/ <span id="kpi-inbound-leads">253</span> Total</span>
         </div>
         <div class="text-xs text-slate-500 mt-1.5 font-medium flex items-center justify-between">
           <span class="text-emerald-600 font-bold" id="kpi-leads-growth">+334.9% MoM</span>
@@ -2564,6 +2564,7 @@
       if (document.getElementById('kpi-delivered')) document.getElementById('kpi-delivered').innerText = kpis.delivered;
       if (document.getElementById('kpi-deliv-rate')) document.getElementById('kpi-deliv-rate').innerText = kpis.delivery_rate;
       if (document.getElementById('kpi-inbound-leads')) document.getElementById('kpi-inbound-leads').innerText = kpis.inbound_leads;
+      if (document.getElementById('lendingBadge')) document.getElementById('lendingBadge').innerText = (kpis.inbound_leads || 253) + ' Leads';
       if (document.getElementById('kpi-ms')) document.getElementById('kpi-ms').innerText = kpis.meeting_scheduled;
       if (document.getElementById('kpi-md')) document.getElementById('kpi-md').innerText = kpis.meeting_done;
       if (document.getElementById('kpi-fl')) document.getElementById('kpi-fl').innerText = kpis.file_login;
