@@ -4,11 +4,11 @@
     "total_delivered": 86562,
     "delivery_rate": 41.7,
     "total_cost": 9316.58,
-    "total_leads": 27,
+    "total_leads": 28,
     "total_demo": 1,
     "total_sale": 0,
     "total_revenue": 0.0,
-    "blended_cpl": 345.06
+    "blended_cpl": 332.73
   },
   "campaigns": [
     {
@@ -520,6 +520,18 @@
       "email": "gobbler.tikmany@gmail.com",
       "campaign": "PVT_LTD_BW_25-100Cr_allState_29thNov26",
       "date": "2026-11-29",
+      "demo_slot": "17:00 to 19:00",
+      "channel": "Email",
+      "stage": "Lead Captured"
+    },
+    {
+      "name": "Ritesh Shah",
+      "company": "K V Steel and Pipes pvt ltd",
+      "software": "Tally",
+      "phone": "9881126705",
+      "email": "accounts@kvsteel.com",
+      "campaign": "PVT_LTD_BW_25-100Cr_allState_29thNov26",
+      "date": "2026-11-30",
       "demo_slot": "17:00 to 19:00",
       "channel": "Email",
       "stage": "Lead Captured"
