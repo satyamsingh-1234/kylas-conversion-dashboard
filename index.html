@@ -2308,6 +2308,17 @@
       const tfoot = document.getElementById('turnoverMatrixTableFoot');
       if (!tbody) return;
 
+      // Dynamically update month button labels
+      const allCount = allLeadsData.length;
+      const novCount = allLeadsData.filter(l => !(l.campaign || '').toLowerCase().includes('oct')).length;
+      const octCount = allLeadsData.filter(l => (l.campaign || '').toLowerCase().includes('oct')).length;
+      const btnAll = document.getElementById('matrixBtn-ALL');
+      const btnNov = document.getElementById('matrixBtn-NOV');
+      const btnOct = document.getElementById('matrixBtn-OCT');
+      if (btnAll) btnAll.textContent = `Overall (${allCount})`;
+      if (btnNov) btnNov.textContent = `Nov 2026 (${novCount})`;
+      if (btnOct) btnOct.textContent = `Oct 2026 (${octCount})`;
+
       const m = currentMatrixMonth;
       const filteredForMatrix = allLeadsData.filter(l => {
         const camp = (l.campaign || '').toLowerCase();
