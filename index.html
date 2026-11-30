@@ -1056,36 +1056,36 @@
       <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3">
         <div class="p-3.5 rounded-xl border border-indigo-200 bg-indigo-50/50 cursor-pointer hover:shadow-sm transition" onclick="toggleTurnoverBucket('Above ₹100 Cr')">
           <div class="text-[10px] uppercase font-bold text-indigo-700">Above ₹100 Cr</div>
-          <div class="text-2xl font-black text-indigo-900 mt-1">25</div>
-          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">16.2% of Nov Leads</div>
-          <div class="text-[10px] text-purple-700 font-bold mt-1">9 MS • 4 MD</div>
+          <div class="text-2xl font-black text-indigo-900 mt-1">47</div>
+          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">22.4% of Nov Leads</div>
+          <div class="text-[10px] text-purple-700 font-bold mt-1">15 MS • 9 MD • 2 FL</div>
         </div>
 
         <div class="p-3.5 rounded-xl border border-blue-200 bg-blue-50/50 cursor-pointer hover:shadow-sm transition" onclick="toggleTurnoverBucket('₹50 Cr – ₹100 Cr')">
           <div class="text-[10px] uppercase font-bold text-blue-700">₹50 Cr – ₹100 Cr</div>
-          <div class="text-2xl font-black text-blue-900 mt-1">36</div>
-          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">23.4% of Nov Leads</div>
-          <div class="text-[10px] text-emerald-700 font-bold mt-1">11 MS • 6 MD • 1 FL</div>
+          <div class="text-2xl font-black text-blue-900 mt-1">11</div>
+          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">5.2% of Nov Leads</div>
+          <div class="text-[10px] text-emerald-700 font-bold mt-1">9 MS • 5 MD • 0 FL</div>
         </div>
 
         <div class="p-3.5 rounded-xl border border-emerald-200 bg-emerald-50/50 cursor-pointer hover:shadow-sm transition" onclick="toggleTurnoverBucket('₹25 Cr – ₹50 Cr')">
           <div class="text-[10px] uppercase font-bold text-emerald-700">₹25 Cr – ₹50 Cr</div>
-          <div class="text-2xl font-black text-emerald-900 mt-1">67</div>
-          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">43.5% (Largest Segment)</div>
-          <div class="text-[10px] text-emerald-700 font-bold mt-1">20 MS • 16 MD • 4 FL</div>
+          <div class="text-2xl font-black text-emerald-900 mt-1">93</div>
+          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">44.3% (Largest Segment)</div>
+          <div class="text-[10px] text-emerald-700 font-bold mt-1">20 MS • 13 MD • 5 FL</div>
         </div>
 
         <div class="p-3.5 rounded-xl border border-amber-200 bg-amber-50/50 cursor-pointer hover:shadow-sm transition" onclick="toggleTurnoverBucket('₹10 Cr – ₹24 Cr')">
           <div class="text-[10px] uppercase font-bold text-amber-700">₹10 Cr – ₹24 Cr (BL)</div>
-          <div class="text-2xl font-black text-amber-900 mt-1">23</div>
-          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">14.9% of Nov Leads</div>
-          <div class="text-[10px] text-amber-800 font-bold mt-1">5 MS • 2 MD • 2 FL</div>
+          <div class="text-2xl font-black text-amber-900 mt-1">53</div>
+          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">25.2% of Nov Leads</div>
+          <div class="text-[10px] text-amber-800 font-bold mt-1">12 MS • 4 MD • 3 FL</div>
         </div>
 
         <div class="p-3.5 rounded-xl border border-rose-200 bg-rose-50/50 cursor-pointer hover:shadow-sm transition" onclick="toggleTurnoverBucket('Under ₹10 Cr')">
           <div class="text-[10px] uppercase font-bold text-rose-700">Under ₹10 Cr</div>
-          <div class="text-2xl font-black text-rose-900 mt-1">3</div>
-          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">1.9% Sub-mandate</div>
+          <div class="text-2xl font-black text-rose-900 mt-1">6</div>
+          <div class="text-[11px] text-slate-600 font-semibold mt-0.5">2.9% Sub-mandate</div>
           <div class="text-[10px] text-slate-500 font-bold mt-1">2 MS • 1 MD</div>
         </div>
       </div>
@@ -2073,6 +2073,8 @@
                 document.getElementById('syncTimestamp').innerText = "Last Synced: " + data.timestamp + " (Kylas API Live)";
               }
               applyGlobalFilters();
+              renderTurnoverMatrix();
+              updateTurnoverDropdownUI();
               renderStageBoard();
               renderLeadsTable();
               renderDeepSegments();
@@ -2121,29 +2123,43 @@
     ];
 
     function getLeadTurnoverBucket(l) {
-      const b = String(l.turnover_bucket || l.bucket || '').trim();
-      if (b === 'Above ₹100 Cr' || b === '₹50 Cr – ₹100 Cr' || b === '₹25 Cr – ₹50 Cr' || b === '₹10 Cr – ₹24 Cr' || b === 'Under ₹10 Cr') {
-        return b;
-      }
-      if (b.includes('Above') || b.includes('100')) return 'Above ₹100 Cr';
-      if (b.includes('50') && b.includes('100')) return '₹50 Cr – ₹100 Cr';
-      if (b.includes('25') && (b.includes('50') || b.includes('100'))) return '₹25 Cr – ₹50 Cr';
-      if (b.includes('10') || (b.includes('5') && b.includes('25'))) return '₹10 Cr – ₹24 Cr';
-      if (b.includes('Under') || b.includes('Below') || b.includes('5')) return 'Under ₹10 Cr';
+      let b = String(l.turnover_bucket || l.bucket || '').trim();
+      b = b.replace(/[\u2013\u2014-]/g, '–');
+      
+      if (b === 'Above ₹100 Cr' || b === '>100 Cr' || b === '>₹100 Cr') return 'Above ₹100 Cr';
+      if (b === '₹50 Cr – ₹100 Cr' || b === '50 – 100 Cr' || b === '50Cr – 100Cr') return '₹50 Cr – ₹100 Cr';
+      if (b === '₹25 Cr – ₹50 Cr' || b === '25 – 50 Cr' || b === '25Cr – 50Cr') return '₹25 Cr – ₹50 Cr';
+      if (b === '₹10 Cr – ₹24 Cr' || b === '10 – 24 Cr' || b === '10Cr – 24Cr') return '₹10 Cr – ₹24 Cr';
+      if (b === 'Under ₹10 Cr' || b === '<10 Cr' || b === '<₹10 Cr') return 'Under ₹10 Cr';
 
-      const t = String(l.turnover || '').trim();
+      const t = String(l.turnover || '').trim().replace(/[\u2013\u2014-]/g, '–');
       const camp = String(l.campaign || '').toLowerCase();
-      if (t === 'Above ₹100 Cr' || t.startsWith('Above 100')) return 'Above ₹100 Cr';
-      if (t.includes('25') && t.includes('100')) {
-        if (camp.includes('50cr') || camp.includes('500 cr')) return '₹50 Cr – ₹100 Cr';
-        return '₹25 Cr – ₹50 Cr';
+      const notes = String(l.notes || '').toLowerCase();
+
+      if (b.includes('Above') || t.includes('Above 100') || t === 'Above ₹100 Cr') return 'Above ₹100 Cr';
+      if (b.includes('50') && b.includes('100')) return '₹50 Cr – ₹100 Cr';
+      if (camp.includes('50cr_500') || camp.includes('500 cr') || camp.includes('500cr') || camp.includes('treeds') || camp.includes('treds')) {
+        return '₹50 Cr – ₹100 Cr';
       }
-      if ((t.includes('5') && t.includes('25')) || camp.includes('bl_') || camp.includes('10cr')) {
-        return '₹10 Cr – ₹24 Cr';
-      }
-      if (t.toLowerCase().includes('below') || t.toLowerCase().includes('under') || t.includes('1 – 5')) {
+
+      const mNum = (t + ' ' + notes).match(/(\d+(?:\.\d+)?)\s*(?:cr|crore)/i);
+      if (mNum) {
+        const val = parseFloat(mNum[1]);
+        if (val >= 100) return 'Above ₹100 Cr';
+        if (val >= 50) return '₹50 Cr – ₹100 Cr';
+        if (val >= 25) return '₹25 Cr – ₹50 Cr';
+        if (val >= 10) return '₹10 Cr – ₹24 Cr';
         return 'Under ₹10 Cr';
       }
+
+      if (camp.includes('bl_') || camp.includes('10cr') || l.product === 'BL (10-24 Cr)' || (!l.is_pid && camp.includes('workable')) || t.includes('5 – 25 Cr') || t.includes('10 – 24')) {
+        return '₹10 Cr – ₹24 Cr';
+      }
+
+      if (t.toLowerCase().includes('below') || t.toLowerCase().includes('under') || t.includes('1 – 5') || t.includes('<10')) {
+        return 'Under ₹10 Cr';
+      }
+
       return '₹25 Cr – ₹50 Cr';
     }
 
@@ -2901,6 +2917,8 @@
 
       document.getElementById('tabLeadsCountBadge').innerText = allLeadsData.length;
       renderLeadsTable();
+      renderTurnoverMatrix();
+      updateTurnoverDropdownUI();
       renderStageBoard();
       showToast("✅ Lead added and synced to Kylas CRM pipeline!");
     }
@@ -3879,6 +3897,8 @@ function renderLeadsTable(leadList = null) {
 
     // Initial load & Start background polling (Every 10 seconds)
     document.addEventListener('DOMContentLoaded', () => {
+      renderTurnoverMatrix();
+      updateTurnoverDropdownUI();
       renderStageBoard();
       renderDeepSegments();
       renderLeadsTable();
