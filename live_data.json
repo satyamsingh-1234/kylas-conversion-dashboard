@@ -1,6 +1,6 @@
 {
-  "timestamp": "01-Dec-2026 01:19:06 PM",
-  "updated_at_iso": "2026-12-01T13:19:06.592349+05:30",
+  "timestamp": "01-Dec-2026 01:34:05 PM",
+  "updated_at_iso": "2026-12-01T13:34:05.772852+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "706,049",
@@ -9,15 +9,15 @@
     "inbound_leads": 237,
     "ms": 74,
     "md": 47,
-    "fl": 12,
+    "fl": 14,
     "meeting_scheduled": 74,
     "meeting_done": 47,
-    "file_login": 12,
+    "file_login": 14,
     "total_spend": "₹63,073",
     "total_cost": 63073,
     "cpl": "₹266",
     "cost_ms": "₹852",
-    "cost_fl": "₹5256",
+    "cost_fl": "₹4505",
     "kylas_stages": {
       "In Discussion (Lending)": 20,
       "Not Interested": 56,
@@ -51,11 +51,11 @@
       "leads": 194,
       "ms": 56,
       "md": 36,
-      "fl": 10,
+      "fl": 12,
       "cost": 54416,
       "cpl": 280,
       "deliv_rate": 61.3,
-      "cost_fl": 5442
+      "cost_fl": 4535
     },
     "oct": {
       "sent": 88614,
@@ -72,7 +72,7 @@
     "growth": {
       "leads": "+351.2%",
       "ms": "+211.1%",
-      "fl": "+400.0%",
+      "fl": "+500.0%",
       "deliv": "+682.7%"
     },
     "channel_stats": {
@@ -81,13 +81,13 @@
           "leads": 140,
           "ms": 45,
           "md": 31,
-          "fl": 9
+          "fl": 10
         },
         "SMS": {
           "leads": 54,
           "ms": 11,
           "md": 5,
-          "fl": 1
+          "fl": 2
         },
         "WHATSAPP": {
           "leads": 0,
@@ -101,13 +101,13 @@
           "leads": 150,
           "ms": 48,
           "md": 33,
-          "fl": 9
+          "fl": 10
         },
         "SMS": {
           "leads": 87,
           "ms": 26,
           "md": 14,
-          "fl": 3
+          "fl": 4
         },
         "WHATSAPP": {
           "leads": 0,
@@ -123,7 +123,7 @@
         "leads": 35,
         "ms": 12,
         "md": 10,
-        "fl": 2,
+        "fl": 3,
         "channel": "EMAIL",
         "date": "12th Nov",
         "msg_num": "Message 1",
@@ -235,7 +235,7 @@
         "leads": 12,
         "ms": 3,
         "md": 3,
-        "fl": 1,
+        "fl": 2,
         "channel": "SMS",
         "date": "10th Nov",
         "msg_num": "Message 2",
@@ -1085,7 +1085,7 @@
       "leads": 12,
       "ms": 3,
       "md": 3,
-      "fl": 1,
+      "fl": 2,
       "completed": "Yes",
       "campaign_live": "Yes",
       "raw_columns": {
@@ -1179,7 +1179,7 @@
       "leads": 35,
       "ms": 12,
       "md": 10,
-      "fl": 2,
+      "fl": 3,
       "completed": "Yes",
       "campaign_live": "Yes",
       "raw_columns": {
@@ -3409,7 +3409,7 @@
         "leads": 12,
         "ms": 3,
         "md": 3,
-        "fl": 1,
+        "fl": 2,
         "completed": "Yes",
         "campaign_live": "Yes",
         "raw_columns": {
@@ -3552,7 +3552,7 @@
         "leads": 35,
         "ms": 12,
         "md": 10,
-        "fl": 2,
+        "fl": 3,
         "completed": "Yes",
         "campaign_live": "Yes",
         "raw_columns": {
@@ -7354,13 +7354,13 @@
       "stage": "Meeting Done",
       "meet_time": "2026-11-21 12:00:00",
       "meet_done": "2026-11-20 17:00:00",
-      "file_login": "",
+      "file_login": "2026-11-28 00:00:00",
       "ms": true,
       "md": true,
-      "fl": false,
+      "fl": true,
       "is_ms_nov": true,
       "is_md_nov": true,
-      "is_fl_nov": false,
+      "is_fl_nov": true,
       "notes": "ring&nbsp; RING As discuss with bhavik shah for pid cx business agro commodities trading last year bto-50cr above cx interested for meeting saturday 12pm as per gst loaction.......... roi pitch 1.1to 1.25% m"
     },
     {
@@ -8890,13 +8890,13 @@
       "stage": "File Login on LoS Pending",
       "meet_time": "2026-11-17 12:00:00",
       "meet_done": "2026-11-17 17:30:00",
-      "file_login": "",
+      "file_login": "2026-12-26 00:00:00",
       "ms": true,
       "md": true,
-      "fl": false,
+      "fl": true,
       "is_ms_nov": true,
       "is_md_nov": true,
-      "is_fl_nov": false,
+      "is_fl_nov": true,
       "notes": "Discuss with owner client said he is Manufeture of Jeans turnover 108 cr roi pf inform as per policy ready to meet tomorrow 12 pm location or gst no will share on what's up"
     },
     {
