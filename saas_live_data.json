@@ -1,15 +1,15 @@
 {
-  "updated_at": "30-Nov-2026 10:53 AM IST",
+  "updated_at": "01-Dec-2026 11:05 AM IST",
   "summary": {
-    "total_sent": 207737,
+    "total_sent": 236614,
     "total_delivered": 100858,
-    "delivery_rate": 48.6,
+    "delivery_rate": 42.6,
     "total_cost": 12533.175,
-    "total_leads": 28,
-    "total_demo": 14,
+    "total_leads": 32,
+    "total_demo": 15,
     "total_sale": 0,
     "total_revenue": 0.0,
-    "blended_cpl": 447.61
+    "blended_cpl": 391.66
   },
   "campaigns": [
     {
@@ -314,11 +314,11 @@
       "sent": 23059,
       "delivered": 23056,
       "cost": 2305.6,
-      "leads": 1,
+      "leads": 2,
       "demo_done": 0,
       "sale": 0,
       "revenue": 0.0,
-      "cpl": 2305.6,
+      "cpl": 1152.8,
       "raw_columns": {
         "Date": "27-11-26",
         "Mode": "localhost",
@@ -334,7 +334,7 @@
         "Delivered": "23056",
         "SMS Template Used": "",
         "Cost ": "2305.6",
-        "Leads": "1",
+        "Leads": "2",
         "Demo Done": "0",
         "Sale": "0",
         "Revenue": "0"
@@ -396,11 +396,11 @@
       "sent": 31735,
       "delivered": 14296,
       "cost": 3216.6,
-      "leads": 2,
+      "leads": 3,
       "demo_done": 0,
       "sale": 0,
       "revenue": 0.0,
-      "cpl": 1608.3,
+      "cpl": 1072.2,
       "raw_columns": {
         "Date": "29-11-26",
         "Mode": "Cibis",
@@ -416,7 +416,7 @@
         "Delivered": "14296",
         "SMS Template Used": "3",
         "Cost ": "3216.6",
-        "Leads": "2",
+        "Leads": "3",
         "Demo Done": "0",
         "Sale": "0",
         "Revenue": "0"
@@ -424,10 +424,51 @@
     },
     {
       "row_id": 14,
+      "date": "30-11-26",
+      "mode": "Cibis",
+      "channel": "SMS",
+      "status_live": "No",
+      "followup_day": "Message2",
+      "template_name": "Prop_Partner_25_100_SMS1",
+      "campaign": "Prop_Partener_25_100_allStates_30thNov26",
+      "segment": "AllSates_Prop_Partner_BW_25_100Cr",
+      "filtered_audience": "All Sates with Partner and Properitorship between 25-100Cr",
+      "message_text": "Dear {#alp#},\n\nAre you currently using Tally or BUSY for your business accounting?Don't replace your accounting software. Make it more powerful with CredFlow AI Accountant.\n\nClick Here to Book Demo\n{#urg#} -Team CredFlow",
+      "sent": 28877,
+      "delivered": 0,
+      "cost": 0.0,
+      "leads": 3,
+      "demo_done": 0,
+      "sale": 0,
+      "revenue": 0.0,
+      "cpl": 0.0,
+      "raw_columns": {
+        "Date": "30-11-26",
+        "Mode": "Cibis",
+        "Channel": "SMS",
+        "Campaign Status Live": "No",
+        "FollowUp day": "Message2",
+        "Template Name": "Prop_Partner_25_100_SMS1",
+        "Campaign": "Prop_Partener_25_100_allStates_30thNov26",
+        "Segment": "AllSates_Prop_Partner_BW_25_100Cr",
+        "Filtered Data": "All Sates with Partner and Properitorship between 25-100Cr",
+        "Template": "Dear {#alp#},\n\nAre you currently using Tally or BUSY for your business accounting?Don't replace your accounting software. Make it more powerful with CredFlow AI Accountant.\n\nClick Here to Book Demo\n{#urg#} -Team CredFlow",
+        "Total Data Sent": "28877",
+        "Delivered": "",
+        "SMS Template Used": "1",
+        "Cost ": "",
+        "Leads": "3",
+        "Demo Done": "0",
+        "Sale": "0",
+        "Revenue": "0"
+      }
+    },
+    {
+      "row_id": 16,
       "date": "1-12-26",
       "mode": "Cibis",
       "channel": "SMS",
-      "status_live": "",
+      "status_live": "No",
       "followup_day": "Message2",
       "template_name": "CP_CounterParty_SMS1",
       "campaign": "CP_CounterParty_29thNov26",
@@ -446,7 +487,7 @@
         "Date": "1-12-26",
         "Mode": "Cibis",
         "Channel": "SMS",
-        "Campaign Status Live": "",
+        "Campaign Status Live": "No",
         "FollowUp day": "Message2",
         "Template Name": "CP_CounterParty_SMS1",
         "Campaign": "CP_CounterParty_29thNov26",
@@ -479,7 +520,7 @@
       "source": "Historical Sheet",
       "kylas_id": "54377398",
       "stage": "Demo Scheduled",
-      "notes": "busy...call back later he wants to see our latest version features and call back later",
+      "notes": "busy...call back later he wants to see our latest version features and call back later..",
       "demo_date": ""
     },
     {
@@ -513,7 +554,7 @@
       "source": "Historical Sheet",
       "kylas_id": "54314548",
       "stage": "Demo Scheduled",
-      "notes": "call cut",
+      "notes": "CALL CUT",
       "demo_date": ""
     },
     {
@@ -530,7 +571,7 @@
       "source": "Historical Sheet",
       "kylas_id": "55076915",
       "stage": "Demo Completed",
-      "notes": "not connected",
+      "notes": "not required now",
       "demo_date": "2025-03-28T07:21:00.000Z"
     },
     {
@@ -598,7 +639,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "55083876",
       "stage": "Demo Completed",
-      "notes": "KL SUBH 10 KE BAD KRNA//netweok issue bht hai  said mam m btata hu wp p con hia= wp p conn h",
+      "notes": "KL SUBH 10 KE BAD KRNA//netweok issue bht hai  said mam m btata hu wp p con hia= wp p conn h---abhi need ni h mam",
       "demo_date": "2025-11-17T10:59:00.000Z"
     },
     {
@@ -615,7 +656,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "55440908",
       "stage": "In Discussion",
-      "notes": "will take demo tomorrow...call NA,",
+      "notes": "will take demo tomorrow...call NA,.",
       "demo_date": ""
     },
     {
@@ -632,7 +673,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57599569",
       "stage": "In Discussion",
-      "notes": "call back demo thursday",
+      "notes": "call not answering",
       "demo_date": ""
     },
     {
@@ -683,7 +724,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57602562",
       "stage": "Demo Scheduled",
-      "notes": "said to call on monday",
+      "notes": "VOICEMAIL",
       "demo_date": ""
     },
     {
@@ -734,7 +775,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57597824",
       "stage": "Demo Scheduled",
-      "notes": "tally on cloud//cx interested in phn acc//will call back on his own tomo morning",
+      "notes": "tally on cloud//cx interested in phn acc//will call back on his own//not ans",
       "demo_date": ""
     },
     {
@@ -751,7 +792,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57597823",
       "stage": "Demo Scheduled",
-      "notes": "Demo scheduled for Tomorrow at 6pm ,, not connected same",
+      "notes": "Demo scheduled for Tomorrow at 6pm ,, not connected same ,,, repeat",
       "demo_date": ""
     },
     {
@@ -785,7 +826,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "55835775",
       "stage": "In Discussion",
-      "notes": "nc",
+      "notes": "ringing",
       "demo_date": ""
     },
     {
@@ -819,7 +860,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57694867",
       "stage": "In Discussion",
-      "notes": "CALL CUT",
+      "notes": "na",
       "demo_date": ""
     },
     {
@@ -853,7 +894,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "55638504",
       "stage": "Demo Scheduled",
-      "notes": "ringing // DNP wA dropped,",
+      "notes": "nc",
       "demo_date": "2026-09-23T18:23:00.000Z"
     },
     {
@@ -870,7 +911,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57634667",
       "stage": "Demo Completed",
-      "notes": "demo done // said call @ monday for activation // want for another software also..// na",
+      "notes": "said need for another software",
       "demo_date": "2026-11-27T13:00:00.000Z"
     },
     {
@@ -887,7 +928,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57654908",
       "stage": "Demo Scheduled",
-      "notes": "call back ,5:30, HE IS ALREDAY USING DEMO FROM ANOTHER NO .",
+      "notes": "call back ,5:30, HE IS ALREDAY USING DEMO FROM ANOTHER NO ., voice mail",
       "demo_date": ""
     },
     {
@@ -904,7 +945,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57694867",
       "stage": "In Discussion",
-      "notes": "CALL CUT",
+      "notes": "na",
       "demo_date": ""
     },
     {
@@ -921,7 +962,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57699324",
       "stage": "In Discussion",
-      "notes": "cx said that hw want the data on local server , not in aws",
+      "notes": "cx said that hw want the data on local server , not in aws\nnot interested",
       "demo_date": ""
     },
     {
@@ -937,6 +978,74 @@
       "channel": "SMS",
       "source": "Live Link Tracker",
       "kylas_id": "57735344",
+      "stage": "In Discussion",
+      "notes": "looking for reminder feature, ask to call back in 1 hour for demo, NA",
+      "demo_date": ""
+    },
+    {
+      "name": "chandani",
+      "company": "bhawani electrical works",
+      "software": "Tally",
+      "phone": "9310902247",
+      "email": "accounts@bhawanielectrical.com",
+      "campaign": "CP_CounterParty_27thNov26",
+      "template": "CP_CounterParty_Email1",
+      "date": "2026-11-30",
+      "demo_slot": "14:00 to 16:00",
+      "channel": "Email",
+      "source": "Live Link Tracker",
+      "kylas_id": "55556129",
+      "stage": "Demo Completed",
+      "notes": "call tom",
+      "demo_date": "2024-07-24T11:00:00.000Z"
+    },
+    {
+      "name": "Shikha Kejriwal",
+      "company": "Sutra Enterprise",
+      "software": "Tally",
+      "phone": "9825677178",
+      "email": "shikha@sutraenterprise.com",
+      "campaign": "Prop_Partener_25_100_allStates_30thNov26",
+      "template": "Prop_Partner_25_100_SMS1",
+      "date": "2026-11-30",
+      "demo_slot": "14:00 to 16:00",
+      "channel": "SMS",
+      "source": "Live Link Tracker",
+      "kylas_id": "55580629",
+      "stage": "In Discussion",
+      "notes": "ni",
+      "demo_date": ""
+    },
+    {
+      "name": "Girdhari Lal Goenka",
+      "company": "Imperial knitters",
+      "software": "Tally",
+      "phone": "9364157744",
+      "email": "imperialknitters@gmail.com",
+      "campaign": "Prop_Partener_25_100_allStates_30thNov26",
+      "template": "Prop_Partner_25_100_SMS1",
+      "date": "2026-11-30",
+      "demo_slot": "10:00 to 12:00",
+      "channel": "SMS",
+      "source": "Live Link Tracker",
+      "kylas_id": "57764329",
+      "stage": "In Discussion",
+      "notes": "ringing",
+      "demo_date": ""
+    },
+    {
+      "name": "Mahavir Sheth",
+      "company": "ELECTROMARK Technologies",
+      "software": "Busy",
+      "phone": "9820093325",
+      "email": "mahavir@electromarkindia.com",
+      "campaign": "Prop_Partener_25_100_allStates_30thNov26",
+      "template": "Prop_Partner_25_100_SMS1",
+      "date": "2026-11-30",
+      "demo_slot": "10:00 to 12:00",
+      "channel": "SMS",
+      "source": "Live Link Tracker",
+      "kylas_id": "",
       "stage": "Lead Captured",
       "notes": "",
       "demo_date": ""
