@@ -1,6 +1,6 @@
 {
-  "timestamp": "01-Dec-2026 06:04:13 PM",
-  "updated_at_iso": "2026-12-01T18:04:13.754287+05:30",
+  "timestamp": "01-Dec-2026 06:19:06 PM",
+  "updated_at_iso": "2026-12-01T18:19:06.328602+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "706,049",
@@ -22,8 +22,8 @@
       "In Discussion (Lending)": 20,
       "Not Interested": 56,
       "Meeting Scheduled": 32,
-      "Not Connected (New Lead Lending)": 57,
-      "Disqualified": 28,
+      "Not Connected (New Lead Lending)": 56,
+      "Disqualified": 29,
       "Meeting Done": 28,
       "Interested to Meet": 1,
       "New Lead Lending": 4,
@@ -6751,7 +6751,7 @@
       "campaign": "LSQ_BL_10Cr_24Cr_Workable_23rdNov26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -6761,7 +6761,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Call back tom at 11:00 Am ... regard loan , limit previously running company in prop.firm and it converted into pvt.ltd in december 2025 nob- manufacturing or processing unit in manesar and daal ,aata etc. let me discuss with lokesh sir and confirm tomorrow whether we can process or not DISCUSSED WITH LOKESH SIR WE CAN NOT PROCESS   AS PER CURRENT ROFILE"
+      "notes": "Call back tom at 11:00 Am ... regard loan , limit previously running company in prop.firm and it converted into pvt.ltd in december 2025 nob- manufacturing or processing unit in manesar and daal ,aata etc. let me discuss with lokesh sir and confirm tomorrow whether we can process or not DISCUSSED WITH LOKESH SIR WE CAN NOT PROCESS   AS PER CURRENT ROFILE business vintage issue"
     },
     {
       "lead_id": "57434746",
