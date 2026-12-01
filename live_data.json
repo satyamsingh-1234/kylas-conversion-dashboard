@@ -1,6 +1,6 @@
 {
-  "timestamp": "30-Nov-2026 07:04:06 PM",
-  "updated_at_iso": "2026-11-30T19:04:06.766164+05:30",
+  "timestamp": "01-Dec-2026 10:19:05 AM",
+  "updated_at_iso": "2026-12-01T10:19:05.723452+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "706,049",
@@ -21,10 +21,10 @@
     "kylas_stages": {
       "In Discussion (Lending)": 20,
       "Not Interested": 56,
-      "Meeting Scheduled": 34,
+      "Meeting Scheduled": 32,
       "Not Connected (New Lead Lending)": 57,
       "Disqualified": 28,
-      "Meeting Done": 26,
+      "Meeting Done": 28,
       "Interested to Meet": 1,
       "New Lead Lending": 4,
       "File Login on LoS": 4,
@@ -8258,12 +8258,12 @@
       "phone": "9840188608",
       "company": "AIRSEA FORWARDERS INDIA PVT. LTD",
       "turnover": "₹25 – 100 Cr",
-      "turnover_bucket": "₹50 Cr – ₹100 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
       "campaign": "LSQ_Final_Workable_25Cr_16thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-11-28 16:01:00",
       "meet_done": "",
       "file_login": "",
@@ -8273,7 +8273,7 @@
       "is_ms_nov": true,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ringing RINGING Discussed with Managing Director last year turnover-52 cr current year projection-75 cr NOB-SERVICE INDUSTRY NOTES:  Direct call- Done A Conference call with srinivas to understand the business profile pitched for PID 15.5-15% DOD ROI-16% Cx is interested for in person meeting on monday as per the given address on call and srinivas coordinate accordingly"
+      "notes": "director is interested in PID product. he has agreed to share the docs"
     },
     {
       "lead_id": "57469710",
@@ -9007,7 +9007,7 @@
       "campaign": "LSQ_Mumbai_25Cr_13thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-11-27 03:00:00",
       "meet_done": "",
       "file_login": "",
