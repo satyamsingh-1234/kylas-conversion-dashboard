@@ -1,6 +1,6 @@
 {
-  "timestamp": "01-Dec-2026 11:04:05 AM",
-  "updated_at_iso": "2026-12-01T11:04:05.871867+05:30",
+  "timestamp": "01-Dec-2026 11:04:54 AM",
+  "updated_at_iso": "2026-12-01T11:04:54.674993+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "706,049",
@@ -1200,11 +1200,11 @@
         "Cost": "2850",
         "Leads": "35",
         "MS": "12",
-        "MD": "7",
+        "MD": "10",
         "FL": "2",
         "PID Campaign Name": "LSQ_Final_Workable_25Cr_12thNov",
         "MS %": "34.3%",
-        "MD % (of MS)": "58.3%",
+        "MD % (of MS)": "83.3%",
         "FL % (of Leads)": "5.7%"
       }
     },
@@ -1435,11 +1435,11 @@
         "Cost": "4413",
         "Leads": "20",
         "MS": "10",
-        "MD": "6",
+        "MD": "7",
         "FL": "3",
         "PID Campaign Name": "LSQ_Final_Workable_25Cr_16thNov",
         "MS %": "50.0%",
-        "MD % (of MS)": "60.0%",
+        "MD % (of MS)": "70.0%",
         "FL % (of Leads)": "15.0%",
         "Extra_Col_24": "on Kylas Number of leads is less because duplicates leads are there"
       }
@@ -1766,11 +1766,11 @@
         "Cost": "499",
         "Leads": "8",
         "MS": "3",
-        "MD": "0",
+        "MD": "1",
         "FL": "0",
         "PID Campaign Name": "LSQ_Final_Workable_25Cr_24thNov",
         "MS %": "37.5%",
-        "MD % (of MS)": "0.0%",
+        "MD % (of MS)": "33.3%",
         "FL % (of Leads)": "0.0%"
       }
     },
@@ -3573,11 +3573,11 @@
           "Cost": "2850",
           "Leads": "35",
           "MS": "12",
-          "MD": "7",
+          "MD": "10",
           "FL": "2",
           "PID Campaign Name": "LSQ_Final_Workable_25Cr_12thNov",
           "MS %": "34.3%",
-          "MD % (of MS)": "58.3%",
+          "MD % (of MS)": "83.3%",
           "FL % (of Leads)": "5.7%"
         }
       },
@@ -3620,11 +3620,11 @@
           "Cost": "4413",
           "Leads": "20",
           "MS": "10",
-          "MD": "6",
+          "MD": "7",
           "FL": "3",
           "PID Campaign Name": "LSQ_Final_Workable_25Cr_16thNov",
           "MS %": "50.0%",
-          "MD % (of MS)": "60.0%",
+          "MD % (of MS)": "70.0%",
           "FL % (of Leads)": "15.0%",
           "Extra_Col_24": "on Kylas Number of leads is less because duplicates leads are there"
         }
@@ -3715,11 +3715,11 @@
           "Cost": "499",
           "Leads": "8",
           "MS": "3",
-          "MD": "0",
+          "MD": "1",
           "FL": "0",
           "PID Campaign Name": "LSQ_Final_Workable_25Cr_24thNov",
           "MS %": "37.5%",
-          "MD % (of MS)": "0.0%",
+          "MD % (of MS)": "33.3%",
           "FL % (of Leads)": "0.0%"
         }
       }
