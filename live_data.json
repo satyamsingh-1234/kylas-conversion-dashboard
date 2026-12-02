@@ -1,12 +1,12 @@
 {
-  "timestamp": "02-Dec-2026 01:27:00 PM",
-  "updated_at_iso": "2026-12-02T13:27:00.572382+05:30",
+  "timestamp": "02-Dec-2026 01:34:06 PM",
+  "updated_at_iso": "2026-12-02T13:34:06.212176+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "706,049",
     "delivered": "426,629",
     "delivery_rate": "60.4%",
-    "inbound_leads": 237,
+    "inbound_leads": 238,
     "ms": 74,
     "md": 47,
     "fl": 14,
@@ -15,7 +15,7 @@
     "file_login": 14,
     "total_spend": "₹63,073",
     "total_cost": 63073,
-    "cpl": "₹266",
+    "cpl": "₹265",
     "cost_ms": "₹852",
     "cost_fl": "₹4505",
     "kylas_stages": {
@@ -26,7 +26,7 @@
       "Disqualified": 30,
       "Meeting Done": 29,
       "Interested to Meet": 1,
-      "New Lead Lending": 4,
+      "New Lead Lending": 5,
       "File Login on LoS": 4,
       "Interested for KYC": 2,
       "Closed Lost": 1,
@@ -35,10 +35,10 @@
       "Future Lead": 2
     },
     "pid_vs_bl": {
-      "pid": 192,
+      "pid": 193,
       "bl": 45,
-      "new_lead_total": 4,
-      "new_lead_pid": 2,
+      "new_lead_total": 5,
+      "new_lead_pid": 3,
       "new_lead_bl": 2
     }
   },
@@ -60,17 +60,17 @@
     "oct": {
       "sent": 88614,
       "deliv": 48332,
-      "leads": 43,
+      "leads": 44,
       "ms": 18,
       "md": 11,
       "fl": 2,
       "cost": 8657,
-      "cpl": 201,
+      "cpl": 197,
       "deliv_rate": 54.5,
       "cost_fl": 4328
     },
     "growth": {
-      "leads": "+351.2%",
+      "leads": "+340.9%",
       "ms": "+211.1%",
       "fl": "+500.0%",
       "deliv": "+682.7%"
@@ -104,7 +104,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 87,
+          "leads": 88,
           "ms": 26,
           "md": 14,
           "fl": 4
@@ -10554,6 +10554,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "not interested"
+    },
+    {
+      "lead_id": "57815884",
+      "lsq_id": "",
+      "name": "Shivam .",
+      "phone": "—",
+      "company": "ABC",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "test",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
     }
   ]
 }
