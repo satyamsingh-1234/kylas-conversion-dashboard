@@ -1,33 +1,33 @@
 {
-  "timestamp": "02-Dec-2026 03:32:24 PM",
-  "updated_at_iso": "2026-12-02T15:32:24.129977+05:30",
+  "timestamp": "02-Dec-2026 03:35:00 PM",
+  "updated_at_iso": "2026-12-02T15:35:00.019930+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "658,722",
     "delivered": "425,550",
     "delivery_rate": "64.6%",
-    "inbound_leads": 252,
-    "ms": 75,
-    "md": 48,
-    "fl": 14,
-    "meeting_scheduled": 75,
-    "meeting_done": 48,
-    "file_login": 14,
+    "inbound_leads": 254,
+    "ms": 76,
+    "md": 49,
+    "fl": 15,
+    "meeting_scheduled": 76,
+    "meeting_done": 49,
+    "file_login": 15,
     "total_spend": "₹56,420",
     "total_cost": 56420,
-    "cpl": "₹224",
-    "cost_ms": "₹752",
-    "cost_fl": "₹4030",
+    "cpl": "₹222",
+    "cost_ms": "₹742",
+    "cost_fl": "₹3761",
     "kylas_stages": {
       "In Discussion (Lending)": 21,
       "Not Interested": 57,
       "Meeting Scheduled": 31,
-      "Not Connected (New Lead Lending)": 63,
+      "Not Connected (New Lead Lending)": 64,
       "Disqualified": 32,
       "Meeting Done": 30,
       "Interested to Meet": 1,
       "New Lead Lending": 5,
-      "File Login on LoS": 4,
+      "File Login on LoS": 5,
       "Interested for KYC": 3,
       "Closed Lost": 1,
       "Interested Followup": 1,
@@ -35,7 +35,7 @@
       "Future Lead": 2
     },
     "pid_vs_bl": {
-      "pid": 207,
+      "pid": 209,
       "bl": 45,
       "new_lead_total": 5,
       "new_lead_pid": 3,
@@ -48,14 +48,14 @@
     "nov": {
       "sent": 570108,
       "deliv": 377218,
-      "leads": 209,
-      "ms": 57,
-      "md": 37,
-      "fl": 12,
+      "leads": 211,
+      "ms": 58,
+      "md": 38,
+      "fl": 13,
       "cost": 47763,
-      "cpl": 229,
+      "cpl": 226,
       "deliv_rate": 66.2,
-      "cost_fl": 3980
+      "cost_fl": 3674
     },
     "oct": {
       "sent": 88614,
@@ -70,9 +70,9 @@
       "cost_fl": 4328
     },
     "growth": {
-      "leads": "+386.0%",
-      "ms": "+216.7%",
-      "fl": "+500.0%",
+      "leads": "+390.7%",
+      "ms": "+222.2%",
+      "fl": "+550.0%",
       "deliv": "+680.5%"
     },
     "channel_stats": {
@@ -84,10 +84,10 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 69,
-          "ms": 12,
-          "md": 6,
-          "fl": 2
+          "leads": 71,
+          "ms": 13,
+          "md": 7,
+          "fl": 3
         },
         "WHATSAPP": {
           "leads": 0,
@@ -104,10 +104,10 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 102,
-          "ms": 27,
-          "md": 15,
-          "fl": 4
+          "leads": 104,
+          "ms": 28,
+          "md": 16,
+          "fl": 5
         },
         "WHATSAPP": {
           "leads": 0,
@@ -152,10 +152,10 @@
       },
       {
         "camp_name": "PID_Industry_DB_27thNov26",
-        "leads": 21,
-        "ms": 1,
-        "md": 1,
-        "fl": 0,
+        "leads": 23,
+        "ms": 2,
+        "md": 2,
+        "fl": 1,
         "channel": "SMS",
         "date": "27th Nov",
         "msg_num": "Message 3",
@@ -2165,10 +2165,10 @@
       "sent": 1154,
       "delivered": 0,
       "cost": 0.0,
-      "leads": 21,
-      "ms": 1,
-      "md": 1,
-      "fl": 0,
+      "leads": 23,
+      "ms": 2,
+      "md": 2,
+      "fl": 1,
       "completed": "Yes",
       "campaign_live": "Yes",
       "raw_columns": {
@@ -2187,14 +2187,14 @@
         "Delivered": "",
         "SMS Templated Used": "",
         "Cost": "0",
-        "Leads": "21",
-        "MS": "1",
-        "MD": "1",
-        "FL": "0",
+        "Leads": "23",
+        "MS": "2",
+        "MD": "2",
+        "FL": "1",
         "PID Campaign Name": "PID_Industry_DB_27thNov26",
-        "MS %": "0.04761904762",
+        "MS %": "0.08695652174",
         "MD % (of MS)": "1",
-        "FL % (of Leads)": "0"
+        "FL % (of Leads)": "0.04347826087"
       }
     },
     {
@@ -3790,10 +3790,10 @@
         "sent": 1154,
         "delivered": 0,
         "cost": 0.0,
-        "leads": 21,
-        "ms": 1,
-        "md": 1,
-        "fl": 0,
+        "leads": 23,
+        "ms": 2,
+        "md": 2,
+        "fl": 1,
         "completed": "Yes",
         "campaign_live": "Yes",
         "raw_columns": {
@@ -3812,14 +3812,14 @@
           "Delivered": "",
           "SMS Templated Used": "",
           "Cost": "0",
-          "Leads": "21",
-          "MS": "1",
-          "MD": "1",
-          "FL": "0",
+          "Leads": "23",
+          "MS": "2",
+          "MD": "2",
+          "FL": "1",
           "PID Campaign Name": "PID_Industry_DB_27thNov26",
-          "MS %": "0.04761904762",
+          "MS %": "0.08695652174",
           "MD % (of MS)": "1",
-          "FL % (of Leads)": "0"
+          "FL % (of Leads)": "0.04347826087"
         }
       }
     ],
@@ -9536,6 +9536,30 @@
       "notes": "Meeting done . customer will share docs"
     },
     {
+      "lead_id": "56388628",
+      "lsq_id": "290030",
+      "name": "Chandra Shekar Devatha",
+      "phone": "—",
+      "company": "Lakshmi venkateswara traders",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Industry_DB_27thNov26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "File Login on LoS",
+      "meet_time": "2026-03-31 12:00:00",
+      "meet_done": "2026-03-31 00:00:00",
+      "file_login": "2026-04-02 00:00:00",
+      "ms": true,
+      "md": true,
+      "fl": true,
+      "is_ms_nov": true,
+      "is_md_nov": true,
+      "is_fl_nov": true,
+      "notes": "credit rejected"
+    },
+    {
       "lead_id": "56397275",
       "lsq_id": "241179",
       "name": "Balram Garg",
@@ -9582,6 +9606,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "The agent from Credfund, Sunita, called to offer Poonam Mishra collateral-free working capital for her business. The user was initially confused and dismissive, not engaging with the agent's offer. The agent clarified her identity and the purpose of the call, asking about the nature of the user's business (manufacturing or trading), but no decision?"
+    },
+    {
+      "lead_id": "56490029",
+      "lsq_id": "555411",
+      "name": "LVYPSL1T8RP129040-SHARP AGRICOM",
+      "phone": "—",
+      "company": "LVYPSL1T8RP129040-SHARP AGRICOM",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Industry_DB_27thNov26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "ring&nbsp;<br>ring<br>ring"
     },
     {
       "lead_id": "56675155",
@@ -10003,7 +10051,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10013,7 +10061,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "not reachable"
     },
     {
       "lead_id": "57816825",
