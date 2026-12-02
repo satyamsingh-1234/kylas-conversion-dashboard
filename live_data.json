@@ -1,6 +1,6 @@
 {
-  "timestamp": "01-Dec-2026 06:55:28 PM",
-  "updated_at_iso": "2026-12-01T18:55:28.927285+05:30",
+  "timestamp": "02-Dec-2026 10:17:24 AM",
+  "updated_at_iso": "2026-12-02T10:17:24.643898+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "706,049",
@@ -21,10 +21,10 @@
     "kylas_stages": {
       "In Discussion (Lending)": 21,
       "Not Interested": 56,
-      "Meeting Scheduled": 32,
+      "Meeting Scheduled": 31,
       "Not Connected (New Lead Lending)": 55,
       "Disqualified": 29,
-      "Meeting Done": 28,
+      "Meeting Done": 29,
       "Interested to Meet": 1,
       "New Lead Lending": 4,
       "File Login on LoS": 4,
@@ -5527,7 +5527,7 @@
       "campaign": "LSQ_25Cr_Industry_17thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-11-20 12:00:00",
       "meet_done": "2026-11-20 17:30:00",
       "file_login": "",
@@ -7241,7 +7241,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing&nbsp; ring, ring, ring  ring ringing"
+      "notes": "ringing&nbsp; ring, ring, ring  ring ringing ringing"
     },
     {
       "lead_id": "56696276",
@@ -7337,7 +7337,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy"
     },
     {
       "lead_id": "56769664",
@@ -7457,7 +7457,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring, ring, ring  RING busy"
+      "notes": "RING ring, ring, ring  RING busy not reachable"
     },
     {
       "lead_id": "57022181",
@@ -7481,7 +7481,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing"
     },
     {
       "lead_id": "57022211",
@@ -8033,7 +8033,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call forwarded call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction"
+      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction"
     },
     {
       "lead_id": "56715697",
@@ -8297,7 +8297,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RECEIVED AND DISCONNECTED BY CX DURING INTRODUCTION not reachable NOT REACHABLE DIRECT CALL- CX IS DRIVING AND WANT CALL BACK AT 3:30PM TODAY ringing"
+      "notes": "CALL RECEIVED AND DISCONNECTED BY CX DURING INTRODUCTION ringing not reachable NOT REACHABLE DIRECT CALL- CX IS DRIVING AND WANT CALL BACK AT 3:30PM TODAY ringing"
     },
     {
       "lead_id": "56673147",
@@ -8345,7 +8345,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing"
     },
     {
       "lead_id": "57022218",
@@ -8849,7 +8849,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing"
+      "notes": "RING, ring, RING, ring, ring ringing ringing"
     },
     {
       "lead_id": "56984199",
@@ -9641,7 +9641,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING ring RING, ring, ring RINGING"
+      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable"
     },
     {
       "lead_id": "56876521",
