@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Dec-2026 06:19:07 PM",
-  "updated_at_iso": "2026-12-02T18:19:07.406303+05:30",
+  "timestamp": "02-Dec-2026 06:34:16 PM",
+  "updated_at_iso": "2026-12-02T18:34:16.673115+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "658,722",
@@ -6581,7 +6581,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy"
     },
     {
       "lead_id": "56769664",
@@ -6725,7 +6725,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy"
     },
     {
       "lead_id": "57022211",
@@ -7613,7 +7613,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy"
     },
     {
       "lead_id": "57022218",
@@ -8117,7 +8117,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing ringing"
+      "notes": "RING, ring, RING, ring, ring ringing ringing ringing"
     },
     {
       "lead_id": "56984199",
@@ -8909,7 +8909,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable"
+      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy"
     },
     {
       "lead_id": "56876521",
@@ -10085,7 +10085,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy"
+      "notes": "busy ringing"
     },
     {
       "lead_id": "56646141",
