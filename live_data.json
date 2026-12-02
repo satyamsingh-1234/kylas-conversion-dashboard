@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Dec-2026 06:49:06 PM",
-  "updated_at_iso": "2026-12-02T18:49:06.514082+05:30",
+  "timestamp": "02-Dec-2026 07:04:09 PM",
+  "updated_at_iso": "2026-12-02T19:04:09.330373+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "658,722",
@@ -6701,7 +6701,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring, ring, ring  RING busy not reachable"
+      "notes": "RING ring, ring, ring  RING busy not reachable ringing"
     },
     {
       "lead_id": "57022181",
@@ -6725,7 +6725,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing"
     },
     {
       "lead_id": "57022211",
@@ -7613,7 +7613,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing"
     },
     {
       "lead_id": "57022218",
@@ -9773,7 +9773,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "just brief about the company details and disconnected the call in between BUSY"
+      "notes": "just brief about the company details and disconnected the call in between BUSY busy"
     },
     {
       "lead_id": "57662695",
