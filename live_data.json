@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Dec-2026 02:34:07 PM",
-  "updated_at_iso": "2026-12-02T14:34:07.874110+05:30",
+  "timestamp": "02-Dec-2026 02:49:07 PM",
+  "updated_at_iso": "2026-12-02T14:49:07.604563+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "706,049",
@@ -22,11 +22,11 @@
       "In Discussion (Lending)": 21,
       "Not Interested": 56,
       "Meeting Scheduled": 31,
-      "Not Connected (New Lead Lending)": 55,
+      "Not Connected (New Lead Lending)": 57,
       "Disqualified": 31,
       "Meeting Done": 30,
       "Interested to Meet": 1,
-      "New Lead Lending": 16,
+      "New Lead Lending": 14,
       "File Login on LoS": 4,
       "Interested for KYC": 3,
       "Closed Lost": 1,
@@ -37,8 +37,8 @@
     "pid_vs_bl": {
       "pid": 208,
       "bl": 45,
-      "new_lead_total": 16,
-      "new_lead_pid": 14,
+      "new_lead_total": 14,
+      "new_lead_pid": 12,
       "new_lead_bl": 2
     }
   },
@@ -10375,7 +10375,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10385,7 +10385,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "RING"
     },
     {
       "lead_id": "57662494",
@@ -10615,7 +10615,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10625,7 +10625,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "RING"
     },
     {
       "lead_id": "57816741",
