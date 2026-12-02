@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Dec-2026 07:19:06 PM",
-  "updated_at_iso": "2026-12-02T19:19:06.395653+05:30",
+  "timestamp": "02-Dec-2026 07:34:07 PM",
+  "updated_at_iso": "2026-12-02T19:34:07.453361+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "658,722",
@@ -280,7 +280,7 @@
       },
       {
         "camp_name": "LSQ_Final_Workable_25Cr_24thNov",
-        "leads": 8,
+        "leads": 7,
         "ms": 3,
         "md": 1,
         "fl": 0,
@@ -405,6 +405,22 @@
         "cost": 757.0,
         "template": "PID_Email2",
         "seg_name": "Lending customer network (Bangalore)"
+      },
+      {
+        "camp_name": "TReDS_BBB-&above_02ndNov26",
+        "leads": 1,
+        "ms": 0,
+        "md": 0,
+        "fl": 0,
+        "channel": "SMS",
+        "date": "02ndNov26",
+        "msg_num": "Live",
+        "completed": "Yes",
+        "sent": 0,
+        "delivered": 0,
+        "cost": 0,
+        "template": "",
+        "seg_name": "TReDS_BBB-&above_02ndNov26"
       }
     ]
   },
@@ -1742,7 +1758,7 @@
       "sent": 27302,
       "delivered": 2375,
       "cost": 499.0,
-      "leads": 8,
+      "leads": 7,
       "ms": 3,
       "md": 1,
       "fl": 0,
@@ -3315,7 +3331,7 @@
         "sent": 27302,
         "delivered": 2375,
         "cost": 499.0,
-        "leads": 8,
+        "leads": 7,
         "ms": 3,
         "md": 1,
         "fl": 0,
@@ -7808,30 +7824,6 @@
       "notes": "call ended call ended call forwarded 2 branch- rajasthan and faridabad  Discussed with Partner 31march 2025- 36 cr 31 march 2026-60 cr current projection-100 cr NOB- ManufacturingOur range of products include T Slot Bolts, Jcb Differential Case, Jcb Machine Door, Deccan Jcb Door, Hevells Jcb Door and Yamaha Jcb Shocker Pitched for PID ROI-13-15% CX Is interested for in person meeting for monday after 12pm on faridabad office"
     },
     {
-      "lead_id": "57464083",
-      "lsq_id": "",
-      "name": "Devang Aggarwal .",
-      "phone": "7011612318",
-      "company": "D Techno Solutions",
-      "turnover": "Below ₹1 Cr",
-      "turnover_bucket": "Under ₹10 Cr",
-      "channel": "SMS",
-      "campaign": "LSQ_Final_Workable_25Cr_24thNov",
-      "is_pid": true,
-      "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
-      "meet_time": "",
-      "meet_done": "",
-      "file_login": "",
-      "ms": false,
-      "md": false,
-      "fl": false,
-      "is_ms_nov": false,
-      "is_md_nov": false,
-      "is_fl_nov": false,
-      "notes": "Test Lead"
-    },
-    {
       "lead_id": "57464390",
       "lsq_id": "",
       "name": "Patloory Jaya Chandra .",
@@ -10206,6 +10198,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "not interested"
+    },
+    {
+      "lead_id": "57464083",
+      "lsq_id": "",
+      "name": "Devang Aggarwal .",
+      "phone": "7011612318",
+      "company": "D Techno Solutions",
+      "turnover": "Below ₹1 Cr",
+      "turnover_bucket": "Under ₹10 Cr",
+      "channel": "SMS",
+      "campaign": "TReDS_BBB-&above_02ndNov26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "Test Lead"
     }
   ]
 }
