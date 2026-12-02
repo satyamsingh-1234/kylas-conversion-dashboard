@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Dec-2026 11:19:06 AM",
-  "updated_at_iso": "2026-12-02T11:19:06.151773+05:30",
+  "timestamp": "02-Dec-2026 12:28:40 PM",
+  "updated_at_iso": "2026-12-02T12:28:40.607534+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "706,049",
@@ -22,8 +22,8 @@
       "In Discussion (Lending)": 21,
       "Not Interested": 56,
       "Meeting Scheduled": 31,
-      "Not Connected (New Lead Lending)": 55,
-      "Disqualified": 29,
+      "Not Connected (New Lead Lending)": 54,
+      "Disqualified": 30,
       "Meeting Done": 29,
       "Interested to Meet": 1,
       "New Lead Lending": 4,
@@ -7073,7 +7073,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy RING ring ring ring, ring"
+      "notes": "busy RING ring ring ring, ring, ring"
     },
     {
       "lead_id": "56639907",
@@ -7289,7 +7289,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring ring, ring, ring"
+      "notes": "RING ring ring, ring, ring, ring"
     },
     {
       "lead_id": "56730017",
@@ -9511,7 +9511,7 @@
       "campaign": "LSQ_Mumbai_25Cr_4thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -9521,7 +9521,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING RING ring, ring, ring, ring"
+      "notes": "ring RING RING ring, ring, ring, ring, ring low turnover"
     },
     {
       "lead_id": "56876516",
@@ -9593,7 +9593,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back call back monday cx leave NOT REACH cx monday office jayega fir baat krega ring, ring as discuss with tejas bhagat finance head cx busienss mca services electric and plumbing etc bto-45 cr cx interested for pay later cx discuss before owner after meeting time confirm.cx business operate pune. , ring"
+      "notes": "call back call back monday cx leave NOT REACH cx monday office jayega fir baat krega ring, ring as discuss with tejas bhagat finance head cx busienss mca services electric and plumbing etc bto-45 cr cx interested for pay later cx discuss before owner after meeting time confirm.cx business operate pune. , ring abhi director se confirm nhi hua h"
     },
     {
       "lead_id": "56876519",
@@ -9761,7 +9761,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call forwarded Call ringing.. call ended call forwarded busy , Not Reachable ring, ring, call back, ring"
+      "notes": "ringing call forwarded Call ringing.. call ended call forwarded busy , Not Reachable ring, ring, call back, ring, ring"
     },
     {
       "lead_id": "56493880",
@@ -10073,7 +10073,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring RING RING ring RING, ring, ring"
+      "notes": "ring ring RIING  RING RING ring RING, ring, ring"
     },
     {
       "lead_id": "56872016",
