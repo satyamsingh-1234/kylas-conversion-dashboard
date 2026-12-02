@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Dec-2026 03:18:06 PM",
-  "updated_at_iso": "2026-12-02T15:18:06.570133+05:30",
+  "timestamp": "02-Dec-2026 03:30:16 PM",
+  "updated_at_iso": "2026-12-02T15:30:16.538273+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "658,722",
@@ -22,11 +22,11 @@
       "In Discussion (Lending)": 21,
       "Not Interested": 56,
       "Meeting Scheduled": 31,
-      "Not Connected (New Lead Lending)": 61,
-      "Disqualified": 31,
+      "Not Connected (New Lead Lending)": 63,
+      "Disqualified": 32,
       "Meeting Done": 30,
       "Interested to Meet": 1,
-      "New Lead Lending": 10,
+      "New Lead Lending": 7,
       "File Login on LoS": 4,
       "Interested for KYC": 3,
       "Closed Lost": 1,
@@ -37,8 +37,8 @@
     "pid_vs_bl": {
       "pid": 208,
       "bl": 45,
-      "new_lead_total": 10,
-      "new_lead_pid": 8,
+      "new_lead_total": 7,
+      "new_lead_pid": 5,
       "new_lead_bl": 2
     }
   },
@@ -7085,7 +7085,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Discuss with personal mob client said turnover 93 cr chemical manufacture as per thor have 4 dpd we cannot fund rejected showing"
+      "notes": "Discuss with personal mob client said turnover 93 cr chemical manufacture as per thor have 4 dpd we cannot fund rejected showing Ring"
     },
     {
       "lead_id": "56423055",
@@ -9907,7 +9907,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -9917,7 +9917,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "cx told wrong number"
     },
     {
       "lead_id": "57816776",
@@ -9931,7 +9931,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -9941,7 +9941,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "busy"
     },
     {
       "lead_id": "57816777",
@@ -10027,7 +10027,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10037,7 +10037,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "busy"
     },
     {
       "lead_id": "56646141",
