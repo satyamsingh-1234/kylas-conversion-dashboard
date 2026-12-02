@@ -1,15 +1,15 @@
 {
-  "updated_at": "01-Dec-2026 11:05 AM IST",
+  "updated_at": "02-Dec-2026 03:19 PM IST",
   "summary": {
     "total_sent": 236614,
     "total_delivered": 100858,
     "delivery_rate": 42.6,
     "total_cost": 12533.175,
-    "total_leads": 32,
-    "total_demo": 15,
+    "total_leads": 33,
+    "total_demo": 12,
     "total_sale": 0,
     "total_revenue": 0.0,
-    "blended_cpl": 391.66
+    "blended_cpl": 379.79
   },
   "campaigns": [
     {
@@ -437,7 +437,7 @@
       "sent": 28877,
       "delivered": 0,
       "cost": 0.0,
-      "leads": 3,
+      "leads": 4,
       "demo_done": 0,
       "sale": 0,
       "revenue": 0.0,
@@ -457,7 +457,7 @@
         "Delivered": "",
         "SMS Template Used": "1",
         "Cost ": "",
-        "Leads": "3",
+        "Leads": "4",
         "Demo Done": "0",
         "Sale": "0",
         "Revenue": "0"
@@ -520,7 +520,7 @@
       "source": "Historical Sheet",
       "kylas_id": "54377398",
       "stage": "Demo Scheduled",
-      "notes": "busy...call back later he wants to see our latest version features and call back later..",
+      "notes": "busy..whats app msg dropped...call back later he wants to see our latest version features and call back later..",
       "demo_date": ""
     },
     {
@@ -537,7 +537,7 @@
       "source": "Historical Sheet",
       "kylas_id": "55514383",
       "stage": "Demo Completed",
-      "notes": "WA Dropped for Renewal- cx said meri requirement fulfil nahi ho rahai hai but kal 2-4 baje ke beech me call karo",
+      "notes": "Requirement mismatch",
       "demo_date": "2024-10-21T07:40:00.000Z"
     },
     {
@@ -605,7 +605,7 @@
       "source": "Historical Sheet",
       "kylas_id": "57000469",
       "stage": "Lead Captured",
-      "notes": "i will call you please don't call me",
+      "notes": "i will call you please don't call me/ Not answer",
       "demo_date": ""
     },
     {
@@ -639,7 +639,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "55083876",
       "stage": "Demo Completed",
-      "notes": "KL SUBH 10 KE BAD KRNA//netweok issue bht hai  said mam m btata hu wp p con hia= wp p conn h---abhi need ni h mam",
+      "notes": "KL SUBH 10 KE BAD KRNA//netweok issue bht hai  said mam m btata hu wp p con hia= wp p conn h---abhi need ni h mam - will cll",
       "demo_date": "2025-11-17T10:59:00.000Z"
     },
     {
@@ -707,7 +707,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57602806",
       "stage": "In Discussion",
-      "notes": "NOT ANSWERING",
+      "notes": "CALL DISCONNECTED IN BETWEEN",
       "demo_date": ""
     },
     {
@@ -724,7 +724,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57602562",
       "stage": "Demo Scheduled",
-      "notes": "VOICEMAIL",
+      "notes": "VOICEMAIL....",
       "demo_date": ""
     },
     {
@@ -758,7 +758,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57594837",
       "stage": "Demo Scheduled",
-      "notes": "NOT ANSWERING",
+      "notes": "BOC",
       "demo_date": ""
     },
     {
@@ -775,7 +775,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57597824",
       "stage": "Demo Scheduled",
-      "notes": "tally on cloud//cx interested in phn acc//will call back on his own//not ans",
+      "notes": "tally on cloud//cx interested in phn acc//will call back on his own//not ans/",
       "demo_date": ""
     },
     {
@@ -790,9 +790,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "57597823",
-      "stage": "Demo Scheduled",
-      "notes": "Demo scheduled for Tomorrow at 6pm ,, not connected same ,,, repeat",
+      "kylas_id": "",
+      "stage": "Lead Captured",
+      "notes": "",
       "demo_date": ""
     },
     {
@@ -807,10 +807,10 @@
       "demo_slot": "17:00 to 19:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "55218252",
-      "stage": "Demo Completed",
-      "notes": "riingg cs wp don",
-      "demo_date": "2026-01-30T14:08:00.000Z"
+      "kylas_id": "",
+      "stage": "Lead Captured",
+      "notes": "",
+      "demo_date": ""
     },
     {
       "name": "Shadab",
@@ -826,7 +826,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "55835775",
       "stage": "In Discussion",
-      "notes": "ringing",
+      "notes": "call back , busy user ,",
       "demo_date": ""
     },
     {
@@ -860,7 +860,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57694867",
       "stage": "In Discussion",
-      "notes": "na",
+      "notes": "test lead",
       "demo_date": ""
     },
     {
@@ -877,7 +877,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57622537",
       "stage": "In Discussion",
-      "notes": "blnk call",
+      "notes": "ni//requirement mismatch want boe",
       "demo_date": ""
     },
     {
@@ -892,10 +892,10 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "55638504",
-      "stage": "Demo Scheduled",
-      "notes": "nc",
-      "demo_date": "2026-09-23T18:23:00.000Z"
+      "kylas_id": "",
+      "stage": "Lead Captured",
+      "notes": "",
+      "demo_date": ""
     },
     {
       "name": "Amit Kansal",
@@ -945,7 +945,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57694867",
       "stage": "In Discussion",
-      "notes": "na",
+      "notes": "test lead",
       "demo_date": ""
     },
     {
@@ -1048,6 +1048,23 @@
       "kylas_id": "",
       "stage": "Lead Captured",
       "notes": "",
+      "demo_date": ""
+    },
+    {
+      "name": "Birla",
+      "company": "Sakthicrop",
+      "software": "Tally",
+      "phone": "9942320747",
+      "email": "birla@gmail.com",
+      "campaign": "Prop_Partener_25_100_allStates_30thNov26",
+      "template": "Prop_Partner_25_100_SMS1",
+      "date": "2026-12-01",
+      "demo_slot": "17:00 to 19:00",
+      "channel": "SMS",
+      "source": "Live Link Tracker",
+      "kylas_id": "57786350",
+      "stage": "In Discussion",
+      "notes": "not connected/ details drop in whatsapp/ NA",
       "demo_date": ""
     }
   ]
