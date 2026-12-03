@@ -1,12 +1,12 @@
 {
-  "timestamp": "03-Dec-2026 06:43:22 PM",
-  "updated_at_iso": "2026-12-03T18:43:22.725101+05:30",
+  "timestamp": "03-Dec-2026 06:48:05 PM",
+  "updated_at_iso": "2026-12-03T18:48:05.526396+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "683,417",
     "delivered": "424,950",
     "delivery_rate": "62.2%",
-    "inbound_leads": 332,
+    "inbound_leads": 333,
     "ms": 80,
     "md": 49,
     "fl": 15,
@@ -22,11 +22,11 @@
       "In Discussion (Lending)": 22,
       "Not Interested": 70,
       "Meeting Scheduled": 35,
-      "Not Connected (New Lead Lending)": 92,
-      "Disqualified": 36,
+      "Not Connected (New Lead Lending)": 94,
+      "Disqualified": 37,
       "Meeting Done": 30,
       "Interested to Meet": 2,
-      "New Lead Lending": 32,
+      "New Lead Lending": 30,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
@@ -34,10 +34,10 @@
       "Future Lead": 2
     },
     "pid_vs_bl": {
-      "pid": 287,
+      "pid": 288,
       "bl": 45,
-      "new_lead_total": 32,
-      "new_lead_pid": 30,
+      "new_lead_total": 30,
+      "new_lead_pid": 28,
       "new_lead_bl": 2
     }
   },
@@ -59,17 +59,17 @@
     "oct": {
       "sent": 88614,
       "deliv": 48332,
-      "leads": 121,
+      "leads": 122,
       "ms": 21,
       "md": 11,
       "fl": 2,
       "cost": 8657,
-      "cpl": 72,
+      "cpl": 71,
       "deliv_rate": 54.5,
       "cost_fl": 4328
     },
     "growth": {
-      "leads": "+74.4%",
+      "leads": "+73.0%",
       "ms": "+181.0%",
       "fl": "+550.0%",
       "deliv": "+679.2%"
@@ -103,7 +103,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 182,
+          "leads": 183,
           "ms": 31,
           "md": 16,
           "fl": 5
@@ -2160,9 +2160,9 @@
         "MD": "2",
         "FL": "1",
         "PID Campaign Name": "PID_Industry_DB_27thNov26",
-        "MS %": "0.08695652174",
+        "MS %": "0.09",
         "MD % (of MS)": "1",
-        "FL % (of Leads)": "0.04347826087"
+        "FL % (of Leads)": "0.04"
       }
     },
     {
@@ -2433,6 +2433,53 @@
         "Template Name": "PID_TREds_4",
         "SMS/Email/WA Message templet used": "Hi [Name],\n\nVendor payments don't wait for your collections, but they don't have to come out of your cash either.\n\nWith CredFlow's TReDS financing:\n• We pay your vendors on time, every time\n• You pay us in 60–90 days, with interest paid monthly\n• It stays off your balance sheet, so your bank limits stay free\n• It costs less than regular invoice financing\n\nYour vendors stay happy, your cash stays in the business, and your finance team has one less thing to juggle each month.\n\n👉 Book a 15-min call\n\n[Sender name]\n[Designation], CredFlow",
         "Filtered": "Campaign for TREds plus factoring on BBB+ rated and 500 crore-above-turnover customers Data will be fetched directly from Credflow Engage. After Removing Message 1 and Meesage 2 Leads",
+        "Total Data Sent": "",
+        "Delivered": "",
+        "SMS Templated Used": "",
+        "Cost": "",
+        "Leads": "",
+        "MS": "",
+        "MD": "",
+        "FL": "",
+        "PID Campaign Name": "",
+        "MS %": "",
+        "MD % (of MS)": "",
+        "FL % (of Leads)": ""
+      }
+    },
+    {
+      "row_id": 45,
+      "date": "3rd Dec",
+      "channel": "SMS",
+      "mode": "",
+      "vertical": "Lending",
+      "msg_num": "Single Blast",
+      "seg_name": "PID_CP_Database_25Cr",
+      "camp_name": "PID_CP_Database_25Cr",
+      "template_name": "",
+      "message_text": "",
+      "filtered_audience": "",
+      "sent": 0,
+      "delivered": 0,
+      "cost": 0.0,
+      "leads": 0,
+      "ms": 0,
+      "md": 0,
+      "fl": 0,
+      "completed": "Yes",
+      "campaign_live": "Yes",
+      "raw_columns": {
+        "Date": "3rd Dec",
+        "Mode": "",
+        "Campaign Live": "Yes",
+        "Completed Yes/No": "Yes",
+        "Vertical": "Lending",
+        "Channel": "SMS",
+        "Segment": "PID_CP_Database_25Cr",
+        "Follow up - Day": "",
+        "Template Name": "",
+        "SMS/Email/WA Message templet used": "",
+        "Filtered": "",
         "Total Data Sent": "",
         "Delivered": "",
         "SMS Templated Used": "",
@@ -4020,9 +4067,9 @@
           "MD": "2",
           "FL": "1",
           "PID Campaign Name": "PID_Industry_DB_27thNov26",
-          "MS %": "0.08695652174",
+          "MS %": "0.09",
           "MD % (of MS)": "1",
-          "FL % (of Leads)": "0.04347826087"
+          "FL % (of Leads)": "0.04"
         }
       }
     ],
@@ -4491,6 +4538,55 @@
           "Segment": "Treds&VF&Factoring_BBB+&above",
           "Follow up - Day": "Message 1",
           "Template Name": "Treds&VF&Factoring_1",
+          "SMS/Email/WA Message templet used": "",
+          "Filtered": "",
+          "Total Data Sent": "",
+          "Delivered": "",
+          "SMS Templated Used": "",
+          "Cost": "",
+          "Leads": "",
+          "MS": "",
+          "MD": "",
+          "FL": "",
+          "PID Campaign Name": "",
+          "MS %": "",
+          "MD % (of MS)": "",
+          "FL % (of Leads)": ""
+        }
+      }
+    ],
+    "PID_CP_Database_25Cr": [
+      {
+        "row_id": 45,
+        "date": "3rd Dec",
+        "channel": "SMS",
+        "mode": "",
+        "vertical": "Lending",
+        "msg_num": "Single Blast",
+        "seg_name": "PID_CP_Database_25Cr",
+        "camp_name": "PID_CP_Database_25Cr",
+        "template_name": "",
+        "message_text": "",
+        "filtered_audience": "",
+        "sent": 0,
+        "delivered": 0,
+        "cost": 0.0,
+        "leads": 0,
+        "ms": 0,
+        "md": 0,
+        "fl": 0,
+        "completed": "Yes",
+        "campaign_live": "Yes",
+        "raw_columns": {
+          "Date": "3rd Dec",
+          "Mode": "",
+          "Campaign Live": "Yes",
+          "Completed Yes/No": "Yes",
+          "Vertical": "Lending",
+          "Channel": "SMS",
+          "Segment": "PID_CP_Database_25Cr",
+          "Follow up - Day": "",
+          "Template Name": "",
           "SMS/Email/WA Message templet used": "",
           "Filtered": "",
           "Total Data Sent": "",
@@ -10196,7 +10292,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "7 years&nbsp;<br>40cr<br>electronic items &nbsp;manufacturing&nbsp;<br>RINGING&nbsp; 25/11/26 busy 18/11/26 busy 25/11/26 busy bbusy"
+      "notes": "7 years&nbsp;<br>40cr<br>electronic items &nbsp;manufacturing&nbsp;<br>RINGING&nbsp; 25/11/26 busy 18/11/26 busy 25/11/26 busy bbusy , ringing"
     },
     {
       "lead_id": "56633135",
@@ -11050,7 +11146,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11060,7 +11156,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "negative profile"
     },
     {
       "lead_id": "57865456",
@@ -11218,7 +11314,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11228,7 +11324,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "just brief about the company details and call disconnected by cx again try but busy"
     },
     {
       "lead_id": "57865588",
@@ -11386,7 +11482,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11396,7 +11492,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "ring"
     },
     {
       "lead_id": "57865739",
@@ -11764,6 +11860,30 @@
       "name": "Vibhor Jain .",
       "phone": "—",
       "company": "SHRI BALAJI ENERGY RESOURCES LLP",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_CP_Database_25Cr_3rdDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
+    },
+    {
+      "lead_id": "57867453",
+      "lsq_id": "",
+      "name": "Sanjay Ramesh bhai Panchal .",
+      "phone": "—",
+      "company": "VanDema Pharmaceuticals Limited",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
