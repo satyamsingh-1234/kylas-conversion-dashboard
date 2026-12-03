@@ -1,12 +1,12 @@
 {
-  "updated_at": "02-Dec-2026 03:19 PM IST",
+  "updated_at": "03-Dec-2026 06:40 PM IST",
   "summary": {
     "total_sent": 236614,
     "total_delivered": 100858,
     "delivery_rate": 42.6,
     "total_cost": 12533.175,
     "total_leads": 33,
-    "total_demo": 12,
+    "total_demo": 15,
     "total_sale": 0,
     "total_revenue": 0.0,
     "blended_cpl": 379.79
@@ -554,7 +554,7 @@
       "source": "Historical Sheet",
       "kylas_id": "54314548",
       "stage": "Demo Scheduled",
-      "notes": "CALL CUT",
+      "notes": "DC",
       "demo_date": ""
     },
     {
@@ -707,7 +707,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57602806",
       "stage": "In Discussion",
-      "notes": "CALL DISCONNECTED IN BETWEEN",
+      "notes": "CALL DISCONNECTED AUTOMATICALLY",
       "demo_date": ""
     },
     {
@@ -724,7 +724,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57602562",
       "stage": "Demo Scheduled",
-      "notes": "VOICEMAIL....",
+      "notes": "voicemail",
       "demo_date": ""
     },
     {
@@ -758,7 +758,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57594837",
       "stage": "Demo Scheduled",
-      "notes": "BOC",
+      "notes": "SAID SIR WILL GIVE TIME THEN ONLY WILL CONFIRM FOR DEMO",
       "demo_date": ""
     },
     {
@@ -790,9 +790,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57597823",
+      "stage": "Demo Scheduled",
+      "notes": "Demo scheduled for Tomorrow at 6pm ,, not connected same ,,, repeat same response",
       "demo_date": ""
     },
     {
@@ -807,10 +807,10 @@
       "demo_slot": "17:00 to 19:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "55218252",
+      "stage": "Demo Completed",
+      "notes": "riingg cs wp don",
+      "demo_date": "2026-01-30T14:08:00.000Z"
     },
     {
       "name": "Shadab",
@@ -892,10 +892,10 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "55638504",
+      "stage": "Demo Scheduled",
+      "notes": "nc",
+      "demo_date": "2026-09-23T18:23:00.000Z"
     },
     {
       "name": "Amit Kansal",
@@ -979,7 +979,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57735344",
       "stage": "In Discussion",
-      "notes": "looking for reminder feature, ask to call back in 1 hour for demo, NA",
+      "notes": "looking for reminder feature, ask to call back in 1 hour for demo,",
       "demo_date": ""
     },
     {
@@ -996,7 +996,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "55556129",
       "stage": "Demo Completed",
-      "notes": "call tom",
+      "notes": "call tom.. na",
       "demo_date": "2024-07-24T11:00:00.000Z"
     },
     {
@@ -1030,7 +1030,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57764329",
       "stage": "In Discussion",
-      "notes": "ringing",
+      "notes": "nc",
       "demo_date": ""
     },
     {
