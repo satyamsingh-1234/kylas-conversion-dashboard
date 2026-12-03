@@ -1,6 +1,6 @@
 {
-  "timestamp": "03-Dec-2026 06:48:05 PM",
-  "updated_at_iso": "2026-12-03T18:48:05.526396+05:30",
+  "timestamp": "03-Dec-2026 06:50:46 PM",
+  "updated_at_iso": "2026-12-03T18:50:46.776275+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "683,417",
@@ -10028,7 +10028,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing<br>ivr"
+      "notes": "Ringing<br>ivr - CALL RIUNGING"
     },
     {
       "lead_id": "56393212",
