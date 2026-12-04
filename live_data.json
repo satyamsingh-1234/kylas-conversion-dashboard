@@ -1,6 +1,6 @@
 {
-  "timestamp": "04-Dec-2026 10:36:52 AM",
-  "updated_at_iso": "2026-12-04T10:36:52.676234+05:30",
+  "timestamp": "04-Dec-2026 10:51:12 AM",
+  "updated_at_iso": "2026-12-04T10:51:12.246126+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
@@ -20,25 +20,26 @@
     "cost_fl": "₹4970",
     "kylas_stages": {
       "In Discussion (Lending)": 24,
-      "Not Interested": 74,
+      "Not Interested": 77,
       "Meeting Scheduled": 35,
       "Not Connected (New Lead Lending)": 107,
       "Disqualified": 39,
       "Meeting Done": 32,
       "Interested to Meet": 2,
-      "New Lead Lending": 37,
+      "New Lead Lending": 33,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
       "File Login on LoS Pending": 1,
       "Future Lead": 2,
-      "Renewal": 1
+      "Renewal": 1,
+      "Pre-Approved Run (Thor)": 1
     },
     "pid_vs_bl": {
       "pid": 319,
       "bl": 45,
-      "new_lead_total": 37,
-      "new_lead_pid": 35,
+      "new_lead_total": 33,
+      "new_lead_pid": 31,
       "new_lead_bl": 2
     }
   },
@@ -10029,7 +10030,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing<br>ivr - CALL RIUNGING"
+      "notes": "Ringing<br>ivr - CALL RIUNGING - CALL RINGING"
     },
     {
       "lead_id": "56393212",
@@ -10403,7 +10404,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10485,7 +10486,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx said i am busy right now call back tomorrow"
+      "notes": "cx said i am busy right now call back tomorrow Cx said hello and not response"
     },
     {
       "lead_id": "56671061",
@@ -10787,7 +10788,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10797,7 +10798,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "CALL RINGING"
     },
     {
       "lead_id": "57073126",
@@ -11421,7 +11422,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing - call disc"
+      "notes": "Ringing  ringing - call disc"
     },
     {
       "lead_id": "57865446",
@@ -11579,7 +11580,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11589,7 +11590,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring - Call Disc  Ring - call disc"
+      "notes": "company new h 1.5 year hue h  , Product ka information lene aaya tha - Future me connect krunga Ring - Call Disc  Ring - call disc"
     },
     {
       "lead_id": "57865565",
@@ -11723,7 +11724,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11733,7 +11734,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "By Mistake Ho gya tha  ring"
     },
     {
       "lead_id": "57865731",
@@ -11757,7 +11758,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring  ring"
     },
     {
       "lead_id": "57865737",
@@ -11810,7 +11811,7 @@
     {
       "lead_id": "57866321",
       "lsq_id": "",
-      "name": "Kailash Karamchandani .",
+      "name": "Kailash Karamchandani",
       "phone": "—",
       "company": "Kisha Telelinks Pvt Ltd",
       "turnover": "Above ₹25 Cr",
@@ -11819,7 +11820,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11829,7 +11830,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "call forwarding voice mail"
     },
     {
       "lead_id": "57866330",
@@ -11853,7 +11854,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx is busy"
+      "notes": "call ringing - cx is busy another call"
     },
     {
       "lead_id": "57866334",
@@ -12323,7 +12324,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12333,7 +12334,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "Hitesh sir shared  8866222076-SHAILESH NARVANI will connect on them cx want call back at 11:30am today"
     },
     {
       "lead_id": "57868744",
@@ -12347,7 +12348,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12357,7 +12358,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "cx is not interested in any type of fund"
     },
     {
       "lead_id": "57868954",
