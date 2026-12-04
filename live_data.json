@@ -1,45 +1,44 @@
 {
-  "timestamp": "04-Dec-2026 10:51:12 AM",
-  "updated_at_iso": "2026-12-04T10:51:12.246126+05:30",
+  "timestamp": "04-Dec-2026 11:05:39 AM",
+  "updated_at_iso": "2026-12-04T11:05:39.531795+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
     "delivered": "499,950",
     "delivery_rate": "60.1%",
     "inbound_leads": 364,
-    "ms": 82,
+    "ms": 83,
     "md": 50,
     "fl": 15,
-    "meeting_scheduled": 82,
+    "meeting_scheduled": 83,
     "meeting_done": 50,
     "file_login": 15,
     "total_spend": "₹74,556",
     "total_cost": 74556,
     "cpl": "₹205",
-    "cost_ms": "₹909",
+    "cost_ms": "₹898",
     "cost_fl": "₹4970",
     "kylas_stages": {
-      "In Discussion (Lending)": 24,
-      "Not Interested": 77,
-      "Meeting Scheduled": 35,
-      "Not Connected (New Lead Lending)": 107,
+      "In Discussion (Lending)": 25,
+      "Not Interested": 76,
+      "Meeting Scheduled": 36,
+      "Not Connected (New Lead Lending)": 110,
       "Disqualified": 39,
       "Meeting Done": 32,
       "Interested to Meet": 2,
-      "New Lead Lending": 33,
+      "New Lead Lending": 30,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
       "File Login on LoS Pending": 1,
       "Future Lead": 2,
-      "Renewal": 1,
-      "Pre-Approved Run (Thor)": 1
+      "Renewal": 1
     },
     "pid_vs_bl": {
       "pid": 319,
       "bl": 45,
-      "new_lead_total": 33,
-      "new_lead_pid": 31,
+      "new_lead_total": 30,
+      "new_lead_pid": 28,
       "new_lead_bl": 2
     }
   },
@@ -62,7 +61,7 @@
       "sent": 88614,
       "deliv": 48332,
       "leads": 153,
-      "ms": 23,
+      "ms": 24,
       "md": 11,
       "fl": 2,
       "cost": 8657,
@@ -72,7 +71,7 @@
     },
     "growth": {
       "leads": "+37.9%",
-      "ms": "+156.5%",
+      "ms": "+145.8%",
       "fl": "+550.0%",
       "deliv": "+834.4%"
     },
@@ -106,7 +105,7 @@
         },
         "SMS": {
           "leads": 214,
-          "ms": 33,
+          "ms": 34,
           "md": 16,
           "fl": 5
         },
@@ -2465,7 +2464,7 @@
       "delivered": 75000,
       "cost": 15750.0,
       "leads": 110,
-      "ms": 5,
+      "ms": 6,
       "md": 0,
       "fl": 0,
       "completed": "Yes",
@@ -4574,7 +4573,7 @@
         "delivered": 75000,
         "cost": 15750.0,
         "leads": 110,
-        "ms": 5,
+        "ms": 6,
         "md": 0,
         "fl": 0,
         "completed": "Yes",
@@ -10332,7 +10331,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Interested",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10342,7 +10341,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<p>he is interested, but said firstly sharr all details on wtsp then after i'll decide for meeting</p><p>ring</p>ring<br><p>call cut</p>call cut<br>not interested"
+      "notes": "<p>he is interested, but said firstly sharr all details on wtsp then after i'll decide for meeting</p><p>ring</p>ring<br><p>call cut</p>call cut<br>not interested client said call back 1 pm"
     },
     {
       "lead_id": "56520031",
@@ -10404,17 +10403,17 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Pre-Approved Run (Thor)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-04 16:00:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "7 years&nbsp;<br>40cr<br>electronic items &nbsp;manufacturing&nbsp;<br>RINGING&nbsp; 25/11/26 busy 18/11/26 busy 25/11/26 busy bbusy , ringing"
+      "notes": "As discussed with the company director, Mr. MK Rao, regarding Purchase Invoice Discounting (PID), I quoted an interest rate of 1.25% per month. The customer is engaged in the manufacturing and supply of battery chargers, with a last financial year's turnover of ₹37 crore and a projected turnover of ₹45 crore for the current financial year. The customer has expressed interest in attending a virtual meeting today at 4:00 PM. His email ID was also confirmed over the call. The meeting will be scheduled after discussing it with Mr. Lokesh Sir"
     },
     {
       "lead_id": "56633135",
@@ -10702,7 +10701,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not answered"
+      "notes": "not answered Ring"
     },
     {
       "lead_id": "56774230",
@@ -11045,14 +11044,14 @@
       "lsq_id": "",
       "name": "Sarvan ram .",
       "phone": "—",
-      "company": "Sarvan ram . Enterprises",
+      "company": ".....",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11062,7 +11061,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "ring"
     },
     {
       "lead_id": "57174174",
@@ -12492,7 +12491,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12502,7 +12501,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "ring"
     },
     {
       "lead_id": "57871716",
@@ -12516,7 +12515,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12526,7 +12525,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "ring"
     },
     {
       "lead_id": "57882848",
