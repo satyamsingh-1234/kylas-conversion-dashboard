@@ -1,15 +1,15 @@
 {
-  "updated_at": "03-Dec-2026 06:40 PM IST",
+  "updated_at": "04-Dec-2026 10:25 AM IST",
   "summary": {
     "total_sent": 236614,
     "total_delivered": 100858,
     "delivery_rate": 42.6,
     "total_cost": 12533.175,
-    "total_leads": 33,
+    "total_leads": 34,
     "total_demo": 15,
     "total_sale": 0,
     "total_revenue": 0.0,
-    "blended_cpl": 379.79
+    "blended_cpl": 368.62
   },
   "campaigns": [
     {
@@ -1065,6 +1065,23 @@
       "kylas_id": "57786350",
       "stage": "In Discussion",
       "notes": "not connected/ details drop in whatsapp/ NA",
+      "demo_date": ""
+    },
+    {
+      "name": "vipul vora",
+      "company": "Cambay medicals",
+      "software": "Busy",
+      "phone": "9321055140",
+      "email": "vipul_vv@yahoo.com",
+      "campaign": "Prop_Partener_25_100_allStates_30thNov26",
+      "template": "Prop_Partner_25_100_SMS1",
+      "date": "2026-12-03",
+      "demo_slot": "14:00 to 16:00",
+      "channel": "SMS",
+      "source": "Live Link Tracker",
+      "kylas_id": "57885405",
+      "stage": "Lead Captured",
+      "notes": "",
       "demo_date": ""
     }
   ]
