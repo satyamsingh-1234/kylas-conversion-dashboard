@@ -1,6 +1,6 @@
 {
-  "timestamp": "04-Dec-2026 10:24:44 AM",
-  "updated_at_iso": "2026-12-04T10:24:44.142423+05:30",
+  "timestamp": "04-Dec-2026 10:36:52 AM",
+  "updated_at_iso": "2026-12-04T10:36:52.676234+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
@@ -20,13 +20,13 @@
     "cost_fl": "₹4970",
     "kylas_stages": {
       "In Discussion (Lending)": 24,
-      "Not Interested": 72,
+      "Not Interested": 74,
       "Meeting Scheduled": 35,
-      "Not Connected (New Lead Lending)": 105,
+      "Not Connected (New Lead Lending)": 107,
       "Disqualified": 39,
       "Meeting Done": 32,
       "Interested to Meet": 2,
-      "New Lead Lending": 41,
+      "New Lead Lending": 37,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
@@ -37,8 +37,8 @@
     "pid_vs_bl": {
       "pid": 319,
       "bl": 45,
-      "new_lead_total": 41,
-      "new_lead_pid": 39,
+      "new_lead_total": 37,
+      "new_lead_pid": 35,
       "new_lead_bl": 2
     }
   },
@@ -10173,7 +10173,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing"
+      "notes": "ringing RINGING RINGING"
     },
     {
       "lead_id": "56486720",
@@ -11195,7 +11195,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11205,7 +11205,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "cx not interested"
     },
     {
       "lead_id": "57864824",
@@ -11339,7 +11339,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11349,7 +11349,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "not interested"
     },
     {
       "lead_id": "57865274",
@@ -11363,7 +11363,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11373,7 +11373,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "ring"
     },
     {
       "lead_id": "57865413",
@@ -11517,7 +11517,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING"
+      "notes": "RINGING RINGING"
     },
     {
       "lead_id": "57865537",
@@ -11589,7 +11589,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring - call disc"
+      "notes": "Ring - Call Disc  Ring - call disc"
     },
     {
       "lead_id": "57865565",
@@ -11805,7 +11805,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING"
+      "notes": "RINGING RINGING"
     },
     {
       "lead_id": "57866321",
@@ -11997,7 +11997,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring  ring"
     },
     {
       "lead_id": "57866542",
@@ -12155,7 +12155,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12165,7 +12165,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "call forward to voice mail"
     },
     {
       "lead_id": "57867453",
@@ -12626,7 +12626,7 @@
     {
       "lead_id": "57891025",
       "lsq_id": "",
-      "name": "Dhaval .",
+      "name": "Dhaval Chanv .",
       "phone": "—",
       "company": "Radheshyam Cottex",
       "turnover": "Above ₹25 Cr",
