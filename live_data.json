@@ -1,6 +1,6 @@
 {
-  "timestamp": "04-Dec-2026 06:49:57 PM",
-  "updated_at_iso": "2026-12-04T18:49:57.707942+05:30",
+  "timestamp": "04-Dec-2026 07:04:59 PM",
+  "updated_at_iso": "2026-12-04T19:04:59.956544+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
@@ -22,11 +22,11 @@
       "In Discussion (Lending)": 25,
       "Not Interested": 85,
       "Meeting Scheduled": 44,
-      "Not Connected (New Lead Lending)": 111,
+      "Not Connected (New Lead Lending)": 112,
       "Disqualified": 45,
       "Meeting Done": 35,
       "Interested to Meet": 5,
-      "New Lead Lending": 6,
+      "New Lead Lending": 5,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
@@ -38,8 +38,8 @@
     "pid_vs_bl": {
       "pid": 327,
       "bl": 45,
-      "new_lead_total": 6,
-      "new_lead_pid": 4,
+      "new_lead_total": 5,
+      "new_lead_pid": 3,
       "new_lead_bl": 2
     }
   },
@@ -4630,7 +4630,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>voice mail<br>voice mail<br>not connect<br>voice mail<br>voice mail<br>voice mail&nbsp; ringing ringing cx said call back after some time voice mail no busy voice mail  call back monday"
+      "notes": "ring<br>voice mail<br>voice mail<br>not connect<br>voice mail<br>voice mail<br>voice mail&nbsp; ringing ringing cx said call back after some time voice mail no busy voice mail  call back monday  voice mail"
     },
     {
       "lead_id": "56487316",
@@ -6886,7 +6886,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call disconnected<br>ringing<br>ringing<br>ringing Ring Disc the call"
+      "notes": "call disconnected<br>ringing<br>ringing<br>ringing Ring Disc the call Disc the call"
     },
     {
       "lead_id": "56666084",
@@ -8206,7 +8206,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call cut<br>RING voice mail"
+      "notes": "call cut<br>RING voice mail voice mail"
     },
     {
       "lead_id": "56637458",
@@ -12276,7 +12276,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12286,7 +12286,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "Discussed with Kapil 31 March 2025-30 cr 31 March 2026-35 cr current year projection- 40-50 cr NOB- Trading of TMT BAR PITCHED FOR PID ROI-15% CX WILL DO A IN PERSON MEETING TOMORROW BETWEEN 11-12PM"
     },
     {
       "lead_id": "57867988",
