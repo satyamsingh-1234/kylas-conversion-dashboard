@@ -1,12 +1,12 @@
 {
-  "timestamp": "04-Dec-2026 12:20:09 PM",
-  "updated_at_iso": "2026-12-04T12:20:09.453101+05:30",
+  "timestamp": "04-Dec-2026 12:36:53 PM",
+  "updated_at_iso": "2026-12-04T12:36:53.269401+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
     "delivered": "499,950",
     "delivery_rate": "60.1%",
-    "inbound_leads": 368,
+    "inbound_leads": 369,
     "ms": 86,
     "md": 50,
     "fl": 15,
@@ -15,7 +15,7 @@
     "file_login": 15,
     "total_spend": "₹74,556",
     "total_cost": 74556,
-    "cpl": "₹203",
+    "cpl": "₹202",
     "cost_ms": "₹867",
     "cost_fl": "₹4970",
     "kylas_stages": {
@@ -26,7 +26,7 @@
       "Disqualified": 41,
       "Meeting Done": 32,
       "Interested to Meet": 3,
-      "New Lead Lending": 19,
+      "New Lead Lending": 20,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
@@ -35,10 +35,10 @@
       "Renewal": 1
     },
     "pid_vs_bl": {
-      "pid": 323,
+      "pid": 324,
       "bl": 45,
-      "new_lead_total": 19,
-      "new_lead_pid": 17,
+      "new_lead_total": 20,
+      "new_lead_pid": 18,
       "new_lead_bl": 2
     }
   },
@@ -60,7 +60,7 @@
     "oct": {
       "sent": 88614,
       "deliv": 48332,
-      "leads": 157,
+      "leads": 158,
       "ms": 27,
       "md": 11,
       "fl": 2,
@@ -70,7 +70,7 @@
       "cost_fl": 4328
     },
     "growth": {
-      "leads": "+34.4%",
+      "leads": "+33.5%",
       "ms": "+118.5%",
       "fl": "+550.0%",
       "deliv": "+834.4%"
@@ -104,7 +104,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 218,
+          "leads": 219,
           "ms": 37,
           "md": 16,
           "fl": 5
@@ -2463,7 +2463,7 @@
       "sent": 149000,
       "delivered": 75000,
       "cost": 15750.0,
-      "leads": 114,
+      "leads": 115,
       "ms": 9,
       "md": 0,
       "fl": 0,
@@ -4572,7 +4572,7 @@
         "sent": 149000,
         "delivered": 75000,
         "cost": 15750.0,
-        "leads": 114,
+        "leads": 115,
         "ms": 9,
         "md": 0,
         "fl": 0,
@@ -12357,7 +12357,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Hitesh sir shared  8866222076-SHAILESH NARVANI will connect on them cx want call back at 11:30am today"
+      "notes": "Hitesh sir shared  8866222076-SHAILESH NARVANI will connect on them cx want call back at 11:30am today discussed with shailesh(Brother) last year turnover- 327 cr current year projection-200 cr nob- manufacturing and trading of edible oil pitched for PID ROI-14-15% Notes: turnover dip because he start new firm in which doing trading only incorporated 1 .5 years back and bharat enterprises he now only doing manufacturing trading:manufacturing-60:40 operating from rajkot and convinced him for virtual meeting"
     },
     {
       "lead_id": "57868744",
@@ -12725,6 +12725,30 @@
       "name": "MOHINDER KUMAR LAL .",
       "phone": "—",
       "company": "IRRH SPECIALTY CHEMICALS INDIA LTD",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_CP_Database_25Cr_3rdDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
+    },
+    {
+      "lead_id": "57896553",
+      "lsq_id": "",
+      "name": "Pankaj Acharya .",
+      "phone": "—",
+      "company": "Dhruvi Logistics Ltd",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
