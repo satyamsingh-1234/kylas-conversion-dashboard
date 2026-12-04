@@ -1,6 +1,6 @@
 {
-  "timestamp": "04-Dec-2026 01:06:11 PM",
-  "updated_at_iso": "2026-12-04T13:06:11.190680+05:30",
+  "timestamp": "04-Dec-2026 01:21:13 PM",
+  "updated_at_iso": "2026-12-04T13:21:13.047266+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
@@ -20,13 +20,13 @@
     "cost_fl": "₹4970",
     "kylas_stages": {
       "In Discussion (Lending)": 26,
-      "Not Interested": 82,
+      "Not Interested": 83,
       "Meeting Scheduled": 39,
       "Not Connected (New Lead Lending)": 113,
-      "Disqualified": 41,
+      "Disqualified": 42,
       "Meeting Done": 32,
       "Interested to Meet": 3,
-      "New Lead Lending": 19,
+      "New Lead Lending": 17,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
@@ -37,8 +37,8 @@
     "pid_vs_bl": {
       "pid": 324,
       "bl": 45,
-      "new_lead_total": 19,
-      "new_lead_pid": 17,
+      "new_lead_total": 17,
+      "new_lead_pid": 15,
       "new_lead_bl": 2
     }
   },
@@ -12155,7 +12155,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12165,7 +12165,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "not interested right now"
     },
     {
       "lead_id": "57866875",
@@ -12395,7 +12395,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12405,7 +12405,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "The CX used to work here but has now left the company."
     },
     {
       "lead_id": "57869273",
@@ -12645,7 +12645,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring"
+      "notes": "Ring No busy"
     },
     {
       "lead_id": "57891025",
@@ -12669,7 +12669,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back"
+      "notes": "call back No busy"
     },
     {
       "lead_id": "57894033",
