@@ -1,6 +1,6 @@
 {
-  "timestamp": "04-Dec-2026 04:40:02 PM",
-  "updated_at_iso": "2026-12-04T16:40:02.351686+05:30",
+  "timestamp": "04-Dec-2026 04:50:24 PM",
+  "updated_at_iso": "2026-12-04T16:50:24.258888+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
@@ -21,10 +21,10 @@
     "kylas_stages": {
       "In Discussion (Lending)": 27,
       "Not Interested": 84,
-      "Meeting Scheduled": 41,
-      "Not Connected (New Lead Lending)": 110,
+      "Meeting Scheduled": 40,
+      "Not Connected (New Lead Lending)": 109,
       "Disqualified": 45,
-      "Meeting Done": 33,
+      "Meeting Done": 34,
       "Interested to Meet": 4,
       "New Lead Lending": 13,
       "File Login on LoS": 5,
@@ -32,7 +32,8 @@
       "Closed Lost": 1,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
-      "Renewal": 1
+      "Renewal": 1,
+      "Pre-Approved Run (Thor)": 1
     },
     "pid_vs_bl": {
       "pid": 327,
@@ -10451,7 +10452,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-04 16:00:00",
       "meet_done": "",
       "file_login": "",
@@ -12779,7 +12780,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12789,7 +12790,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Discussed in Finance 31 March 2025-50 cr 31 March 2026-69 cr current year projection-90 cr NOB- Manufacturing of chemical pitched for PID ROI-1.25% Notes: cx will discussed with director and confirmed on whatsapp for virtual meeting"
+      "notes": "Discussed in Finance 31 March 2025-50 cr 31 March 2026-69 cr current year projection-90 cr NOB- Manufacturing of chemical pitched for PID ROI-1.25% Notes: cx will discussed with director and confirmed on whatsapp for virtual meeting Notes: cx confirmed on whatsapp for virtual meeting tomorrow at 11:30am"
     },
     {
       "lead_id": "57896553",
