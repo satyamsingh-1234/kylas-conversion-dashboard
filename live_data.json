@@ -1,44 +1,45 @@
 {
-  "timestamp": "04-Dec-2026 05:05:48 PM",
-  "updated_at_iso": "2026-12-04T17:05:48.769284+05:30",
+  "timestamp": "04-Dec-2026 06:46:30 PM",
+  "updated_at_iso": "2026-12-04T18:46:30.507067+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
     "delivered": "499,950",
     "delivery_rate": "60.1%",
     "inbound_leads": 372,
-    "ms": 91,
-    "md": 51,
+    "ms": 94,
+    "md": 53,
     "fl": 15,
-    "meeting_scheduled": 91,
-    "meeting_done": 51,
+    "meeting_scheduled": 94,
+    "meeting_done": 53,
     "file_login": 15,
     "total_spend": "₹74,556",
     "total_cost": 74556,
     "cpl": "₹200",
-    "cost_ms": "₹819",
+    "cost_ms": "₹793",
     "cost_fl": "₹4970",
     "kylas_stages": {
-      "In Discussion (Lending)": 26,
-      "Not Interested": 84,
-      "Meeting Scheduled": 42,
-      "Not Connected (New Lead Lending)": 109,
+      "In Discussion (Lending)": 25,
+      "Not Interested": 85,
+      "Meeting Scheduled": 44,
+      "Not Connected (New Lead Lending)": 111,
       "Disqualified": 45,
-      "Meeting Done": 34,
-      "Interested to Meet": 4,
-      "New Lead Lending": 13,
+      "Meeting Done": 35,
+      "Interested to Meet": 5,
+      "New Lead Lending": 6,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
-      "Renewal": 1
+      "Renewal": 1,
+      "Pre-Approved Run (Thor)": 1
     },
     "pid_vs_bl": {
       "pid": 327,
       "bl": 45,
-      "new_lead_total": 13,
-      "new_lead_pid": 11,
+      "new_lead_total": 6,
+      "new_lead_pid": 4,
       "new_lead_bl": 2
     }
   },
@@ -61,8 +62,8 @@
       "sent": 88614,
       "deliv": 48332,
       "leads": 161,
-      "ms": 32,
-      "md": 12,
+      "ms": 35,
+      "md": 14,
       "fl": 2,
       "cost": 8657,
       "cpl": 54,
@@ -71,7 +72,7 @@
     },
     "growth": {
       "leads": "+31.1%",
-      "ms": "+84.4%",
+      "ms": "+68.6%",
       "fl": "+550.0%",
       "deliv": "+834.4%"
     },
@@ -105,8 +106,8 @@
         },
         "SMS": {
           "leads": 222,
-          "ms": 42,
-          "md": 16,
+          "ms": 45,
+          "md": 18,
           "fl": 5
         },
         "WHATSAPP": {
@@ -2464,8 +2465,8 @@
       "delivered": 75000,
       "cost": 15750.0,
       "leads": 118,
-      "ms": 14,
-      "md": 0,
+      "ms": 17,
+      "md": 2,
       "fl": 0,
       "completed": "Yes",
       "campaign_live": "Yes",
@@ -4573,8 +4574,8 @@
         "delivered": 75000,
         "cost": 15750.0,
         "leads": 118,
-        "ms": 14,
-        "md": 0,
+        "ms": 17,
+        "md": 2,
         "fl": 0,
         "completed": "Yes",
         "campaign_live": "Yes",
@@ -4749,7 +4750,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy"
+      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy - cx is busy"
     },
     {
       "lead_id": "56638738",
@@ -5493,7 +5494,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx did not pick the call call back monday Ring disc the call"
+      "notes": "cx did not pick the call call back monday Ring disc the call No busy No busy"
     },
     {
       "lead_id": "56414083",
@@ -5613,7 +5614,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING Ring Ring ring"
+      "notes": "RINGING Ring Ring ring No busy"
     },
     {
       "lead_id": "56479292",
@@ -6813,7 +6814,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy RING ring ring ring, ring, ring"
+      "notes": "busy RING ring ring ring, ring, ring, ring"
     },
     {
       "lead_id": "56639907",
@@ -7053,7 +7054,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "No busy&nbsp;<br>Ring<br>Ring Ring Ring Ring"
+      "notes": "No busy&nbsp;<br>Ring<br>Ring Ring Ring Ring Ring"
     },
     {
       "lead_id": "56755966",
@@ -7115,7 +7116,7 @@
       "campaign": "LSQ_Final_Workable_25Cr_12thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -7125,7 +7126,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Disc the call Disc the call no busy"
+      "notes": "Disc the call Disc the call no busy Disc the call three times hence mark not interested"
     },
     {
       "lead_id": "56778313",
@@ -7149,7 +7150,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring,  ring ring, cx busienss petrol pump cx bto- 30cr cx busy family wedding cx back december  1st week"
+      "notes": "RING ring,  ring ring, cx busienss petrol pump cx bto- 30cr cx busy family wedding cx back december  1st week, ring"
     },
     {
       "lead_id": "56862287",
@@ -7331,7 +7332,7 @@
       "campaign": "LSQ_Final_Workable_25Cr_12thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -7341,7 +7342,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail"
+      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up"
     },
     {
       "lead_id": "57023569",
@@ -8445,7 +8446,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING BUSY, Provide CA Number - 9703797491- Vaishav  , Discuss With Director And Confirm Interssted Or Not , Company Turnover 575 Cr , Rating BBB- , Customer Want - 8 to 9% Roi ,  busy , Ringing , Ringing"
+      "notes": "Provide CA Number - 9703797491- Vaishav  , Discuss With Director And Confirm Interested Or Not , Company Turnover 575 Cr , Rating BBB- , Customer Want - 8 to 9% Roi ,  busy , Ringing , Ringing"
     },
     {
       "lead_id": "56764269",
@@ -10091,17 +10092,17 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-04 18:30:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back an hour"
+      "notes": "call back an hour Discuss with Personal Mob Director sunil he is Govt Road contractor turn over 90-90 cr dip due to govt not given any tender interested in PID ROI or PF inform as per policy he wants meet our financial advisor now location received on what's up meeting time today 6:30"
     },
     {
       "lead_id": "56417287",
@@ -10331,17 +10332,17 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-05 12:00:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, RING **Pay Later – Customer Discussion Update** - **Discussion With:** Narender Singh Bhati - **Business Profile:** Electronic Manufacturing & Trading - **Product:** Pay Later - **Last Year's BTO:** ₹30 Cr - **Current BTO:** ₹25 Cr+ - **Projected BTO:** ₹35 Cr - **Customer Interest:** Interested in Pay Later facility - **Meeting Schedule:** Saturday, 12:00 PM - **Meeting Location:** Toy City, Udyog Kendra, Plot No. 146, Ecotech III, Greater Noida, Uttar Pradesh – 201318 **Next Step:** Schedule a physical meeting with the customer on Saturday at 12:00 PM at the shared business location in Greater Noida."
     },
     {
       "lead_id": "56504259",
@@ -10389,21 +10390,21 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing"
+      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -"
     },
     {
       "lead_id": "56618770",
       "lsq_id": "676786",
       "name": "Omprakash Inani .",
       "phone": "—",
-      "company": "ROYAL CUSHION VINYL PRODUCTS LIMITED",
+      "company": "Natroyal Industries Private Limited",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10413,7 +10414,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "Discussed with CFO 31 March 2026-125 cr current year projection-150 cr NOB-  manufacturer, distributor, wholesaler and supplier of Accord Vinyl Flooring, Plank Vinyl Flooring and Wally Vinyl Flooring Pitched for PID ROI-15% CX IS INTERESTED FOR IN PERSON MEETING ON TUESDAY AFTER 11AM AS PER THE GIVEN ADDRESS 60 CD Shlok, Near Shivam Maruti Service Centre , Govt Ind Est,     Charkop, Kandivali West, Mumbai, MH 400 067"
     },
     {
       "lead_id": "56630181",
@@ -10453,10 +10454,10 @@
       "product": "PID (>25 Cr)",
       "stage": "Meeting Done",
       "meet_time": "2026-12-04 16:00:00",
-      "meet_done": "",
+      "meet_done": "2026-12-04 18:30:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -10557,7 +10558,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx said i am busy right now call back tomorrow Cx said hello and not response"
+      "notes": "cx said i am busy right now call back tomorrow Cx said hello and not response cx disconnect the call -"
     },
     {
       "lead_id": "56671061",
@@ -10883,12 +10884,12 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-04 17:00:00",
-      "meet_done": "",
+      "meet_done": "2026-12-04 12:00:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -11061,7 +11062,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "steel trading  bto- 29cr ........ projection 31cr ....... propritership firm cx pitch pid and pay later cvx interested for kyc"
+      "notes": "steel trading  bto- 29cr ........ projection 31cr ....... propritership firm cx pitch pid and pay later cvx interested for kyc DETAILS SHARE ON MAIL"
     },
     {
       "lead_id": "57116898",
@@ -11092,14 +11093,14 @@
       "lsq_id": "",
       "name": "Bhubneshwar .",
       "phone": "—",
-      "company": "Bhubneshwar . Enterprises",
+      "company": "bhu",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11109,7 +11110,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "busy"
     },
     {
       "lead_id": "57120272",
@@ -11140,24 +11141,24 @@
       "lsq_id": "",
       "name": "Anup goel .",
       "phone": "—",
-      "company": "...........................",
+      "company": "shree raj steel",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-07 12:00:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, ring As discuss with owner anup for pid cx business steel manufacturing and trading last year bto-77cr current bto-100cr+ projection 130cr . cx interested for PID and cx meet on monday as per gst location mundka delhi"
     },
     {
       "lead_id": "57254173",
@@ -11253,7 +11254,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, ring"
     },
     {
       "lead_id": "57864780",
@@ -11291,7 +11292,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11301,7 +11302,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "discussed with director 31 March 2025-48 cr 31 March 2026-28 cr(dip due to payment stuck from govt. side). current year projection-120 cr till now done -100 cr NOB-  EXISTING FACILITY-od-8 cr bob- busy -20 cr PITCHED FOR PID ROI-15% LET ME CHECK DOCUMENTS FIRST FOR PID"
     },
     {
       "lead_id": "57864826",
@@ -11315,7 +11316,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11325,7 +11326,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "during introduction cx want call back tomorrow between 1-2pm"
     },
     {
       "lead_id": "57864916",
@@ -11339,7 +11340,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11349,7 +11350,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "busy"
     },
     {
       "lead_id": "57864988",
@@ -11397,7 +11398,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "As discuss with shivam sangwan cx business medicien wholesale and trading bto-70cr projection 100cr cx currently busy in meeting call back after some time."
+      "notes": "As discuss with shivam sangwan cx business medicien wholesale and trading bto-70cr projection 100cr cx currently busy in meeting call back after some time. CALL BACK"
     },
     {
       "lead_id": "57865179",
@@ -11469,7 +11470,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, ring"
     },
     {
       "lead_id": "57865441",
@@ -11493,7 +11494,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  Ringing  ringing - call disc"
+      "notes": "ring  Ringing  ringing - call disc - CX IS BUSY"
     },
     {
       "lead_id": "57865446",
@@ -11541,7 +11542,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, RING"
     },
     {
       "lead_id": "57865516",
@@ -11829,7 +11830,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring"
+      "notes": "ring  ring -call ringing -"
     },
     {
       "lead_id": "57865737",
@@ -11853,7 +11854,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring RING"
     },
     {
       "lead_id": "57865739",
@@ -11908,7 +11909,7 @@
       "lsq_id": "",
       "name": "Sunil .",
       "phone": "—",
-      "company": "Bharat Enterprises",
+      "company": "Bharat Enterprises // RAMA INC",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
@@ -12251,7 +12252,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12261,7 +12262,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "busy"
     },
     {
       "lead_id": "57867987",
@@ -12299,7 +12300,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12309,7 +12310,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "Discussed with Director Turnover 31 March 2025-38 cr 31 March 2026-43 cr current year projection-50 cr Nob- Manufacturing of FABRICS PITCHED FOR PID ROI-15% CX WILL CONFIRM TOMORROW MORNING"
     },
     {
       "lead_id": "57867989",
