@@ -1,6 +1,6 @@
 {
-  "timestamp": "04-Dec-2026 03:05:38 PM",
-  "updated_at_iso": "2026-12-04T15:05:38.642443+05:30",
+  "timestamp": "04-Dec-2026 04:40:02 PM",
+  "updated_at_iso": "2026-12-04T16:40:02.351686+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
@@ -19,26 +19,26 @@
     "cost_ms": "₹838",
     "cost_fl": "₹4970",
     "kylas_stages": {
-      "In Discussion (Lending)": 26,
-      "Not Interested": 83,
+      "In Discussion (Lending)": 27,
+      "Not Interested": 84,
       "Meeting Scheduled": 41,
-      "Not Connected (New Lead Lending)": 111,
-      "Disqualified": 43,
+      "Not Connected (New Lead Lending)": 110,
+      "Disqualified": 45,
       "Meeting Done": 33,
-      "Interested to Meet": 3,
-      "New Lead Lending": 18,
+      "Interested to Meet": 4,
+      "New Lead Lending": 13,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
       "File Login on LoS Pending": 1,
-      "Future Lead": 2,
+      "Future Lead": 3,
       "Renewal": 1
     },
     "pid_vs_bl": {
       "pid": 327,
       "bl": 45,
-      "new_lead_total": 18,
-      "new_lead_pid": 16,
+      "new_lead_total": 13,
+      "new_lead_pid": 11,
       "new_lead_bl": 2
     }
   },
@@ -5301,7 +5301,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "In discussion with sales desk"
+      "notes": "CX DISCONNECT THE CALL"
     },
     {
       "lead_id": "57208506",
@@ -5339,7 +5339,7 @@
       "campaign": "LSQ_25Cr_Industry_17thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -5349,7 +5349,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "TURN OVER - 33 CR - BUSS - MANUFUTURING FILTER OIL - BV - 1986 CR - REQ - 1 CR - 1.2 % 1.3 % 45  CR PROJECTION - MONDAY 3 BHEJE FINANCE MANAGER -"
     },
     {
       "lead_id": "57358053",
@@ -5517,7 +5517,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Not reachable VOICEMAIL RINGNING voicemail voicemail VOICEMAIL cx said call back after 3:30 pm"
+      "notes": "Not reachable - CALL RINGING  VOICEMAIL RINGNING voicemail voicemail VOICEMAIL cx said call back after 3:30 pm"
     },
     {
       "lead_id": "56420099",
@@ -5733,7 +5733,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "client said machine looms Manufeture of Machine looms turn over 13 cr interested in DOD roi PF inform as per policy he will share the documents Ring Ring"
+      "notes": "client said machine looms Manufeture of Machine looms turn over 13 cr interested in DOD roi PF inform as per policy he will share the documents Ring Ring RIng"
     },
     {
       "lead_id": "57052187",
@@ -5949,7 +5949,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING RINGING ringing"
+      "notes": "RINGING RINGING RINGING -CX DISCONNECT THE CALL ` RINGING ringing"
     },
     {
       "lead_id": "56552942",
@@ -6021,7 +6021,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL Disconnect CALL DISCONNECT CALL DISCONNECT BY CX BUSY ring voicemail"
+      "notes": "CALL Disconnect CALL DISCONNECT - CX IS BUSY  CALL DISCONNECT BY CX BUSY ring voicemail"
     },
     {
       "lead_id": "56616872",
@@ -7533,7 +7533,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy"
+      "notes": "Busy - CX NUMBER IS BUSY"
     },
     {
       "lead_id": "57114220",
@@ -10029,7 +10029,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing<br>ivr - CALL RIUNGING - CALL RINGING"
+      "notes": "CALL BACK 14 DECEMBER MONAY CALL BACK CUSTOMER IS GOING OUT OFF STATION -"
     },
     {
       "lead_id": "56393212",
@@ -10091,7 +10091,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10101,7 +10101,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "call back an hour"
     },
     {
       "lead_id": "56417287",
@@ -10197,7 +10197,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing RINGING RINGING"
+      "notes": "ringing RINGING RINGING  cx is busy"
     },
     {
       "lead_id": "56486720",
@@ -10749,7 +10749,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not answered , ringing"
+      "notes": "not answered , ringing - CX IS BUSY`RINGING"
     },
     {
       "lead_id": "56773056",
@@ -10797,7 +10797,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx said call back after 7 dec cx is busy on family fusation"
+      "notes": "cx said call back after 7 dec cx is busy on family function"
     },
     {
       "lead_id": "56775008",
@@ -10869,7 +10869,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RINGING"
+      "notes": "CALL RINGING - CX IS BUSY ANOTHER CALL -"
     },
     {
       "lead_id": "57073126",
@@ -11565,12 +11565,12 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINING  RINGING"
+      "notes": "RINING  RINGING RINGING"
     },
     {
       "lead_id": "57865535",
       "lsq_id": "",
-      "name": "Mitlesh .",
+      "name": "Mitlesh Kumar",
       "phone": "—",
       "company": "Nannai mal janki das",
       "turnover": "Above ₹25 Cr",
@@ -11589,7 +11589,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING"
+      "notes": "RINGING RINGING RINGING"
     },
     {
       "lead_id": "57865537",
@@ -11709,7 +11709,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Number busy"
+      "notes": "Number busy switch off"
     },
     {
       "lead_id": "57865589",
@@ -11740,7 +11740,7 @@
       "lsq_id": "",
       "name": "Nirmal Singh .",
       "phone": "—",
-      "company": "N johnson engineering",
+      "company": "N Johnson Engineering",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
@@ -11771,7 +11771,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11781,7 +11781,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing"
+      "notes": "ringing -NOT INTERESTED FOR PID"
     },
     {
       "lead_id": "57865620",
@@ -11877,7 +11877,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING"
+      "notes": "RINGING RINGING call ringing"
     },
     {
       "lead_id": "57866321",
@@ -11901,7 +11901,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarding voice mail - call ringing"
+      "notes": "call forwarding voice mail - call ringing- call ringing"
     },
     {
       "lead_id": "57866330",
@@ -11915,7 +11915,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11925,7 +11925,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call ringing - cx is busy another call"
+      "notes": "BUSS -TEXTTILES EXPORTS - BV - 12 YRS TURN OVER 50 CR - REQ 3-4 CR - PID -THANE -MONDAY - 01 SE 2 BHEJE -150 CR PROJECTION - 60 CR CROSS -ROI IS PITCH 1.2 TO 1.3 % PER MONTH"
     },
     {
       "lead_id": "57866334",
@@ -12021,7 +12021,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX CALL RINGING"
+      "notes": "CX CALL RINGING - CALL RINGING"
     },
     {
       "lead_id": "57866439",
@@ -12050,7 +12050,7 @@
     {
       "lead_id": "57866506",
       "lsq_id": "",
-      "name": "sawinder singh .",
+      "name": "sawinder singh",
       "phone": "—",
       "company": "Ansh fabrics",
       "turnover": "Above ₹25 Cr",
@@ -12059,7 +12059,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12069,7 +12069,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring"
+      "notes": "buss - job sallery 35k company  - personal loan required"
     },
     {
       "lead_id": "57866542",
@@ -12093,7 +12093,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing"
+      "notes": "Ringing Ringing"
     },
     {
       "lead_id": "57866550",
@@ -12117,7 +12117,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing"
+      "notes": "Ringing - BUSY ANOTHER CALL"
     },
     {
       "lead_id": "57866567",
@@ -12717,7 +12717,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back No busy"
+      "notes": "call back No busy discuss on what's up call call back tomorrow he is busy"
     },
     {
       "lead_id": "57894033",
@@ -12731,7 +12731,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12741,7 +12741,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "duplicate lead id with contact number- 861 963 5340"
     },
     {
       "lead_id": "57894054",
@@ -12779,7 +12779,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12789,7 +12789,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "Discussed in Finance 31 March 2025-50 cr 31 March 2026-69 cr current year projection-90 cr NOB- Manufacturing of chemical pitched for PID ROI-1.25% Notes: cx will discussed with director and confirmed on whatsapp for virtual meeting"
     },
     {
       "lead_id": "57896553",
@@ -12803,7 +12803,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Future Lead",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12813,7 +12813,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "discussed with owner company incorporated in aug-2025 but in operation in nov 2025 in 5 months done-6 cr current year projection-10  cr nob- service provider"
     },
     {
       "lead_id": "57900467",
@@ -12827,7 +12827,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12837,7 +12837,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "RING"
     },
     {
       "lead_id": "56388628",
@@ -12957,7 +12957,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Lokesh Remarks- I am putting these leads on disqualified because business vintage is less than 2 Years ..&nbsp; , ringing"
+      "notes": "Lokesh Remarks- I am putting these leads on disqualified because business vintage is less than 2 Years ..&nbsp; , ringing - call ringing"
     },
     {
       "lead_id": "56702038",
