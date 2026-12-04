@@ -1,12 +1,12 @@
 {
-  "timestamp": "04-Dec-2026 02:50:37 PM",
-  "updated_at_iso": "2026-12-04T14:50:37.672520+05:30",
+  "timestamp": "04-Dec-2026 03:05:38 PM",
+  "updated_at_iso": "2026-12-04T15:05:38.642443+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "832,417",
     "delivered": "499,950",
     "delivery_rate": "60.1%",
-    "inbound_leads": 371,
+    "inbound_leads": 372,
     "ms": 89,
     "md": 51,
     "fl": 15,
@@ -15,18 +15,18 @@
     "file_login": 15,
     "total_spend": "₹74,556",
     "total_cost": 74556,
-    "cpl": "₹201",
+    "cpl": "₹200",
     "cost_ms": "₹838",
     "cost_fl": "₹4970",
     "kylas_stages": {
       "In Discussion (Lending)": 26,
       "Not Interested": 83,
       "Meeting Scheduled": 41,
-      "Not Connected (New Lead Lending)": 110,
-      "Disqualified": 42,
+      "Not Connected (New Lead Lending)": 111,
+      "Disqualified": 43,
       "Meeting Done": 33,
       "Interested to Meet": 3,
-      "New Lead Lending": 19,
+      "New Lead Lending": 18,
       "File Login on LoS": 5,
       "Interested for KYC": 4,
       "Closed Lost": 1,
@@ -35,10 +35,10 @@
       "Renewal": 1
     },
     "pid_vs_bl": {
-      "pid": 326,
+      "pid": 327,
       "bl": 45,
-      "new_lead_total": 19,
-      "new_lead_pid": 17,
+      "new_lead_total": 18,
+      "new_lead_pid": 16,
       "new_lead_bl": 2
     }
   },
@@ -60,7 +60,7 @@
     "oct": {
       "sent": 88614,
       "deliv": 48332,
-      "leads": 160,
+      "leads": 161,
       "ms": 30,
       "md": 12,
       "fl": 2,
@@ -70,7 +70,7 @@
       "cost_fl": 4328
     },
     "growth": {
-      "leads": "+31.9%",
+      "leads": "+31.1%",
       "ms": "+96.7%",
       "fl": "+550.0%",
       "deliv": "+834.4%"
@@ -104,7 +104,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 221,
+          "leads": 222,
           "ms": 40,
           "md": 16,
           "fl": 5
@@ -2463,7 +2463,7 @@
       "sent": 149000,
       "delivered": 75000,
       "cost": 15750.0,
-      "leads": 117,
+      "leads": 118,
       "ms": 12,
       "md": 0,
       "fl": 0,
@@ -4572,7 +4572,7 @@
         "sent": 149000,
         "delivered": 75000,
         "cost": 15750.0,
-        "leads": 117,
+        "leads": 118,
         "ms": 12,
         "md": 0,
         "fl": 0,
@@ -10512,6 +10512,30 @@
       "notes": "RINGING<br>no need"
     },
     {
+      "lead_id": "56667209",
+      "lsq_id": "587038",
+      "name": "Subhash gupta .",
+      "phone": "—",
+      "company": "1.PATRON DIGITAL LIFESTYLE 2.BOMBAY PHOTO STORES",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_CP_Database_25Cr_3rdDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Not Connected (New Lead Lending)",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "ring"
+    },
+    {
       "lead_id": "56670148",
       "lsq_id": "592674",
       "name": "narendra nagar .",
@@ -11469,7 +11493,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing  ringing - call disc"
+      "notes": "ring  Ringing  ringing - call disc"
     },
     {
       "lead_id": "57865446",
@@ -13499,7 +13523,7 @@
       "campaign": "TReDS_BBB-&above_02ndNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13509,7 +13533,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Test Lead"
+      "notes": "TESTING LEAD"
     }
   ]
 }
