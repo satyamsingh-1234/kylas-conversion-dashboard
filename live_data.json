@@ -1,28 +1,28 @@
 {
-  "timestamp": "05-Dec-2026 11:39:55 AM",
-  "updated_at_iso": "2026-12-05T11:39:55.625733+05:30",
+  "timestamp": "05-Dec-2026 11:50:49 AM",
+  "updated_at_iso": "2026-12-05T11:50:49.695434+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
     "delivered": "551,751",
     "delivery_rate": "61.8%",
     "inbound_leads": 374,
-    "ms": 96,
+    "ms": 97,
     "md": 57,
     "fl": 15,
-    "meeting_scheduled": 96,
+    "meeting_scheduled": 97,
     "meeting_done": 57,
     "file_login": 15,
     "total_spend": "₹85,470",
     "total_cost": 85470,
     "cpl": "₹229",
-    "cost_ms": "₹890",
+    "cost_ms": "₹881",
     "cost_fl": "₹5698",
     "kylas_stages": {
       "In Discussion (Lending)": 24,
       "Not Interested": 86,
-      "Meeting Scheduled": 43,
-      "Not Connected (New Lead Lending)": 112,
+      "Meeting Scheduled": 44,
+      "Not Connected (New Lead Lending)": 111,
       "Disqualified": 47,
       "Meeting Done": 38,
       "Interested to Meet": 4,
@@ -62,7 +62,7 @@
       "sent": 88614,
       "deliv": 48332,
       "leads": 163,
-      "ms": 36,
+      "ms": 37,
       "md": 16,
       "fl": 2,
       "cost": 8657,
@@ -72,7 +72,7 @@
     },
     "growth": {
       "leads": "+29.4%",
-      "ms": "+66.7%",
+      "ms": "+62.2%",
       "fl": "+550.0%",
       "deliv": "+941.6%"
     },
@@ -106,7 +106,7 @@
         },
         "SMS": {
           "leads": 224,
-          "ms": 46,
+          "ms": 47,
           "md": 20,
           "fl": 5
         },
@@ -2418,7 +2418,7 @@
       "delivered": 83392,
       "cost": 17512.0,
       "leads": 120,
-      "ms": 18,
+      "ms": 19,
       "md": 4,
       "fl": 0,
       "completed": "Yes",
@@ -4574,7 +4574,7 @@
         "delivered": 83392,
         "cost": 17512.0,
         "leads": 120,
-        "ms": 18,
+        "ms": 19,
         "md": 4,
         "fl": 0,
         "completed": "Yes",
@@ -7342,7 +7342,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy"
+      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy voice mail"
     },
     {
       "lead_id": "57023569",
@@ -12300,17 +12300,17 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-05 12:30:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Discussed with Kapil 31 March 2025-30 cr 31 March 2026-35 cr current year projection- 40-50 cr NOB- Trading of TMT BAR PITCHED FOR PID ROI-15% CX WILL DO A IN PERSON MEETING TOMORROW BETWEEN 11-12PM cx want virtual meeting at 11:30am"
+      "notes": "Discussed with Kapil 31 March 2025-30 cr 31 March 2026-35 cr current year projection- 40-50 cr NOB- Trading of TMT BAR PITCHED FOR PID ROI-15% CX WILL DO A IN PERSON MEETING TOMORROW BETWEEN 11-12PM cx want virtual meeting at 11:30am cx confirmed on whatsapp will do a virtual meeting at 12:30pm  \"vijayshreesteeljaipur@gmail.com\""
     },
     {
       "lead_id": "57867988",
@@ -12718,7 +12718,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring No busy"
+      "notes": "Ring No busy ring"
     },
     {
       "lead_id": "57891025",
