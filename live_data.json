@@ -1,6 +1,6 @@
 {
-  "timestamp": "05-Dec-2026 01:50:26 PM",
-  "updated_at_iso": "2026-12-05T13:50:26.231092+05:30",
+  "timestamp": "05-Dec-2026 02:05:20 PM",
+  "updated_at_iso": "2026-12-05T14:05:20.075206+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -7078,7 +7078,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy"
     },
     {
       "lead_id": "56769664",
@@ -7198,7 +7198,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring, ring, ring  RING busy not reachable ringing"
+      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau"
     },
     {
       "lead_id": "57022181",
@@ -8062,7 +8062,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RECEIVED AND DISCONNECTED BY CX DURING INTRODUCTION ringing not reachable NOT REACHABLE DIRECT CALL- CX IS DRIVING AND WANT CALL BACK AT 3:30PM TODAY ringing not reachable"
+      "notes": "CALL RECEIVED AND DISCONNECTED BY CX DURING INTRODUCTION ringing not reachable NOT REACHABLE DIRECT CALL- CX IS DRIVING AND WANT CALL BACK AT 3:30PM TODAY ringing not reachable ringing"
     },
     {
       "lead_id": "56673147",
@@ -8590,7 +8590,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing ringing ringing"
+      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy"
     },
     {
       "lead_id": "56984199",
@@ -8686,7 +8686,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ringing direct call- ringing ringing"
+      "notes": "ring ringing direct call- ringing ringing ringing"
     },
     {
       "lead_id": "56712047",
@@ -9382,7 +9382,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy"
+      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable"
     },
     {
       "lead_id": "56876521",
@@ -11926,7 +11926,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarding voice mail - call ringing- call ringing"
+      "notes": "call forwarding voice mail - call ringing- call ringing - call ringing -"
     },
     {
       "lead_id": "57866330",
