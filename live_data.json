@@ -1,30 +1,30 @@
 {
-  "timestamp": "05-Dec-2026 02:35:21 PM",
-  "updated_at_iso": "2026-12-05T14:35:21.700654+05:30",
+  "timestamp": "05-Dec-2026 03:57:41 PM",
+  "updated_at_iso": "2026-12-05T15:57:41.938943+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
     "delivered": "551,751",
     "delivery_rate": "61.8%",
-    "inbound_leads": 374,
-    "ms": 98,
-    "md": 57,
+    "inbound_leads": 375,
+    "ms": 99,
+    "md": 59,
     "fl": 17,
-    "meeting_scheduled": 98,
-    "meeting_done": 57,
+    "meeting_scheduled": 99,
+    "meeting_done": 59,
     "file_login": 17,
     "total_spend": "₹85,470",
     "total_cost": 85470,
-    "cpl": "₹229",
-    "cost_ms": "₹872",
+    "cpl": "₹228",
+    "cost_ms": "₹863",
     "cost_fl": "₹5028",
     "kylas_stages": {
-      "In Discussion (Lending)": 26,
-      "Not Interested": 86,
-      "Meeting Scheduled": 45,
-      "Not Connected (New Lead Lending)": 108,
+      "In Discussion (Lending)": 27,
+      "Not Interested": 88,
+      "Meeting Scheduled": 44,
+      "Not Connected (New Lead Lending)": 106,
       "Disqualified": 47,
-      "Meeting Done": 38,
+      "Meeting Done": 39,
       "Interested to Meet": 4,
       "New Lead Lending": 5,
       "File Login on LoS": 4,
@@ -36,7 +36,7 @@
       "Pre-Approved Run (Thor)": 1
     },
     "pid_vs_bl": {
-      "pid": 329,
+      "pid": 330,
       "bl": 45,
       "new_lead_total": 5,
       "new_lead_pid": 3,
@@ -51,7 +51,7 @@
       "deliv": 503419,
       "leads": 211,
       "ms": 60,
-      "md": 41,
+      "md": 43,
       "fl": 15,
       "cost": 76813,
       "cpl": 364,
@@ -61,8 +61,8 @@
     "oct": {
       "sent": 88614,
       "deliv": 48332,
-      "leads": 163,
-      "ms": 38,
+      "leads": 164,
+      "ms": 39,
       "md": 16,
       "fl": 2,
       "cost": 8657,
@@ -71,8 +71,8 @@
       "cost_fl": 4328
     },
     "growth": {
-      "leads": "+29.4%",
-      "ms": "+57.9%",
+      "leads": "+28.7%",
+      "ms": "+53.8%",
       "fl": "+650.0%",
       "deliv": "+941.6%"
     },
@@ -81,7 +81,7 @@
         "EMAIL": {
           "leads": 140,
           "ms": 47,
-          "md": 34,
+          "md": 36,
           "fl": 10
         },
         "SMS": {
@@ -101,12 +101,12 @@
         "EMAIL": {
           "leads": 150,
           "ms": 50,
-          "md": 37,
+          "md": 39,
           "fl": 10
         },
         "SMS": {
-          "leads": 224,
-          "ms": 48,
+          "leads": 225,
+          "ms": 49,
           "md": 20,
           "fl": 7
         },
@@ -123,7 +123,7 @@
         "camp_name": "LSQ_Final_Workable_25Cr_12thNov",
         "leads": 36,
         "ms": 13,
-        "md": 11,
+        "md": 12,
         "fl": 3,
         "channel": "EMAIL",
         "date": "12th Nov",
@@ -315,7 +315,7 @@
         "camp_name": "LSQ_Mumbai_25Cr_13thNov26",
         "leads": 5,
         "ms": 4,
-        "md": 3,
+        "md": 4,
         "fl": 1,
         "channel": "EMAIL",
         "date": "13th Nov",
@@ -1195,7 +1195,7 @@
       "cost": 2850.0,
       "leads": 36,
       "ms": 13,
-      "md": 11,
+      "md": 12,
       "fl": 3,
       "completed": "Yes",
       "campaign_live": "Yes",
@@ -1289,7 +1289,7 @@
       "cost": 1658.0,
       "leads": 5,
       "ms": 4,
-      "md": 3,
+      "md": 4,
       "fl": 1,
       "completed": "Yes",
       "campaign_live": "Yes",
@@ -2417,8 +2417,8 @@
       "sent": 149806,
       "delivered": 83392,
       "cost": 17512.0,
-      "leads": 120,
-      "ms": 20,
+      "leads": 121,
+      "ms": 21,
       "md": 4,
       "fl": 0,
       "completed": "Yes",
@@ -3331,7 +3331,7 @@
         "cost": 1658.0,
         "leads": 5,
         "ms": 4,
-        "md": 3,
+        "md": 4,
         "fl": 1,
         "completed": "Yes",
         "campaign_live": "Yes",
@@ -3427,7 +3427,7 @@
         "cost": 2850.0,
         "leads": 36,
         "ms": 13,
-        "md": 11,
+        "md": 12,
         "fl": 3,
         "completed": "Yes",
         "campaign_live": "Yes",
@@ -4573,8 +4573,8 @@
         "sent": 149806,
         "delivered": 83392,
         "cost": 17512.0,
-        "leads": 120,
-        "ms": 20,
+        "leads": 121,
+        "ms": 21,
         "md": 4,
         "fl": 0,
         "completed": "Yes",
@@ -7236,15 +7236,15 @@
       "campaign": "LSQ_Final_Workable_25Cr_12thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-11-17 12:15:00",
-      "meet_done": "",
+      "meet_done": "2026-11-18 15:30:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": true,
-      "is_md_nov": false,
+      "is_md_nov": true,
       "is_fl_nov": false,
       "notes": "busy Company Based on Bhubaneshwar Discussed in Finance Department last year turnover-112 cr current year projection-130 cr Nob-govt.contractor credit rating as per customer-BBB- Pitched for PID ROI Quoted- 13-15% & 11-13% Annually cx is interested to do a virtual meeting tomorrow between 12-12:30Pm. bichitra@unicornindia.in"
     },
@@ -8014,7 +8014,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING ring busy"
+      "notes": "ring RING ring busy ringing"
     },
     {
       "lead_id": "57464229",
@@ -8086,7 +8086,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING call disconnected due to network issue direct call- ringing"
+      "notes": "RING call disconnected due to network issue direct call- ringing not reachable"
     },
     {
       "lead_id": "57022181",
@@ -8422,7 +8422,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing"
+      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction"
     },
     {
       "lead_id": "56707388",
@@ -8654,13 +8654,13 @@
       "product": "PID (>25 Cr)",
       "stage": "Meeting Scheduled",
       "meet_time": "2026-11-14 11:30:00",
-      "meet_done": "",
+      "meet_done": "2026-12-04 17:00:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": true,
-      "is_md_nov": false,
+      "is_md_nov": true,
       "is_fl_nov": false,
       "notes": "Name :-Manjunath  Phone Number:- 9867060615 BTO -47+cr plus  Nature of Business -servies provieder  Product Pitched -PID Meeting Time-11:30 PM  Remarks - Discussed with customer , He is interested to meet for PID Business is  Meeting Time Given  11:30 Pm  I spoke with the customer regarding pid/ . The customer is interested in the product, and I pitched an ROI of 13to15% The customer INTERESTED TO VIRTUAL METING vbicatering@gmail.com"
     },
@@ -9070,7 +9070,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING, ring, RING, ring ringing not reachable"
+      "notes": "ring RING, ring, RING, ring ringing not reachable ringing"
     },
     {
       "lead_id": "56709472",
@@ -9166,7 +9166,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring RING ring RING, irng busy"
+      "notes": "ring  ring RING ring RING, irng busy not reachable"
     },
     {
       "lead_id": "56834480",
@@ -10081,6 +10081,30 @@
       "notes": "CX CUT THE CALL -&nbsp;<br>ringing<br>ringing<br>ringing<br>call dscnctd , ringing"
     },
     {
+      "lead_id": "56395658",
+      "lsq_id": "274105",
+      "name": "Asdfg .",
+      "phone": "—",
+      "company": "Kiran Enterprises",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_CP_Database_25Cr_3rdDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Not Interested",
+      "meet_time": "2025-12-17 00:00:00",
+      "meet_done": "",
+      "file_login": "",
+      "ms": true,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
+    },
+    {
       "lead_id": "56404528",
       "lsq_id": "310747",
       "name": "Ankit Thakar .",
@@ -10150,7 +10174,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RINGING -&nbsp;<br>ringing<br>ringing DISCUSS WITH VIKAS KALRA LAST YEAR TURNOVER-66 CR CURRENT YEAR PROJECTION-80 CR NOB- STEEL TRADING PITCHED FOR PID ROI -15% NOTES: ROI SENSITIVE AND NOT INTERESTED FOR THIS RATE AND TRY CONVINCED HIM FOR VIRTUAL MEETING WILL CONNECT TOMORROW"
+      "notes": "CALL RINGING -&nbsp;<br>ringing<br>ringing DISCUSS WITH VIKAS KALRA LAST YEAR TURNOVER-66 CR CURRENT YEAR PROJECTION-80 CR NOB- STEEL TRADING PITCHED FOR PID ROI -15% NOTES: ROI SENSITIVE AND NOT INTERESTED FOR THIS RATE AND TRY CONVINCED HIM FOR VIRTUAL MEETING WILL CONNECT TOMORROW ringing"
     },
     {
       "lead_id": "56428290",
@@ -11052,7 +11076,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11062,7 +11086,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "BUSY"
+      "notes": "BUSY Discussed in Ankit (Finance) last year -20 cr current year projection-22 cr nob-flour mill manufacturing unit pitched for PID AND PAYLATER ROI-1.25% cx will share email on whatsapp and will try to do a virtual meeting on monday once received a confirmation from cx side"
     },
     {
       "lead_id": "57102747",
@@ -11700,7 +11724,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11710,7 +11734,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "just brief about the company details and call disconnected by cx again try but busy"
+      "notes": "just brief about the company details and call disconnected by cx again try but busy during introduction cx told nhi krna hai rehne do and disconnected the call"
     },
     {
       "lead_id": "57865588",
@@ -13102,7 +13126,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy"
+      "notes": "busy busy ringing"
     },
     {
       "lead_id": "57662694",
