@@ -1,27 +1,27 @@
 {
-  "timestamp": "05-Dec-2026 04:05:12 PM",
-  "updated_at_iso": "2026-12-05T16:05:12.320260+05:30",
+  "timestamp": "05-Dec-2026 04:19:53 PM",
+  "updated_at_iso": "2026-12-05T16:19:53.107456+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
     "delivered": "551,751",
     "delivery_rate": "61.8%",
     "inbound_leads": 375,
-    "ms": 99,
+    "ms": 100,
     "md": 59,
     "fl": 17,
-    "meeting_scheduled": 99,
+    "meeting_scheduled": 100,
     "meeting_done": 59,
     "file_login": 17,
     "total_spend": "₹85,470",
     "total_cost": 85470,
     "cpl": "₹228",
-    "cost_ms": "₹863",
+    "cost_ms": "₹855",
     "cost_fl": "₹5028",
     "kylas_stages": {
       "In Discussion (Lending)": 27,
       "Not Interested": 88,
-      "Meeting Scheduled": 44,
+      "Meeting Scheduled": 45,
       "Not Connected (New Lead Lending)": 106,
       "Disqualified": 47,
       "Meeting Done": 39,
@@ -32,8 +32,7 @@
       "Closed Lost": 1,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
-      "Renewal": 1,
-      "Pre-Approved Run (Thor)": 1
+      "Renewal": 1
     },
     "pid_vs_bl": {
       "pid": 330,
@@ -62,7 +61,7 @@
       "sent": 88614,
       "deliv": 48332,
       "leads": 164,
-      "ms": 39,
+      "ms": 40,
       "md": 16,
       "fl": 2,
       "cost": 8657,
@@ -72,7 +71,7 @@
     },
     "growth": {
       "leads": "+28.7%",
-      "ms": "+53.8%",
+      "ms": "+50.0%",
       "fl": "+650.0%",
       "deliv": "+941.6%"
     },
@@ -106,7 +105,7 @@
         },
         "SMS": {
           "leads": 225,
-          "ms": 49,
+          "ms": 50,
           "md": 20,
           "fl": 7
         },
@@ -2418,7 +2417,7 @@
       "delivered": 83392,
       "cost": 17512.0,
       "leads": 121,
-      "ms": 21,
+      "ms": 22,
       "md": 4,
       "fl": 0,
       "completed": "Yes",
@@ -4574,7 +4573,7 @@
         "delivered": 83392,
         "cost": 17512.0,
         "leads": 121,
-        "ms": 21,
+        "ms": 22,
         "md": 4,
         "fl": 0,
         "completed": "Yes",
@@ -4750,7 +4749,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy - cx is busy"
+      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy - cx is busy - cx is busy"
     },
     {
       "lead_id": "56638738",
@@ -10606,7 +10605,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx said i am busy right now call back tomorrow Cx said hello and not response cx disconnect the call -"
+      "notes": "cx said i am busy right now call back tomorrow Cx said hello and not response cx disconnect the call -cx disconnect the call -"
     },
     {
       "lead_id": "56671061",
@@ -11878,7 +11877,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring -call ringing -"
+      "notes": "ring  ring -call ringing -cx is busy"
     },
     {
       "lead_id": "57865737",
@@ -12348,17 +12347,17 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Pre-Approved Run (Thor)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-07 11:30:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Discussed with Director Turnover 31 March 2025-38 cr 31 March 2026-43 cr current year projection-50 cr Nob- Manufacturing of FABRICS PITCHED FOR PID ROI-15% CX WILL CONFIRM TOMORROW MORNING ringing ringing"
+      "notes": "Discussed with Director Turnover 31 March 2025-38 cr 31 March 2026-43 cr current year projection-50 cr Nob- Manufacturing of FABRICS PITCHED FOR PID ROI-15% CX WILL CONFIRM TOMORROW MORNING ringing ringing cx is agree to do a virtual meeting on monday at 11:30am azeez_fabrics62@hotmail.com"
     },
     {
       "lead_id": "57867989",
