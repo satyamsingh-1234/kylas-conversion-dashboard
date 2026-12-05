@@ -1,27 +1,27 @@
 {
-  "timestamp": "05-Dec-2026 06:05:31 PM",
-  "updated_at_iso": "2026-12-05T18:05:31.415874+05:30",
+  "timestamp": "05-Dec-2026 06:20:47 PM",
+  "updated_at_iso": "2026-12-05T18:20:47.623977+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
     "delivered": "551,751",
     "delivery_rate": "61.8%",
     "inbound_leads": 376,
-    "ms": 100,
+    "ms": 101,
     "md": 59,
     "fl": 17,
-    "meeting_scheduled": 100,
+    "meeting_scheduled": 101,
     "meeting_done": 59,
     "file_login": 17,
     "total_spend": "₹85,470",
     "total_cost": 85470,
     "cpl": "₹227",
-    "cost_ms": "₹855",
+    "cost_ms": "₹846",
     "cost_fl": "₹5028",
     "kylas_stages": {
       "In Discussion (Lending)": 27,
       "Not Interested": 88,
-      "Meeting Scheduled": 45,
+      "Meeting Scheduled": 46,
       "Not Connected (New Lead Lending)": 105,
       "Disqualified": 47,
       "Meeting Done": 39,
@@ -32,8 +32,7 @@
       "Closed Lost": 1,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
-      "Renewal": 1,
-      "Pre-Approved Run (Thor)": 1
+      "Renewal": 1
     },
     "pid_vs_bl": {
       "pid": 331,
@@ -62,7 +61,7 @@
       "sent": 88614,
       "deliv": 48332,
       "leads": 165,
-      "ms": 40,
+      "ms": 41,
       "md": 16,
       "fl": 2,
       "cost": 8657,
@@ -72,7 +71,7 @@
     },
     "growth": {
       "leads": "+27.9%",
-      "ms": "+50.0%",
+      "ms": "+46.3%",
       "fl": "+650.0%",
       "deliv": "+941.6%"
     },
@@ -106,7 +105,7 @@
         },
         "SMS": {
           "leads": 226,
-          "ms": 50,
+          "ms": 51,
           "md": 20,
           "fl": 7
         },
@@ -2418,7 +2417,7 @@
       "delivered": 83392,
       "cost": 17512.0,
       "leads": 122,
-      "ms": 22,
+      "ms": 23,
       "md": 4,
       "fl": 0,
       "completed": "Yes",
@@ -4574,7 +4573,7 @@
         "delivered": 83392,
         "cost": 17512.0,
         "leads": 122,
-        "ms": 22,
+        "ms": 23,
         "md": 4,
         "fl": 0,
         "completed": "Yes",
@@ -6286,7 +6285,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx busy in meeting details send on whatsapp not reachable not reachable"
+      "notes": "cx busy in meeting details send on whatsapp not reachable not reachable not reachable"
     },
     {
       "lead_id": "56548265",
@@ -6550,7 +6549,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Switch off Switch off busy"
+      "notes": "Switch off Switch off Switch off Switch off switched off busy"
     },
     {
       "lead_id": "56395472",
@@ -11931,7 +11930,7 @@
     {
       "lead_id": "57866321",
       "lsq_id": "",
-      "name": "Kailash Karamchandani",
+      "name": "Karramchandani Kaillash Karamchandani",
       "phone": "—",
       "company": "Kisha Telelinks Pvt Ltd",
       "turnover": "Above ₹25 Cr",
@@ -11940,11 +11939,11 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Pre-Approved Run (Thor)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-07 18:30:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
@@ -13126,7 +13125,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "just brief about the company Details cx is busy and want call back on monday RINGING"
+      "notes": "just brief about the company Details cx is busy and want call back on monday RINGING ringing"
     },
     {
       "lead_id": "57662585",
@@ -13198,7 +13197,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing RINGING"
+      "notes": "ringing RINGING incoming not received"
     },
     {
       "lead_id": "57662929",
@@ -13390,7 +13389,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy"
+      "notes": "busy not accepting call"
     },
     {
       "lead_id": "57816777",
