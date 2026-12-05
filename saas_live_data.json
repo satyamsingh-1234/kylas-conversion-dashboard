@@ -1,5 +1,5 @@
 {
-  "updated_at": "04-Dec-2026 10:25 AM IST",
+  "updated_at": "05-Dec-2026 11:40 AM IST",
   "summary": {
     "total_sent": 236614,
     "total_delivered": 100858,
@@ -656,7 +656,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "55440908",
       "stage": "In Discussion",
-      "notes": "will take demo tomorrow...call NA,.",
+      "notes": "will take demo tomorrow...call NA,",
       "demo_date": ""
     },
     {
@@ -707,7 +707,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57602806",
       "stage": "In Discussion",
-      "notes": "CALL DISCONNECTED AUTOMATICALLY",
+      "notes": "SAID TO CALL ON MONDAY FOR DEMO",
       "demo_date": ""
     },
     {
@@ -724,7 +724,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57602562",
       "stage": "Demo Scheduled",
-      "notes": "voicemail",
+      "notes": "said to call on monday",
       "demo_date": ""
     },
     {
@@ -758,7 +758,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57594837",
       "stage": "Demo Scheduled",
-      "notes": "SAID SIR WILL GIVE TIME THEN ONLY WILL CONFIRM FOR DEMO",
+      "notes": "SAID SIR WILL GIVE TIME THEN ONLY WILL CONFIRM FOR DEMO // BOC",
       "demo_date": ""
     },
     {
@@ -843,7 +843,7 @@
       "source": "Live Link Tracker",
       "kylas_id": "57604426",
       "stage": "In Discussion",
-      "notes": "no response",
+      "notes": "nc",
       "demo_date": ""
     },
     {
@@ -1080,8 +1080,8 @@
       "channel": "SMS",
       "source": "Live Link Tracker",
       "kylas_id": "57885405",
-      "stage": "Lead Captured",
-      "notes": "",
+      "stage": "In Discussion",
+      "notes": "Nr",
       "demo_date": ""
     }
   ]
