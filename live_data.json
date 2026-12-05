@@ -1,6 +1,6 @@
 {
-  "timestamp": "05-Dec-2026 11:50:49 AM",
-  "updated_at_iso": "2026-12-05T11:50:49.695434+05:30",
+  "timestamp": "05-Dec-2026 12:12:45 PM",
+  "updated_at_iso": "2026-12-05T12:12:45.402322+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -9,15 +9,15 @@
     "inbound_leads": 374,
     "ms": 97,
     "md": 57,
-    "fl": 15,
+    "fl": 17,
     "meeting_scheduled": 97,
     "meeting_done": 57,
-    "file_login": 15,
+    "file_login": 17,
     "total_spend": "₹85,470",
     "total_cost": 85470,
     "cpl": "₹229",
     "cost_ms": "₹881",
-    "cost_fl": "₹5698",
+    "cost_fl": "₹5028",
     "kylas_stages": {
       "In Discussion (Lending)": 24,
       "Not Interested": 86,
@@ -52,11 +52,11 @@
       "leads": 211,
       "ms": 60,
       "md": 41,
-      "fl": 13,
+      "fl": 15,
       "cost": 76813,
       "cpl": 364,
       "deliv_rate": 62.6,
-      "cost_fl": 5909
+      "cost_fl": 5121
     },
     "oct": {
       "sent": 88614,
@@ -73,7 +73,7 @@
     "growth": {
       "leads": "+29.4%",
       "ms": "+62.2%",
-      "fl": "+550.0%",
+      "fl": "+650.0%",
       "deliv": "+941.6%"
     },
     "channel_stats": {
@@ -88,7 +88,7 @@
           "leads": 71,
           "ms": 13,
           "md": 7,
-          "fl": 3
+          "fl": 5
         },
         "WHATSAPP": {
           "leads": 0,
@@ -108,7 +108,7 @@
           "leads": 224,
           "ms": 47,
           "md": 20,
-          "fl": 5
+          "fl": 7
         },
         "WHATSAPP": {
           "leads": 0,
@@ -172,7 +172,7 @@
         "leads": 20,
         "ms": 10,
         "md": 8,
-        "fl": 3,
+        "fl": 4,
         "channel": "EMAIL",
         "date": "16th Nov",
         "msg_num": "Message 2",
@@ -284,7 +284,7 @@
         "leads": 7,
         "ms": 3,
         "md": 1,
-        "fl": 0,
+        "fl": 1,
         "channel": "SMS",
         "date": "24th Nov",
         "msg_num": "Message 4",
@@ -1431,7 +1431,7 @@
       "leads": 20,
       "ms": 10,
       "md": 8,
-      "fl": 3,
+      "fl": 4,
       "completed": "Yes",
       "campaign_live": "Yes",
       "raw_columns": {
@@ -1762,7 +1762,7 @@
       "leads": 7,
       "ms": 3,
       "md": 1,
-      "fl": 0,
+      "fl": 1,
       "completed": "Yes",
       "campaign_live": "Yes",
       "raw_columns": {
@@ -3475,7 +3475,7 @@
         "leads": 20,
         "ms": 10,
         "md": 8,
-        "fl": 3,
+        "fl": 4,
         "completed": "Yes",
         "campaign_live": "Yes",
         "raw_columns": {
@@ -3570,7 +3570,7 @@
         "leads": 7,
         "ms": 3,
         "md": 1,
-        "fl": 0,
+        "fl": 1,
         "completed": "Yes",
         "campaign_live": "Yes",
         "raw_columns": {
@@ -7030,7 +7030,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring ring, ring, ring, ring"
+      "notes": "RING ring ring, ring, ring, ring, ring"
     },
     {
       "lead_id": "56730017",
@@ -8031,13 +8031,13 @@
       "stage": "Meeting Done",
       "meet_time": "2026-11-28 16:01:00",
       "meet_done": "",
-      "file_login": "",
+      "file_login": "2026-12-01 00:00:00",
       "ms": true,
       "md": false,
-      "fl": false,
+      "fl": true,
       "is_ms_nov": true,
       "is_md_nov": false,
-      "is_fl_nov": false,
+      "is_fl_nov": true,
       "notes": "director is interested in PID product. he has agreed to share the docs"
     },
     {
@@ -8319,13 +8319,13 @@
       "stage": "Meeting Done",
       "meet_time": "2026-11-27 12:00:00",
       "meet_done": "2026-11-27 16:30:00",
-      "file_login": "",
+      "file_login": "2026-12-01 00:00:00",
       "ms": true,
       "md": true,
-      "fl": false,
+      "fl": true,
       "is_ms_nov": true,
       "is_md_nov": true,
-      "is_fl_nov": false,
+      "is_fl_nov": true,
       "notes": "CALL BACK As discuss with jaya chandra for BL AND DOD Cx business fruits and vegtible trading bto last year 60cr cx recent bto-80cr cross and projection 150cr ..... cx sales reliance, swiggy, zepto , etc ...cx interested to meet cx available firday 12pm as per gst location .,"
     },
     {
