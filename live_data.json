@@ -1,12 +1,12 @@
 {
-  "timestamp": "05-Dec-2026 04:19:53 PM",
-  "updated_at_iso": "2026-12-05T16:19:53.107456+05:30",
+  "timestamp": "05-Dec-2026 04:34:49 PM",
+  "updated_at_iso": "2026-12-05T16:34:49.942963+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
     "delivered": "551,751",
     "delivery_rate": "61.8%",
-    "inbound_leads": 375,
+    "inbound_leads": 376,
     "ms": 100,
     "md": 59,
     "fl": 17,
@@ -15,14 +15,14 @@
     "file_login": 17,
     "total_spend": "₹85,470",
     "total_cost": 85470,
-    "cpl": "₹228",
+    "cpl": "₹227",
     "cost_ms": "₹855",
     "cost_fl": "₹5028",
     "kylas_stages": {
       "In Discussion (Lending)": 27,
       "Not Interested": 88,
       "Meeting Scheduled": 45,
-      "Not Connected (New Lead Lending)": 106,
+      "Not Connected (New Lead Lending)": 107,
       "Disqualified": 47,
       "Meeting Done": 39,
       "Interested to Meet": 4,
@@ -35,7 +35,7 @@
       "Renewal": 1
     },
     "pid_vs_bl": {
-      "pid": 330,
+      "pid": 331,
       "bl": 45,
       "new_lead_total": 5,
       "new_lead_pid": 3,
@@ -60,17 +60,17 @@
     "oct": {
       "sent": 88614,
       "deliv": 48332,
-      "leads": 164,
+      "leads": 165,
       "ms": 40,
       "md": 16,
       "fl": 2,
       "cost": 8657,
-      "cpl": 53,
+      "cpl": 52,
       "deliv_rate": 54.5,
       "cost_fl": 4328
     },
     "growth": {
-      "leads": "+28.7%",
+      "leads": "+27.9%",
       "ms": "+50.0%",
       "fl": "+650.0%",
       "deliv": "+941.6%"
@@ -104,7 +104,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 225,
+          "leads": 226,
           "ms": 50,
           "md": 20,
           "fl": 7
@@ -2416,7 +2416,7 @@
       "sent": 149806,
       "delivered": 83392,
       "cost": 17512.0,
-      "leads": 121,
+      "leads": 122,
       "ms": 22,
       "md": 4,
       "fl": 0,
@@ -4572,7 +4572,7 @@
         "sent": 149806,
         "delivered": 83392,
         "cost": 17512.0,
-        "leads": 121,
+        "leads": 122,
         "ms": 22,
         "md": 4,
         "fl": 0,
@@ -5301,7 +5301,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX DISCONNECT THE CALL"
+      "notes": "CX DISCONNECT THE CALL - VOICE MAIL -VOICE MAIL"
     },
     {
       "lead_id": "57208506",
@@ -5517,7 +5517,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Not reachable - CALL RINGING  VOICEMAIL RINGNING voicemail voicemail VOICEMAIL cx said call back after 3:30 pm"
+      "notes": "VOICEMAIL RINGNING voicemail voicemail VOICEMAIL cx said call back after 3:30 pm -call back monday"
     },
     {
       "lead_id": "56420099",
@@ -5949,7 +5949,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING -CX DISCONNECT THE CALL ` RINGING ringing"
+      "notes": "RINGING RINGING RINGING -CX DISCONNECT THE CALL ` RINGING ringing - switch off"
     },
     {
       "lead_id": "56552942",
@@ -6021,7 +6021,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL Disconnect CALL DISCONNECT - CX IS BUSY  CALL DISCONNECT BY CX BUSY ring voicemail"
+      "notes": "CALL Disconnect CALL DISCONNECT - CX IS BUSY  CALL DISCONNECT BY CX BUSY ring voicemail CX IS BUSY"
     },
     {
       "lead_id": "56616872",
@@ -7533,7 +7533,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy - CX NUMBER IS BUSY"
+      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL"
     },
     {
       "lead_id": "57114220",
@@ -8229,7 +8229,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING"
+      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED"
     },
     {
       "lead_id": "56671501",
@@ -9021,7 +9021,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded"
+      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded"
     },
     {
       "lead_id": "56705029",
@@ -9717,7 +9717,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY"
+      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY"
     },
     {
       "lead_id": "56861429",
@@ -10437,7 +10437,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -"
+      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call -"
     },
     {
       "lead_id": "56618770",
@@ -10701,7 +10701,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing"
+      "notes": "Ringing During introduction cx told nhi nhi and disconnected the call"
     },
     {
       "lead_id": "56754354",
@@ -10917,7 +10917,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RINGING - CX IS BUSY ANOTHER CALL -"
+      "notes": "CALL RINGING - CX IS BUSY ANOTHER CALL -CX IS BUSY"
     },
     {
       "lead_id": "57073126",
@@ -11541,7 +11541,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  Ringing  ringing - call disc - CX IS BUSY"
+      "notes": "ring  Ringing  ringing - call disc - CX IS BUSY- cx not answering the call"
     },
     {
       "lead_id": "57865446",
@@ -12069,7 +12069,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX CALL RINGING - CALL RINGING"
+      "notes": "CX CALL RINGING - CALL RINGING - CX IS BUSY"
     },
     {
       "lead_id": "57866439",
@@ -12141,7 +12141,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing Ringing"
+      "notes": "Ringing Ringing CX IS BUSY"
     },
     {
       "lead_id": "57866550",
@@ -12912,6 +12912,30 @@
       "notes": ""
     },
     {
+      "lead_id": "57946735",
+      "lsq_id": "",
+      "name": "Sarthak Kagarana .",
+      "phone": "—",
+      "company": "SARTHAK CHETANBHAI KAGRANA",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_CP_Database_25Cr_3rdDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Not Connected (New Lead Lending)",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "Disc the call Disc the call"
+    },
+    {
       "lead_id": "56388628",
       "lsq_id": "290030",
       "name": "Chandra Shekar Devatha",
@@ -13029,7 +13053,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Lokesh Remarks- I am putting these leads on disqualified because business vintage is less than 2 Years ..&nbsp; , ringing - call ringing"
+      "notes": "Lokesh Remarks- I am putting these leads on disqualified because business vintage is less than 2 Years ..&nbsp; , ringing - call ringing - CX IS BUSY"
     },
     {
       "lead_id": "56702038",
