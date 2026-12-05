@@ -1,6 +1,6 @@
 {
-  "timestamp": "05-Dec-2026 02:20:18 PM",
-  "updated_at_iso": "2026-12-05T14:20:18.521654+05:30",
+  "timestamp": "05-Dec-2026 02:35:21 PM",
+  "updated_at_iso": "2026-12-05T14:35:21.700654+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -19,10 +19,10 @@
     "cost_ms": "₹872",
     "cost_fl": "₹5028",
     "kylas_stages": {
-      "In Discussion (Lending)": 25,
+      "In Discussion (Lending)": 26,
       "Not Interested": 86,
       "Meeting Scheduled": 45,
-      "Not Connected (New Lead Lending)": 109,
+      "Not Connected (New Lead Lending)": 108,
       "Disqualified": 47,
       "Meeting Done": 38,
       "Interested to Meet": 4,
@@ -8542,7 +8542,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring"
+      "notes": "RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING"
     },
     {
       "lead_id": "56966103",
@@ -11004,7 +11004,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11014,7 +11014,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringn"
+      "notes": "ringn CALL BACK CX BTAYEGA"
     },
     {
       "lead_id": "57083658",
