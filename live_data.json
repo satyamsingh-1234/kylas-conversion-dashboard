@@ -1,6 +1,6 @@
 {
-  "timestamp": "05-Dec-2026 05:50:24 PM",
-  "updated_at_iso": "2026-12-05T17:50:24.634794+05:30",
+  "timestamp": "05-Dec-2026 06:05:31 PM",
+  "updated_at_iso": "2026-12-05T18:05:31.415874+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -22,17 +22,18 @@
       "In Discussion (Lending)": 27,
       "Not Interested": 88,
       "Meeting Scheduled": 45,
-      "Not Connected (New Lead Lending)": 107,
+      "Not Connected (New Lead Lending)": 105,
       "Disqualified": 47,
       "Meeting Done": 39,
-      "Interested to Meet": 4,
+      "Interested to Meet": 5,
       "New Lead Lending": 5,
       "File Login on LoS": 4,
       "Interested for KYC": 4,
       "Closed Lost": 1,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
-      "Renewal": 1
+      "Renewal": 1,
+      "Pre-Approved Run (Thor)": 1
     },
     "pid_vs_bl": {
       "pid": 331,
@@ -8157,7 +8158,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring busy on another call"
     },
     {
       "lead_id": "57325072",
@@ -8349,7 +8350,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing"
+      "notes": "busy ringing not reachable"
     },
     {
       "lead_id": "56423000",
@@ -11939,7 +11940,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12923,7 +12924,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12933,7 +12934,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Disc the call Disc the call"
+      "notes": "Disc the call Disc the call  Discuss with Owner Sarthak he is Manufacture of Peanuts turn over 98 cr to 86 cr Dip reason last year price was down hence turnover dip discuss with Lokesh sir he said we can do interested in PID ROI or PF Inform as per Policy ready to meet Tuesday at 2 pm location or gst no will share on what's up"
     },
     {
       "lead_id": "56388628",
@@ -13245,7 +13246,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "switched off switched off"
+      "notes": "switched off switched off switched off"
     },
     {
       "lead_id": "57670232",
