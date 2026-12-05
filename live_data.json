@@ -1,6 +1,6 @@
 {
-  "timestamp": "05-Dec-2026 05:20:21 PM",
-  "updated_at_iso": "2026-12-05T17:20:21.467638+05:30",
+  "timestamp": "05-Dec-2026 05:35:24 PM",
+  "updated_at_iso": "2026-12-05T17:35:24.656156+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -10245,7 +10245,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing RINGING RINGING  cx is busy"
+      "notes": "ringing RINGING RINGING  cx is busy - call ringing -"
     },
     {
       "lead_id": "56486720",
@@ -12405,7 +12405,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "BUSY"
+      "notes": "BUSY call forwarded"
     },
     {
       "lead_id": "57868640",
