@@ -1,6 +1,6 @@
 {
-  "timestamp": "05-Dec-2026 06:20:47 PM",
-  "updated_at_iso": "2026-12-05T18:20:47.623977+05:30",
+  "timestamp": "05-Dec-2026 06:35:45 PM",
+  "updated_at_iso": "2026-12-05T18:35:45.489419+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -22,7 +22,7 @@
       "In Discussion (Lending)": 27,
       "Not Interested": 88,
       "Meeting Scheduled": 46,
-      "Not Connected (New Lead Lending)": 105,
+      "Not Connected (New Lead Lending)": 104,
       "Disqualified": 47,
       "Meeting Done": 39,
       "Interested to Meet": 5,
@@ -32,7 +32,8 @@
       "Closed Lost": 1,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
-      "Renewal": 1
+      "Renewal": 1,
+      "Pre-Approved Run (Thor)": 1
     },
     "pid_vs_bl": {
       "pid": 331,
@@ -10451,7 +10452,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13173,7 +13174,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "just brief about the company details and disconnected the call in between BUSY busy"
+      "notes": "just brief about the company details and disconnected the call in between BUSY busy busy"
     },
     {
       "lead_id": "57662695",
@@ -13461,7 +13462,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable"
+      "notes": "not reachable not reachable"
     },
     {
       "lead_id": "57816825",
@@ -13485,7 +13486,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing"
+      "notes": "busy ringing ringing"
     },
     {
       "lead_id": "56646141",
