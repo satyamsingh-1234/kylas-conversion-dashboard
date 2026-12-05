@@ -1,6 +1,6 @@
 {
-  "timestamp": "05-Dec-2026 04:49:47 PM",
-  "updated_at_iso": "2026-12-05T16:49:47.683356+05:30",
+  "timestamp": "05-Dec-2026 05:05:29 PM",
+  "updated_at_iso": "2026-12-05T17:05:29.600949+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -7797,7 +7797,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction"
+      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing"
     },
     {
       "lead_id": "56715697",
@@ -8397,7 +8397,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy, Busy busy , Busy ringing ringing busy ringing busy busy RINGING ringing"
+      "notes": "busy busy, Busy busy , Busy ringing ringing busy ringing busy busy RINGING ringing BUSY"
     },
     {
       "lead_id": "56707297",
@@ -8853,7 +8853,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
+      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
     },
     {
       "lead_id": "56402182",
@@ -9789,7 +9789,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING RING RING ring, ring, ring"
+      "notes": "ring RING RING RING ring, ring, ring RINGING RINGING"
     },
     {
       "lead_id": "56869566",
@@ -11637,7 +11637,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING"
+      "notes": "RINGING RINGING RINGING RINGING"
     },
     {
       "lead_id": "57865537",
