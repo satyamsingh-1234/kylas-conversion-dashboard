@@ -1,6 +1,6 @@
 {
-  "timestamp": "06-Dec-2026 05:06:29 PM",
-  "updated_at_iso": "2026-12-06T17:06:29.716253+05:30",
+  "timestamp": "06-Dec-2026 05:21:29 PM",
+  "updated_at_iso": "2026-12-06T17:21:29.811492+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
