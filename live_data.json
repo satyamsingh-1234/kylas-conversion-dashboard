@@ -1,12 +1,12 @@
 {
-  "timestamp": "06-Dec-2026 03:35:54 PM",
-  "updated_at_iso": "2026-12-06T15:35:54.462327+05:30",
+  "timestamp": "06-Dec-2026 05:02:19 PM",
+  "updated_at_iso": "2026-12-06T17:02:19.420750+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
     "delivered": "551,751",
     "delivery_rate": "61.8%",
-    "inbound_leads": 376,
+    "inbound_leads": 377,
     "ms": 101,
     "md": 59,
     "fl": 17,
@@ -26,7 +26,7 @@
       "Disqualified": 47,
       "Meeting Done": 39,
       "Interested to Meet": 5,
-      "New Lead Lending": 5,
+      "New Lead Lending": 6,
       "File Login on LoS": 4,
       "Interested for KYC": 4,
       "Closed Lost": 1,
@@ -36,10 +36,10 @@
       "Pre-Approved Run (Thor)": 1
     },
     "pid_vs_bl": {
-      "pid": 331,
+      "pid": 332,
       "bl": 45,
-      "new_lead_total": 5,
-      "new_lead_pid": 3,
+      "new_lead_total": 6,
+      "new_lead_pid": 4,
       "new_lead_bl": 2
     }
   },
@@ -61,7 +61,7 @@
     "oct": {
       "sent": 88614,
       "deliv": 48332,
-      "leads": 165,
+      "leads": 166,
       "ms": 41,
       "md": 16,
       "fl": 2,
@@ -71,7 +71,7 @@
       "cost_fl": 4328
     },
     "growth": {
-      "leads": "+27.9%",
+      "leads": "+27.1%",
       "ms": "+46.3%",
       "fl": "+650.0%",
       "deliv": "+941.6%"
@@ -105,7 +105,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 226,
+          "leads": 227,
           "ms": 51,
           "md": 20,
           "fl": 7
@@ -2417,7 +2417,7 @@
       "sent": 149806,
       "delivered": 83392,
       "cost": 17512.0,
-      "leads": 122,
+      "leads": 123,
       "ms": 23,
       "md": 4,
       "fl": 0,
@@ -4573,7 +4573,7 @@
         "sent": 149806,
         "delivered": 83392,
         "cost": 17512.0,
-        "leads": 122,
+        "leads": 123,
         "ms": 23,
         "md": 4,
         "fl": 0,
@@ -12935,6 +12935,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "Disc the call Disc the call  Discuss with Owner Sarthak he is Manufacture of Peanuts turn over 98 cr to 86 cr Dip reason last year price was down hence turnover dip discuss with Lokesh sir he said we can do interested in PID ROI or PF Inform as per Policy ready to meet Tuesday at 2 pm location or gst no will share on what's up"
+    },
+    {
+      "lead_id": "57966577",
+      "lsq_id": "",
+      "name": "Vinay Kumar .",
+      "phone": "—",
+      "company": "Nowotek textile pvt ltd",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_CP_Database_25Cr_3rdDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
     },
     {
       "lead_id": "56388628",
