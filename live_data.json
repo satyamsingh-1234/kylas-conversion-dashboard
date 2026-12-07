@@ -1,6 +1,6 @@
 {
-  "timestamp": "07-Dec-2026 06:51:00 PM",
-  "updated_at_iso": "2026-12-07T18:51:00.584746+05:30",
+  "timestamp": "07-Dec-2026 07:05:30 PM",
+  "updated_at_iso": "2026-12-07T19:05:30.317531+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -8301,7 +8301,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable"
+      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing"
     },
     {
       "lead_id": "56770512",
@@ -9309,7 +9309,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing BUSY"
+      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing"
     },
     {
       "lead_id": "56876517",
