@@ -1,6 +1,6 @@
 {
-  "timestamp": "07-Dec-2026 10:19:17 AM",
-  "updated_at_iso": "2026-12-07T10:19:17.379043+05:30",
+  "timestamp": "07-Dec-2026 10:19:50 AM",
+  "updated_at_iso": "2026-12-07T10:19:50.996455+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -512,11 +512,11 @@
         "Cost": "1693",
         "Leads": "21",
         "MS": "8",
-        "MD": "5",
+        "MD": "6",
         "FL": "2",
         "PID Campaign Name": "DB_LoanReference_14thOct26",
         "MS %": "38.1%",
-        "MD % (of MS)": "62.5%",
+        "MD % (of MS)": "75.0%",
         "FL % (of Leads)": "9.5%"
       }
     },
@@ -1217,11 +1217,11 @@
         "Cost": "2850",
         "Leads": "36",
         "MS": "13",
-        "MD": "11",
+        "MD": "12",
         "FL": "3",
         "PID Campaign Name": "LSQ_Final_Workable_25Cr_12thNov",
         "MS %": "36.1%",
-        "MD % (of MS)": "84.6%",
+        "MD % (of MS)": "92.3%",
         "FL % (of Leads)": "8.3%"
       }
     },
@@ -1262,14 +1262,14 @@
         "Delivered": "58528",
         "SMS Templated Used": "0",
         "Cost": "5853",
-        "Leads": "12",
+        "Leads": "13",
         "MS": "3",
-        "MD": "1",
+        "MD": "2",
         "FL": "1",
         "PID Campaign Name": "LSQ_BL_10Cr_24Cr_Workable_12thNov26",
-        "MS %": "25.0%",
-        "MD % (of MS)": "33.3%",
-        "FL % (of Leads)": "8.3%"
+        "MS %": "23.1%",
+        "MD % (of MS)": "66.7%",
+        "FL % (of Leads)": "7.7%"
       }
     },
     {
@@ -1311,11 +1311,11 @@
         "Cost": "1658",
         "Leads": "5",
         "MS": "4",
-        "MD": "3",
+        "MD": "4",
         "FL": "1",
         "PID Campaign Name": "LSQ_Mumbai_25Cr_13thNov26",
         "MS %": "80.0%",
-        "MD % (of MS)": "75.0%",
+        "MD % (of MS)": "100.0%",
         "FL % (of Leads)": "20.0%"
       }
     },
@@ -1453,11 +1453,11 @@
         "Leads": "20",
         "MS": "10",
         "MD": "8",
-        "FL": "3",
+        "FL": "4",
         "PID Campaign Name": "LSQ_Final_Workable_25Cr_16thNov",
         "MS %": "50.0%",
         "MD % (of MS)": "80.0%",
-        "FL % (of Leads)": "15.0%",
+        "FL % (of Leads)": "20.0%",
         "Extra_Col_24": "on Kylas Number of leads is less because duplicates leads are there"
       }
     },
@@ -1592,7 +1592,7 @@
         "Delivered": "4344",
         "SMS Templated Used": "4",
         "Cost": "1216",
-        "Leads": "4",
+        "Leads": "3",
         "MS": "0",
         "MD": "0",
         "FL": "0",
@@ -1687,7 +1687,7 @@
         "Delivered": "53574",
         "SMS Templated Used": "0",
         "Cost": "5357",
-        "Leads": "2",
+        "Leads": "1",
         "MS": "0",
         "MD": "0",
         "FL": "0",
@@ -1734,12 +1734,12 @@
         "Delivered": "15308",
         "SMS Templated Used": "3",
         "Cost": "3215",
-        "Leads": "16",
+        "Leads": "15",
         "MS": "3",
         "MD": "0",
         "FL": "0",
         "PID Campaign Name": "LSQ_BL_10Cr_24Cr_Workable_23rdNov26",
-        "MS %": "18.8%",
+        "MS %": "20.0%",
         "MD % (of MS)": "0.0%",
         "FL % (of Leads)": "0.0%"
       }
@@ -1784,11 +1784,11 @@
         "Leads": "7",
         "MS": "3",
         "MD": "1",
-        "FL": "0",
+        "FL": "1",
         "PID Campaign Name": "LSQ_Final_Workable_25Cr_24thNov",
         "MS %": "42.9%",
         "MD % (of MS)": "33.3%",
-        "FL % (of Leads)": "0.0%"
+        "FL % (of Leads)": "14.3%"
       }
     },
     {
@@ -2157,14 +2157,14 @@
         "Delivered": "35527",
         "SMS Templated Used": "3",
         "Cost": "7461",
-        "Leads": "23",
-        "MS": "2",
-        "MD": "2",
-        "FL": "1",
+        "Leads": "22",
+        "MS": "1",
+        "MD": "1",
+        "FL": "0",
         "PID Campaign Name": "PID_Industry_DB_27thNov26",
-        "MS %": "0.09",
+        "MS %": "0.05",
         "MD % (of MS)": "1",
-        "FL % (of Leads)": "0.04"
+        "FL % (of Leads)": "0.00"
       }
     },
     {
@@ -2439,13 +2439,13 @@
         "Delivered": "83392",
         "SMS Templated Used": "3",
         "Cost": "17512",
-        "Leads": "120",
-        "MS": "18",
-        "MD": "4",
+        "Leads": "123",
+        "MS": "23",
+        "MD": "7",
         "FL": "0",
         "PID Campaign Name": "PID_CP_Database_25Cr_3rdDec26",
-        "MS %": "15.0%",
-        "MD % (of MS)": "22.2%",
+        "MS %": "18.7%",
+        "MD % (of MS)": "30.4%",
         "FL % (of Leads)": "0.0%"
       }
     },
@@ -2587,11 +2587,11 @@
           "Cost": "1693",
           "Leads": "21",
           "MS": "8",
-          "MD": "5",
+          "MD": "6",
           "FL": "2",
           "PID Campaign Name": "DB_LoanReference_14thOct26",
           "MS %": "38.1%",
-          "MD % (of MS)": "62.5%",
+          "MD % (of MS)": "75.0%",
           "FL % (of Leads)": "9.5%"
         }
       }
@@ -3353,11 +3353,11 @@
           "Cost": "1658",
           "Leads": "5",
           "MS": "4",
-          "MD": "3",
+          "MD": "4",
           "FL": "1",
           "PID Campaign Name": "LSQ_Mumbai_25Cr_13thNov26",
           "MS %": "80.0%",
-          "MD % (of MS)": "75.0%",
+          "MD % (of MS)": "100.0%",
           "FL % (of Leads)": "20.0%"
         }
       },
@@ -3449,11 +3449,11 @@
           "Cost": "2850",
           "Leads": "36",
           "MS": "13",
-          "MD": "11",
+          "MD": "12",
           "FL": "3",
           "PID Campaign Name": "LSQ_Final_Workable_25Cr_12thNov",
           "MS %": "36.1%",
-          "MD % (of MS)": "84.6%",
+          "MD % (of MS)": "92.3%",
           "FL % (of Leads)": "8.3%"
         }
       },
@@ -3497,11 +3497,11 @@
           "Leads": "20",
           "MS": "10",
           "MD": "8",
-          "FL": "3",
+          "FL": "4",
           "PID Campaign Name": "LSQ_Final_Workable_25Cr_16thNov",
           "MS %": "50.0%",
           "MD % (of MS)": "80.0%",
-          "FL % (of Leads)": "15.0%",
+          "FL % (of Leads)": "20.0%",
           "Extra_Col_24": "on Kylas Number of leads is less because duplicates leads are there"
         }
       },
@@ -3592,11 +3592,11 @@
           "Leads": "7",
           "MS": "3",
           "MD": "1",
-          "FL": "0",
+          "FL": "1",
           "PID Campaign Name": "LSQ_Final_Workable_25Cr_24thNov",
           "MS %": "42.9%",
           "MD % (of MS)": "33.3%",
-          "FL % (of Leads)": "0.0%"
+          "FL % (of Leads)": "14.3%"
         }
       }
     ],
@@ -3638,14 +3638,14 @@
           "Delivered": "58528",
           "SMS Templated Used": "0",
           "Cost": "5853",
-          "Leads": "12",
+          "Leads": "13",
           "MS": "3",
-          "MD": "1",
+          "MD": "2",
           "FL": "1",
           "PID Campaign Name": "LSQ_BL_10Cr_24Cr_Workable_12thNov26",
-          "MS %": "25.0%",
-          "MD % (of MS)": "33.3%",
-          "FL % (of Leads)": "8.3%"
+          "MS %": "23.1%",
+          "MD % (of MS)": "66.7%",
+          "FL % (of Leads)": "7.7%"
         }
       },
       {
@@ -3732,7 +3732,7 @@
           "Delivered": "53574",
           "SMS Templated Used": "0",
           "Cost": "5357",
-          "Leads": "2",
+          "Leads": "1",
           "MS": "0",
           "MD": "0",
           "FL": "0",
@@ -3779,12 +3779,12 @@
           "Delivered": "15308",
           "SMS Templated Used": "3",
           "Cost": "3215",
-          "Leads": "16",
+          "Leads": "15",
           "MS": "3",
           "MD": "0",
           "FL": "0",
           "PID Campaign Name": "LSQ_BL_10Cr_24Cr_Workable_23rdNov26",
-          "MS %": "18.8%",
+          "MS %": "20.0%",
           "MD % (of MS)": "0.0%",
           "FL % (of Leads)": "0.0%"
         }
@@ -3875,7 +3875,7 @@
           "Delivered": "4344",
           "SMS Templated Used": "4",
           "Cost": "1216",
-          "Leads": "4",
+          "Leads": "3",
           "MS": "0",
           "MD": "0",
           "FL": "0",
@@ -4064,14 +4064,14 @@
           "Delivered": "35527",
           "SMS Templated Used": "3",
           "Cost": "7461",
-          "Leads": "23",
-          "MS": "2",
-          "MD": "2",
-          "FL": "1",
+          "Leads": "22",
+          "MS": "1",
+          "MD": "1",
+          "FL": "0",
           "PID Campaign Name": "PID_Industry_DB_27thNov26",
-          "MS %": "0.09",
+          "MS %": "0.05",
           "MD % (of MS)": "1",
-          "FL % (of Leads)": "0.04"
+          "FL % (of Leads)": "0.00"
         }
       }
     ],
@@ -4595,13 +4595,13 @@
           "Delivered": "83392",
           "SMS Templated Used": "3",
           "Cost": "17512",
-          "Leads": "120",
-          "MS": "18",
-          "MD": "4",
+          "Leads": "123",
+          "MS": "23",
+          "MD": "7",
           "FL": "0",
           "PID Campaign Name": "PID_CP_Database_25Cr_3rdDec26",
-          "MS %": "15.0%",
-          "MD % (of MS)": "22.2%",
+          "MS %": "18.7%",
+          "MD % (of MS)": "30.4%",
           "FL % (of Leads)": "0.0%"
         }
       }
