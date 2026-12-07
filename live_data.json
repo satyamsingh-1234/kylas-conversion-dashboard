@@ -1,6 +1,6 @@
 {
-  "timestamp": "07-Dec-2026 10:37:50 AM",
-  "updated_at_iso": "2026-12-07T10:37:50.242671+05:30",
+  "timestamp": "07-Dec-2026 10:52:20 AM",
+  "updated_at_iso": "2026-12-07T10:52:20.033212+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -5302,7 +5302,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX DISCONNECT THE CALL - VOICE MAIL -VOICE MAIL"
+      "notes": "CX DISCONNECT THE CALL - VOICE MAIL -VOICE MAIL-CX IS DISCONNECT THE CALL -"
     },
     {
       "lead_id": "57208506",
@@ -5518,7 +5518,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "VOICEMAIL RINGNING voicemail voicemail VOICEMAIL cx said call back after 3:30 pm -call back monday"
+      "notes": "VOICEMAIL RINGNING - VOICEMAIL voicemail voicemail VOICEMAIL cx said call back after 3:30 pm -call back monday"
     },
     {
       "lead_id": "56420099",
@@ -6046,7 +6046,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL Disconnect CALL DISCONNECT - CX IS BUSY  CALL DISCONNECT BY CX BUSY ring voicemail CX IS BUSY"
+      "notes": "CALL Disconnect CALL DISCONNECT - CX IS BUSY  CALL DISCONNECT BY CX BUSY ring voicemail CX IS BUSY - CX IS BUSY"
     },
     {
       "lead_id": "56616872",
@@ -7558,7 +7558,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL"
+      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY -"
     },
     {
       "lead_id": "57114220",
@@ -10942,7 +10942,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RINGING - CX IS BUSY ANOTHER CALL -CX IS BUSY"
+      "notes": "CALL RINGING - CX IS BUSY ANOTHER CALL -CX IS BUSY-CX NOT ANSWERING THE CALL -"
     },
     {
       "lead_id": "57073126",
@@ -11566,7 +11566,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  Ringing  ringing - call disc - CX IS BUSY- cx not answering the call"
+      "notes": "ring  Ringing  CALL RINGING  ringing - call disc - CX IS BUSY- cx not answering the call"
     },
     {
       "lead_id": "57865446",
@@ -12094,7 +12094,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX CALL RINGING - CALL RINGING - CX IS BUSY"
+      "notes": "CX CALL RINGING - CALL RINGING - CX IS BUSY - CX DISCONNECT THE CALL -"
     },
     {
       "lead_id": "57866439",
@@ -13102,7 +13102,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Lokesh Remarks- I am putting these leads on disqualified because business vintage is less than 2 Years ..&nbsp; , ringing - call ringing - CX IS BUSY"
+      "notes": "Lokesh Remarks- I am putting these leads on disqualified because business vintage is less than 2 Years ..&nbsp; , ringing - call ringing - CX IS BUSY - NOT INTERESTED"
     },
     {
       "lead_id": "56702038",
