@@ -1,6 +1,6 @@
 {
-  "timestamp": "07-Dec-2026 04:05:54 PM",
-  "updated_at_iso": "2026-12-07T16:05:54.114087+05:30",
+  "timestamp": "07-Dec-2026 04:21:06 PM",
+  "updated_at_iso": "2026-12-07T16:21:06.212603+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -8,10 +8,10 @@
     "delivery_rate": "61.8%",
     "inbound_leads": 380,
     "ms": 105,
-    "md": 68,
+    "md": 69,
     "fl": 18,
     "meeting_scheduled": 105,
-    "meeting_done": 68,
+    "meeting_done": 69,
     "file_login": 18,
     "total_spend": "₹90,493",
     "total_cost": 90493,
@@ -21,10 +21,10 @@
     "kylas_stages": {
       "In Discussion (Lending)": 26,
       "Not Interested": 89,
-      "Meeting Scheduled": 41,
+      "Meeting Scheduled": 40,
       "Not Connected (New Lead Lending)": 103,
       "Disqualified": 47,
-      "Meeting Done": 47,
+      "Meeting Done": 48,
       "Interested to Meet": 4,
       "New Lead Lending": 8,
       "File Login on LoS": 4,
@@ -50,7 +50,7 @@
       "deliv": 503419,
       "leads": 213,
       "ms": 60,
-      "md": 46,
+      "md": 47,
       "fl": 15,
       "cost": 80509,
       "cpl": 378,
@@ -80,7 +80,7 @@
         "EMAIL": {
           "leads": 140,
           "ms": 47,
-          "md": 37,
+          "md": 38,
           "fl": 10
         },
         "SMS": {
@@ -100,7 +100,7 @@
         "EMAIL": {
           "leads": 150,
           "ms": 50,
-          "md": 40,
+          "md": 41,
           "fl": 10
         },
         "SMS": {
@@ -202,7 +202,7 @@
         "camp_name": "LSQ_BL_10Cr_24Cr_Workable_16thNov26",
         "leads": 15,
         "ms": 3,
-        "md": 0,
+        "md": 1,
         "fl": 0,
         "channel": "EMAIL",
         "date": "16th Nov",
@@ -1382,7 +1382,7 @@
       "cost": 9576.0,
       "leads": 15,
       "ms": 3,
-      "md": 0,
+      "md": 1,
       "fl": 0,
       "completed": "Yes",
       "campaign_live": "Yes",
@@ -3664,7 +3664,7 @@
         "cost": 9576.0,
         "leads": 15,
         "ms": 3,
-        "md": 0,
+        "md": 1,
         "fl": 0,
         "completed": "Yes",
         "campaign_live": "Yes",
@@ -5157,7 +5157,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx said my turnover is 138 cr&nbsp;<br>if you give me on 10, 11% than we go for meeting other wise&nbsp;<br>no matter <br>cx need roi in 10 %&nbsp; , call back later , Details Share On What App Customer Check And Revert , Cash Positive , Ringing , Ringing"
+      "notes": "cx said my turnover is 138 cr&nbsp;<br>if you give me on 10, 11% than we go for meeting other wise&nbsp;<br>no matter <br>cx need roi in 10 %&nbsp; , call back later , Details Share On What App Customer Check And Revert , Cash Positive , call ringing - call ringing"
     },
     {
       "lead_id": "56876506",
@@ -6107,15 +6107,15 @@
       "campaign": "LSQ_BL_10Cr_24Cr_Workable_16thNov26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-11-19 15:30:00",
-      "meet_done": "",
+      "meet_done": "2026-11-17 16:30:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": true,
-      "is_md_nov": false,
+      "is_md_nov": true,
       "is_fl_nov": false,
       "notes": "client said textile business turn over 4 cr interested in DOD he wants to face to face meeting tomorrow   11:30 location will share on what's up meeting done with Harsh"
     },
@@ -9717,7 +9717,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Call received but not getting response from cx side ringing , Busy alternat       e number-9916134611- cx want call back on this number only not reachable Discussed with Owner Mr. L. N. Raghu regarding a Short-Term Business Loan. The company is engaged in providing software services, with an annual turnover of ₹42 Cr. The customer requested a call from the Bangalore advisor to discuss the loan requirements and share the necessary documents."
+      "notes": "Call received but not getting response from cx side ringing , Busy alternat       e number-9916134611- cx want call back on this number only not reachable Discussed with Owner Mr. L. N. Raghu regarding a Short-Term Business Loan. The company is engaged in providing software services, with an annual turnover of ₹42 Cr. The customer requested a call from the Bangalore advisor to discuss the loan requirements and share the necessary documents. call ringing -"
     },
     {
       "lead_id": "56861288",
@@ -9765,7 +9765,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING ringing not getting positive response from cx side and told not required and also not share call back time , Call Back"
+      "notes": "CALL BACK"
     },
     {
       "lead_id": "56862015",
@@ -11637,7 +11637,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINING  RINGING RINGING"
+      "notes": "RINING  RINGING RINGING CX IS BUSY"
     },
     {
       "lead_id": "57865535",
@@ -11949,7 +11949,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING call ringing"
+      "notes": "RINGING RINGING call ringing CX IS BUSY"
     },
     {
       "lead_id": "57866321",
