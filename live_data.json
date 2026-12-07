@@ -1,31 +1,31 @@
 {
-  "timestamp": "07-Dec-2026 03:51:01 PM",
-  "updated_at_iso": "2026-12-07T15:51:01.938547+05:30",
+  "timestamp": "07-Dec-2026 04:05:54 PM",
+  "updated_at_iso": "2026-12-07T16:05:54.114087+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
     "delivered": "551,751",
     "delivery_rate": "61.8%",
     "inbound_leads": 380,
-    "ms": 104,
+    "ms": 105,
     "md": 68,
     "fl": 18,
-    "meeting_scheduled": 104,
+    "meeting_scheduled": 105,
     "meeting_done": 68,
     "file_login": 18,
     "total_spend": "₹90,493",
     "total_cost": 90493,
     "cpl": "₹238",
-    "cost_ms": "₹870",
+    "cost_ms": "₹862",
     "cost_fl": "₹5027",
     "kylas_stages": {
       "In Discussion (Lending)": 26,
       "Not Interested": 89,
-      "Meeting Scheduled": 40,
+      "Meeting Scheduled": 41,
       "Not Connected (New Lead Lending)": 103,
       "Disqualified": 47,
       "Meeting Done": 47,
-      "Interested to Meet": 5,
+      "Interested to Meet": 4,
       "New Lead Lending": 8,
       "File Login on LoS": 4,
       "Interested for KYC": 4,
@@ -61,7 +61,7 @@
       "sent": 88614,
       "deliv": 48332,
       "leads": 167,
-      "ms": 44,
+      "ms": 45,
       "md": 22,
       "fl": 3,
       "cost": 9984,
@@ -71,7 +71,7 @@
     },
     "growth": {
       "leads": "+27.5%",
-      "ms": "+36.4%",
+      "ms": "+33.3%",
       "fl": "+400.0%",
       "deliv": "+941.6%"
     },
@@ -105,7 +105,7 @@
         },
         "SMS": {
           "leads": 230,
-          "ms": 54,
+          "ms": 55,
           "md": 28,
           "fl": 8
         },
@@ -2417,7 +2417,7 @@
       "delivered": 83392,
       "cost": 18763.0,
       "leads": 124,
-      "ms": 26,
+      "ms": 27,
       "md": 9,
       "fl": 1,
       "completed": "Yes",
@@ -4573,7 +4573,7 @@
         "delivered": 83392,
         "cost": 18763.0,
         "leads": 124,
-        "ms": 26,
+        "ms": 27,
         "md": 9,
         "fl": 1,
         "completed": "Yes",
@@ -5181,7 +5181,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing Ringing , Ringing , Call Back After 4 Pm , Ringing"
+      "notes": "Call Back After 4 Pm  - cx not answering"
     },
     {
       "lead_id": "56388106",
@@ -6717,7 +6717,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "He was looking for PID ... due to petrol pump business we cant provide him PID .....&nbsp;<br><br>ROI concern for DLOD , Term Loan&nbsp;<br>ring&nbsp;<br><br> , ringing , Busy , Ringing , Ringing"
+      "notes": "He was looking for PID ... due to petrol pump business we cant provide him PID .....&nbsp;<br><br>ROI concern for DLOD , Term Loan&nbsp;<br>ring&nbsp;<br><br> , ringing , Busy , Ringing , Ringing - call -"
     },
     {
       "lead_id": "56715928",
@@ -10595,17 +10595,17 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Interested to Meet",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-08 16:30:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring call ringing - call ringing"
+      "notes": "TURN OVER 500 CR - BUSINESS PHOTO MATERIAL TRADING - CUSTOMER READY TO MEET ON TUESDAY AFTER NOON 5 PM"
     },
     {
       "lead_id": "56670148",
