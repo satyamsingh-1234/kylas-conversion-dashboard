@@ -1,6 +1,6 @@
 {
-  "timestamp": "07-Dec-2026 11:20:43 AM",
-  "updated_at_iso": "2026-12-07T11:20:43.099720+05:30",
+  "timestamp": "07-Dec-2026 11:53:53 AM",
+  "updated_at_iso": "2026-12-07T11:53:53.335448+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -8,25 +8,25 @@
     "delivery_rate": "61.8%",
     "inbound_leads": 379,
     "ms": 101,
-    "md": 64,
-    "fl": 17,
+    "md": 65,
+    "fl": 18,
     "meeting_scheduled": 101,
-    "meeting_done": 64,
-    "file_login": 17,
+    "meeting_done": 65,
+    "file_login": 18,
     "total_spend": "₹90,493",
     "total_cost": 90493,
     "cpl": "₹239",
     "cost_ms": "₹896",
-    "cost_fl": "₹5323",
+    "cost_fl": "₹5027",
     "kylas_stages": {
       "In Discussion (Lending)": 26,
       "Not Interested": 89,
-      "Meeting Scheduled": 42,
-      "Not Connected (New Lead Lending)": 104,
+      "Meeting Scheduled": 41,
+      "Not Connected (New Lead Lending)": 105,
       "Disqualified": 47,
-      "Meeting Done": 43,
+      "Meeting Done": 44,
       "Interested to Meet": 5,
-      "New Lead Lending": 8,
+      "New Lead Lending": 7,
       "File Login on LoS": 4,
       "Interested for KYC": 4,
       "Closed Lost": 1,
@@ -38,9 +38,9 @@
     "pid_vs_bl": {
       "pid": 333,
       "bl": 46,
-      "new_lead_total": 8,
+      "new_lead_total": 7,
       "new_lead_pid": 5,
-      "new_lead_bl": 3
+      "new_lead_bl": 2
     }
   },
   "this_month": {
@@ -63,17 +63,17 @@
       "deliv": 48332,
       "leads": 166,
       "ms": 41,
-      "md": 20,
-      "fl": 2,
+      "md": 21,
+      "fl": 3,
       "cost": 9984,
       "cpl": 60,
       "deliv_rate": 54.5,
-      "cost_fl": 4992
+      "cost_fl": 3328
     },
     "growth": {
       "leads": "+28.3%",
       "ms": "+46.3%",
-      "fl": "+650.0%",
+      "fl": "+400.0%",
       "deliv": "+941.6%"
     },
     "channel_stats": {
@@ -107,8 +107,8 @@
         "SMS": {
           "leads": 229,
           "ms": 51,
-          "md": 24,
-          "fl": 7
+          "md": 25,
+          "fl": 8
         },
         "WHATSAPP": {
           "leads": 0,
@@ -2419,8 +2419,8 @@
       "cost": 18763.0,
       "leads": 123,
       "ms": 23,
-      "md": 7,
-      "fl": 0,
+      "md": 8,
+      "fl": 1,
       "completed": "Yes",
       "campaign_live": "Yes",
       "raw_columns": {
@@ -4575,8 +4575,8 @@
         "cost": 18763.0,
         "leads": 123,
         "ms": 23,
-        "md": 7,
-        "fl": 0,
+        "md": 8,
+        "fl": 1,
         "completed": "Yes",
         "campaign_live": "Yes",
         "raw_columns": {
@@ -5772,7 +5772,7 @@
       "campaign": "LSQ_BL_10Cr_24Cr_Workable_12thNov26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -5782,7 +5782,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "cx want call back after 12:30pm"
     },
     {
       "lead_id": "56412651",
@@ -10287,10 +10287,10 @@
       "stage": "Meeting Scheduled",
       "meet_time": "2026-12-04 10:30:00",
       "meet_done": "",
-      "file_login": "",
+      "file_login": "2026-12-04 00:00:00",
       "ms": true,
       "md": false,
-      "fl": false,
+      "fl": true,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
@@ -12204,12 +12204,12 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-04 14:00:00",
-      "meet_done": "",
+      "meet_done": "2026-12-07 12:00:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
