@@ -1,6 +1,6 @@
 {
-  "timestamp": "07-Dec-2026 04:21:06 PM",
-  "updated_at_iso": "2026-12-07T16:21:06.212603+05:30",
+  "timestamp": "07-Dec-2026 05:35:53 PM",
+  "updated_at_iso": "2026-12-07T17:35:53.597250+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -20,12 +20,12 @@
     "cost_fl": "₹5027",
     "kylas_stages": {
       "In Discussion (Lending)": 26,
-      "Not Interested": 89,
+      "Not Interested": 90,
       "Meeting Scheduled": 40,
-      "Not Connected (New Lead Lending)": 103,
+      "Not Connected (New Lead Lending)": 101,
       "Disqualified": 47,
       "Meeting Done": 48,
-      "Interested to Meet": 4,
+      "Interested to Meet": 5,
       "New Lead Lending": 8,
       "File Login on LoS": 4,
       "Interested for KYC": 4,
@@ -4749,7 +4749,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy - cx is busy - cx is busy"
+      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy - cx is busy - cx is busy cx is busy"
     },
     {
       "lead_id": "56638738",
@@ -5157,7 +5157,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx said my turnover is 138 cr&nbsp;<br>if you give me on 10, 11% than we go for meeting other wise&nbsp;<br>no matter <br>cx need roi in 10 %&nbsp; , call back later , Details Share On What App Customer Check And Revert , Cash Positive , call ringing - call ringing"
+      "notes": "cx said my turnover is 138 cr if you give me on 10, 11% than we go for meeting other no matter cx need roi in 10 %, call back later , Details Share On What App Customer Check And Revert , Cash Positive , call ringing - call ringing - call ringing"
     },
     {
       "lead_id": "56876506",
@@ -5301,7 +5301,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX DISCONNECT THE CALL - VOICE MAIL -VOICE MAIL-CX IS DISCONNECT THE CALL -"
+      "notes": "CX DISCONNECT THE CALL - VOICE MAIL -VOICE MAIL-CX IS DISCONNECT THE CALL - cx disconnect the call"
     },
     {
       "lead_id": "57208506",
@@ -5517,7 +5517,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "VOICEMAIL RINGNING - VOICEMAIL voicemail voicemail VOICEMAIL cx said call back after 3:30 pm -call back monday"
+      "notes": "VOICEMAIL RINGNING - VOICEMAIL voicemail voicemail VOICEMAIL cx said call back after 3:30 pm -call back monday - cx is busy"
     },
     {
       "lead_id": "56420099",
@@ -5973,7 +5973,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING -CX DISCONNECT THE CALL ` RINGING ringing - switch off - cx not answering the call -"
+      "notes": "RINGING RINGING RINGING -CX DISCONNECT THE CALL ` RINGING ringing - switch off - cx not answering the call -cx is busy"
     },
     {
       "lead_id": "56552942",
@@ -6045,7 +6045,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL Disconnect CALL DISCONNECT - CX IS BUSY  CALL DISCONNECT BY CX BUSY ring voicemail CX IS BUSY - CX IS BUSY"
+      "notes": "CALL Disconnect CALL DISCONNECT - CX IS BUSY  CALL DISCONNECT BY CX BUSY ring voicemail CX IS BUSY - CX IS BUSY - CX IS BUSY"
     },
     {
       "lead_id": "56616872",
@@ -6717,7 +6717,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "He was looking for PID ... due to petrol pump business we cant provide him PID .....&nbsp;<br><br>ROI concern for DLOD , Term Loan&nbsp;<br>ring&nbsp;<br><br> , ringing , Busy , Ringing , Ringing - call -"
+      "notes": "He was looking for PID ... due to petrol pump business we cant provide him PID call -ROI  1.2 % Per Month TURN OVER - 95 CR+"
     },
     {
       "lead_id": "56715928",
@@ -7557,7 +7557,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY -"
+      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY"
     },
     {
       "lead_id": "57114220",
@@ -8469,7 +8469,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Provide CA Number - 9703797491- Vaishav  , Discuss With Director And Confirm Interested Or Not , Company Turnover 575 Cr , Rating BBB- , Customer Want - 8 to 9% Roi ,  busy , Ringing , Ringing"
+      "notes": "Provide CA Number - 9703797491- Vaishav  , Discuss With Director And Confirm Interested Or Not , Company Turnover 575 Cr , Rating BBB- , Customer Want - 8 to 9% Roi ,  busy , Ringing , Ringing Ringing"
     },
     {
       "lead_id": "56764269",
@@ -10269,7 +10269,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing RINGING RINGING  cx is busy - call ringing - cx is busy"
+      "notes": "ringing RINGING cx disconnect the call -  RINGING  cx is busy - call ringing - cx is busy"
     },
     {
       "lead_id": "56486720",
@@ -10461,7 +10461,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call -"
+      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing"
     },
     {
       "lead_id": "56618770",
@@ -10605,7 +10605,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "TURN OVER 500 CR - BUSINESS PHOTO MATERIAL TRADING - CUSTOMER READY TO MEET ON TUESDAY AFTER NOON 5 PM"
+      "notes": "TURN OVER 500 CR - BUSINESS PHOTO MATERIAL TRADING - CUSTOMER READY TO MEET ON TUESDAY AFTER NOON 5 PM ALL MEETING CONFIRMATION ON WHATSAPP IF REQUIRED WE WILL SHOW YOU"
     },
     {
       "lead_id": "56670148",
@@ -10629,7 +10629,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx said i am busy right now call back tomorrow Cx said hello and not response cx disconnect the call -cx disconnect the call -"
+      "notes": "cx said i am busy right now call back tomorrow Cx said hello and not response cx disconnect the call -cx disconnect the call -cx disconnect the call -"
     },
     {
       "lead_id": "56671061",
@@ -10821,7 +10821,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not answered , ringing - CX IS BUSY`RINGING"
+      "notes": "not answered , ringing - CX IS BUSY`RINGING - CX DISCONNECT THE CALL"
     },
     {
       "lead_id": "56773056",
@@ -10931,7 +10931,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10941,7 +10941,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RINGING - CX IS BUSY ANOTHER CALL -CX IS BUSY-CX NOT ANSWERING THE CALL -"
+      "notes": "58CR - BUSS -FMCG TRADING - MUMABAI -1.2% TO 1.3% HINDUSTAN LABOUR - OWNER - INTERESTED FOR PID -"
     },
     {
       "lead_id": "57073126",
@@ -11565,7 +11565,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  Ringing  CALL RINGING  ringing - call disc - CX IS BUSY- cx not answering the call"
+      "notes": "ring  Ringing  CALL RINGING  ringing - call disc - CX IS BUSY- cx not answering the call - CX IS BUSY"
     },
     {
       "lead_id": "57865446",
@@ -11661,7 +11661,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING RINGING - RINGING -"
+      "notes": "RINGING RINGING RINGING RINGING - RINGING - cx disconnect the call"
     },
     {
       "lead_id": "57865537",
@@ -11781,7 +11781,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Number busy switch off - cx not answering the call"
+      "notes": "Number busy switch off - cx not answering the call - call ringing"
     },
     {
       "lead_id": "57865589",
@@ -11829,7 +11829,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING CX IS BUSY ANOTHER CALL -"
+      "notes": "RINGING RINGING RINGING CX IS BUSY ANOTHER CALL  - cx is busy -"
     },
     {
       "lead_id": "57865594",
@@ -11901,7 +11901,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring -call ringing -cx is busy cx not answering the call"
+      "notes": "ring  ring -call ringing -cx is busy cx not answering the call - call ringing"
     },
     {
       "lead_id": "57865737",
@@ -11949,7 +11949,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING call ringing CX IS BUSY"
+      "notes": "RINGING RINGING call ringing CX IS BUSY cx is busy"
     },
     {
       "lead_id": "57866321",
@@ -12093,7 +12093,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX CALL RINGING - CALL RINGING - CX IS BUSY - CX DISCONNECT THE CALL -"
+      "notes": "CX CALL RINGING - CALL RINGING - CX IS BUSY - CX DISCONNECT THE CALL -CX NUMBER IS BUSY"
     },
     {
       "lead_id": "57866439",
@@ -12165,7 +12165,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing Ringing CX IS BUSY - CX IS BUSY"
+      "notes": "Ringing Ringing CX IS BUSY - CX IS BUSY - cx is busy"
     },
     {
       "lead_id": "57866550",
@@ -12189,7 +12189,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing - BUSY ANOTHER CALL - CALL RINGING -CX NOT AVAILABLE -"
+      "notes": "Ringing - BUSY ANOTHER CALL - CALL RINGING -CX NOT AVAILABLE - voice mail"
     },
     {
       "lead_id": "57866567",
@@ -13115,7 +13115,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13125,7 +13125,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Lokesh Remarks- I am putting these leads on disqualified because business vintage is less than 2 Years ..&nbsp; , ringing - call ringing - CX IS BUSY - NOT INTERESTED"
+      "notes": "Lokesh Remarks- I am putting these leads on disqualified because business vintage is less than 2 Years ..&nbsp; , ringing - call ringing - CX IS BUSY - NOT INTERESTED - NOT INTERESTED"
     },
     {
       "lead_id": "56702038",
