@@ -1,6 +1,6 @@
 {
-  "timestamp": "07-Dec-2026 10:19:50 AM",
-  "updated_at_iso": "2026-12-07T10:19:50.996455+05:30",
+  "timestamp": "07-Dec-2026 10:24:01 AM",
+  "updated_at_iso": "2026-12-07T10:24:01.122702+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -1592,7 +1592,7 @@
         "Delivered": "4344",
         "SMS Templated Used": "4",
         "Cost": "1216",
-        "Leads": "3",
+        "Leads": "4",
         "MS": "0",
         "MD": "0",
         "FL": "0",
@@ -1687,7 +1687,7 @@
         "Delivered": "53574",
         "SMS Templated Used": "0",
         "Cost": "5357",
-        "Leads": "1",
+        "Leads": "2",
         "MS": "0",
         "MD": "0",
         "FL": "0",
@@ -1734,12 +1734,12 @@
         "Delivered": "15308",
         "SMS Templated Used": "3",
         "Cost": "3215",
-        "Leads": "15",
+        "Leads": "16",
         "MS": "3",
         "MD": "0",
         "FL": "0",
         "PID Campaign Name": "LSQ_BL_10Cr_24Cr_Workable_23rdNov26",
-        "MS %": "20.0%",
+        "MS %": "18.8%",
         "MD % (of MS)": "0.0%",
         "FL % (of Leads)": "0.0%"
       }
@@ -2157,14 +2157,14 @@
         "Delivered": "35527",
         "SMS Templated Used": "3",
         "Cost": "7461",
-        "Leads": "22",
-        "MS": "1",
-        "MD": "1",
-        "FL": "0",
+        "Leads": "24",
+        "MS": "2",
+        "MD": "2",
+        "FL": "1",
         "PID Campaign Name": "PID_Industry_DB_27thNov26",
-        "MS %": "0.05",
+        "MS %": "0.08",
         "MD % (of MS)": "1",
-        "FL % (of Leads)": "0.00"
+        "FL % (of Leads)": "0.04"
       }
     },
     {
@@ -3732,7 +3732,7 @@
           "Delivered": "53574",
           "SMS Templated Used": "0",
           "Cost": "5357",
-          "Leads": "1",
+          "Leads": "2",
           "MS": "0",
           "MD": "0",
           "FL": "0",
@@ -3779,12 +3779,12 @@
           "Delivered": "15308",
           "SMS Templated Used": "3",
           "Cost": "3215",
-          "Leads": "15",
+          "Leads": "16",
           "MS": "3",
           "MD": "0",
           "FL": "0",
           "PID Campaign Name": "LSQ_BL_10Cr_24Cr_Workable_23rdNov26",
-          "MS %": "20.0%",
+          "MS %": "18.8%",
           "MD % (of MS)": "0.0%",
           "FL % (of Leads)": "0.0%"
         }
@@ -3875,7 +3875,7 @@
           "Delivered": "4344",
           "SMS Templated Used": "4",
           "Cost": "1216",
-          "Leads": "3",
+          "Leads": "4",
           "MS": "0",
           "MD": "0",
           "FL": "0",
@@ -4064,14 +4064,14 @@
           "Delivered": "35527",
           "SMS Templated Used": "3",
           "Cost": "7461",
-          "Leads": "22",
-          "MS": "1",
-          "MD": "1",
-          "FL": "0",
+          "Leads": "24",
+          "MS": "2",
+          "MD": "2",
+          "FL": "1",
           "PID Campaign Name": "PID_Industry_DB_27thNov26",
-          "MS %": "0.05",
+          "MS %": "0.08",
           "MD % (of MS)": "1",
-          "FL % (of Leads)": "0.00"
+          "FL % (of Leads)": "0.04"
         }
       }
     ],
@@ -10270,7 +10270,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing RINGING RINGING  cx is busy - call ringing -"
+      "notes": "ringing RINGING RINGING  cx is busy - call ringing - cx is busy"
     },
     {
       "lead_id": "56486720",
@@ -11662,7 +11662,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING RINGING"
+      "notes": "RINGING RINGING RINGING RINGING - RINGING -"
     },
     {
       "lead_id": "57865537",
@@ -11830,7 +11830,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING"
+      "notes": "RINGING RINGING RINGING CX IS BUSY ANOTHER CALL -"
     },
     {
       "lead_id": "57865594",
@@ -12190,7 +12190,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing - BUSY ANOTHER CALL - CALL RINGING -"
+      "notes": "Ringing - BUSY ANOTHER CALL - CALL RINGING -CX NOT AVAILABLE -"
     },
     {
       "lead_id": "57866567",
