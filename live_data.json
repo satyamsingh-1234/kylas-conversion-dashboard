@@ -1,6 +1,6 @@
 {
-  "timestamp": "07-Dec-2026 12:35:54 PM",
-  "updated_at_iso": "2026-12-07T12:35:54.469414+05:30",
+  "timestamp": "07-Dec-2026 12:50:51 PM",
+  "updated_at_iso": "2026-12-07T12:50:51.000306+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -21,7 +21,7 @@
     "kylas_stages": {
       "In Discussion (Lending)": 26,
       "Not Interested": 89,
-      "Meeting Scheduled": 39,
+      "Meeting Scheduled": 38,
       "Not Connected (New Lead Lending)": 105,
       "Disqualified": 47,
       "Meeting Done": 47,
@@ -29,7 +29,7 @@
       "New Lead Lending": 7,
       "File Login on LoS": 4,
       "Interested for KYC": 4,
-      "Closed Lost": 1,
+      "Closed Lost": 2,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
       "Renewal": 1
@@ -6947,7 +6947,7 @@
       "campaign": "LSQ_Final_Workable_25Cr_12thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Closed Lost",
       "meet_time": "2026-11-14 12:00:00",
       "meet_done": "2026-11-16 16:00:00",
       "file_login": "",
@@ -10869,7 +10869,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx said call back after 7 dec cx is busy on family function ringing"
+      "notes": "cx said call back after 7 dec cx is busy on family function ringing cx is out of city cx said call back after 22 dec then you can shadule a metting on 24 dec"
     },
     {
       "lead_id": "56775008",
@@ -11421,7 +11421,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy just brief about the company cx want call back on monday at 11am"
+      "notes": "busy just brief about the company cx want call back on monday at 11am ringing"
     },
     {
       "lead_id": "57864988",
