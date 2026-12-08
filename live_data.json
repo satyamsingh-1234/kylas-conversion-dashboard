@@ -1,6 +1,6 @@
 {
-  "timestamp": "08-Dec-2026 12:36:11 PM",
-  "updated_at_iso": "2026-12-08T12:36:11.619276+05:30",
+  "timestamp": "08-Dec-2026 12:51:20 PM",
+  "updated_at_iso": "2026-12-08T12:51:20.876973+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -22,12 +22,12 @@
       "In Discussion (Lending)": 26,
       "Not Interested": 91,
       "Meeting Scheduled": 31,
-      "Not Connected (New Lead Lending)": 103,
+      "Not Connected (New Lead Lending)": 104,
       "Disqualified": 47,
       "Meeting Done": 56,
       "File Login on LoS": 5,
       "Interested to Meet": 5,
-      "New Lead Lending": 6,
+      "New Lead Lending": 5,
       "Interested for KYC": 4,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -37,8 +37,8 @@
     "pid_vs_bl": {
       "pid": 335,
       "bl": 46,
-      "new_lead_total": 6,
-      "new_lead_pid": 4,
+      "new_lead_total": 5,
+      "new_lead_pid": 3,
       "new_lead_bl": 2
     }
   },
@@ -8109,7 +8109,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING call disconnected due to network issue direct call- ringing not reachable"
+      "notes": "RING call disconnected due to network issue direct call- ringing not reachable not reachable"
     },
     {
       "lead_id": "57022181",
@@ -9189,7 +9189,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring RING ring RING, irng busy not reachable"
+      "notes": "ring  ring RING ring RING, irng busy not reachable call forwarded"
     },
     {
       "lead_id": "56834480",
@@ -10197,7 +10197,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RINGING -&nbsp;<br>ringing<br>ringing DISCUSS WITH VIKAS KALRA LAST YEAR TURNOVER-66 CR CURRENT YEAR PROJECTION-80 CR NOB- STEEL TRADING PITCHED FOR PID ROI -15% NOTES: ROI SENSITIVE AND NOT INTERESTED FOR THIS RATE AND TRY CONVINCED HIM FOR VIRTUAL MEETING WILL CONNECT TOMORROW ringing"
+      "notes": "CALL RINGING -&nbsp;<br>ringing<br>ringing DISCUSS WITH VIKAS KALRA LAST YEAR TURNOVER-66 CR CURRENT YEAR PROJECTION-80 CR NOB- STEEL TRADING PITCHED FOR PID ROI -15% NOTES: ROI SENSITIVE AND NOT INTERESTED FOR THIS RATE AND TRY CONVINCED HIM FOR VIRTUAL MEETING WILL CONNECT TOMORROW ringing cx told coordinate with rahul"
     },
     {
       "lead_id": "56428290",
@@ -12923,7 +12923,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12933,7 +12933,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "Voice mail"
     },
     {
       "lead_id": "57946735",
