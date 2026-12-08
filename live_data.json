@@ -1,12 +1,12 @@
 {
-  "timestamp": "08-Dec-2026 11:21:05 AM",
-  "updated_at_iso": "2026-12-08T11:21:05.206489+05:30",
+  "timestamp": "08-Dec-2026 11:35:32 AM",
+  "updated_at_iso": "2026-12-08T11:35:32.581965+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
     "delivered": "551,751",
     "delivery_rate": "61.8%",
-    "inbound_leads": 380,
+    "inbound_leads": 381,
     "ms": 106,
     "md": 76,
     "fl": 18,
@@ -27,7 +27,7 @@
       "Meeting Done": 56,
       "File Login on LoS": 5,
       "Interested to Meet": 5,
-      "New Lead Lending": 5,
+      "New Lead Lending": 6,
       "Interested for KYC": 4,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -35,10 +35,10 @@
       "Renewal": 1
     },
     "pid_vs_bl": {
-      "pid": 334,
+      "pid": 335,
       "bl": 46,
-      "new_lead_total": 5,
-      "new_lead_pid": 3,
+      "new_lead_total": 6,
+      "new_lead_pid": 4,
       "new_lead_bl": 2
     }
   },
@@ -60,17 +60,17 @@
     "oct": {
       "sent": 88614,
       "deliv": 48332,
-      "leads": 167,
+      "leads": 168,
       "ms": 46,
       "md": 28,
       "fl": 3,
       "cost": 9984,
-      "cpl": 60,
+      "cpl": 59,
       "deliv_rate": 54.5,
       "cost_fl": 3328
     },
     "growth": {
-      "leads": "+27.5%",
+      "leads": "+26.8%",
       "ms": "+30.4%",
       "fl": "+400.0%",
       "deliv": "+941.6%"
@@ -104,7 +104,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 230,
+          "leads": 231,
           "ms": 56,
           "md": 34,
           "fl": 8
@@ -2416,7 +2416,7 @@
       "sent": 149806,
       "delivered": 83392,
       "cost": 18763.0,
-      "leads": 124,
+      "leads": 125,
       "ms": 28,
       "md": 15,
       "fl": 1,
@@ -4572,7 +4572,7 @@
         "sent": 149806,
         "delivered": 83392,
         "cost": 18763.0,
-        "leads": 124,
+        "leads": 125,
         "ms": 28,
         "md": 15,
         "fl": 1,
@@ -8253,7 +8253,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED"
+      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing"
     },
     {
       "lead_id": "56671501",
@@ -9045,7 +9045,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded"
+      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy"
     },
     {
       "lead_id": "56705029",
@@ -9741,7 +9741,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY"
+      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY busy"
     },
     {
       "lead_id": "56861429",
@@ -10725,7 +10725,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing During introduction cx told nhi nhi and disconnected the call"
+      "notes": "Ringing During introduction cx told nhi nhi and disconnected the call ringing"
     },
     {
       "lead_id": "56754354",
@@ -13000,6 +13000,30 @@
       "meet_done": "",
       "file_login": "",
       "ms": true,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
+    },
+    {
+      "lead_id": "58051969",
+      "lsq_id": "",
+      "name": "Pawan .",
+      "phone": "—",
+      "company": "Seerth Construction Private Limited",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_CP_Database_25Cr_3rdDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
