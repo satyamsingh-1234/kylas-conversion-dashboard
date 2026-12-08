@@ -1,6 +1,6 @@
 {
-  "timestamp": "08-Dec-2026 01:50:42 PM",
-  "updated_at_iso": "2026-12-08T13:50:42.422519+05:30",
+  "timestamp": "08-Dec-2026 02:05:41 PM",
+  "updated_at_iso": "2026-12-08T14:05:41.705681+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -20,9 +20,9 @@
     "cost_fl": "₹5027",
     "kylas_stages": {
       "In Discussion (Lending)": 26,
-      "Not Interested": 91,
+      "Not Interested": 92,
       "Meeting Scheduled": 31,
-      "Not Connected (New Lead Lending)": 105,
+      "Not Connected (New Lead Lending)": 104,
       "Disqualified": 47,
       "Meeting Done": 56,
       "File Login on LoS": 5,
@@ -13019,7 +13019,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13029,7 +13029,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring"
+      "notes": "Ring client said just click the sms no need to loan"
     },
     {
       "lead_id": "58056407",
