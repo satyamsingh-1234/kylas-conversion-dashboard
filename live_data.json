@@ -1,6 +1,6 @@
 {
-  "timestamp": "08-Dec-2026 12:51:20 PM",
-  "updated_at_iso": "2026-12-08T12:51:20.876973+05:30",
+  "timestamp": "08-Dec-2026 01:05:44 PM",
+  "updated_at_iso": "2026-12-08T13:05:44.360583+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -8037,7 +8037,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING ring busy ringing"
+      "notes": "ring RING ring busy ringing busy"
     },
     {
       "lead_id": "57464229",
@@ -8445,7 +8445,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction"
+      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction"
     },
     {
       "lead_id": "56707388",
@@ -13245,7 +13245,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy ringing"
+      "notes": "busy busy ringing busy"
     },
     {
       "lead_id": "57662694",
