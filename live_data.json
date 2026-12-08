@@ -1,6 +1,6 @@
 {
-  "timestamp": "08-Dec-2026 01:05:44 PM",
-  "updated_at_iso": "2026-12-08T13:05:44.360583+05:30",
+  "timestamp": "08-Dec-2026 01:20:39 PM",
+  "updated_at_iso": "2026-12-08T13:20:39.860701+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -8085,7 +8085,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RECEIVED AND DISCONNECTED BY CX DURING INTRODUCTION ringing not reachable NOT REACHABLE DIRECT CALL- CX IS DRIVING AND WANT CALL BACK AT 3:30PM TODAY ringing not reachable ringing"
+      "notes": "CALL RECEIVED AND DISCONNECTED BY CX DURING INTRODUCTION ringing not reachable NOT REACHABLE DIRECT CALL- CX IS DRIVING AND WANT CALL BACK AT 3:30PM TODAY ringing not reachable ringing not reachable"
     },
     {
       "lead_id": "56673147",
@@ -8709,7 +8709,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ringing direct call- ringing ringing ringing"
+      "notes": "ring ringing direct call- ringing ringing ringing busy"
     },
     {
       "lead_id": "56712047",
@@ -9093,7 +9093,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING, ring, RING, ring ringing not reachable ringing"
+      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy"
     },
     {
       "lead_id": "56709472",
