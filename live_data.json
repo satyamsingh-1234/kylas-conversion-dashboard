@@ -1,6 +1,6 @@
 {
-  "timestamp": "08-Dec-2026 01:20:39 PM",
-  "updated_at_iso": "2026-12-08T13:20:39.860701+05:30",
+  "timestamp": "08-Dec-2026 01:35:51 PM",
+  "updated_at_iso": "2026-12-08T13:35:51.564755+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -9405,7 +9405,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable"
+      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable busy"
     },
     {
       "lead_id": "56876521",
