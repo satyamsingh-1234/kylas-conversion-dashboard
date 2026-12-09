@@ -1,12 +1,12 @@
 {
-  "timestamp": "09-Dec-2026 01:23:13 PM",
-  "updated_at_iso": "2026-12-09T13:23:13.838252+05:30",
+  "timestamp": "09-Dec-2026 01:37:52 PM",
+  "updated_at_iso": "2026-12-09T13:37:52.203670+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
     "delivered": "551,751",
     "delivery_rate": "61.8%",
-    "inbound_leads": 382,
+    "inbound_leads": 383,
     "ms": 106,
     "md": 80,
     "fl": 18,
@@ -15,19 +15,19 @@
     "file_login": 18,
     "total_spend": "₹90,493",
     "total_cost": 90493,
-    "cpl": "₹237",
+    "cpl": "₹236",
     "cost_ms": "₹854",
     "cost_fl": "₹5027",
     "kylas_stages": {
       "In Discussion (Lending)": 26,
       "Not Interested": 93,
       "Meeting Scheduled": 26,
-      "Not Connected (New Lead Lending)": 103,
+      "Not Connected (New Lead Lending)": 105,
       "Disqualified": 47,
       "Meeting Done": 60,
       "File Login on LoS": 5,
       "Interested to Meet": 5,
-      "New Lead Lending": 5,
+      "New Lead Lending": 4,
       "Interested for KYC": 4,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -36,10 +36,10 @@
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 336,
+      "pid": 337,
       "bl": 46,
-      "new_lead_total": 5,
-      "new_lead_pid": 3,
+      "new_lead_total": 4,
+      "new_lead_pid": 2,
       "new_lead_bl": 2
     }
   },
@@ -61,17 +61,17 @@
     "oct": {
       "sent": 711341,
       "deliv": 448492,
-      "leads": 256,
+      "leads": 257,
       "ms": 78,
       "md": 61,
       "fl": 17,
       "cost": 69723,
-      "cpl": 272,
+      "cpl": 271,
       "deliv_rate": 63.0,
       "cost_fl": 4101
     },
     "growth": {
-      "leads": "+-50.8%",
+      "leads": "+-51.0%",
       "ms": "+-64.1%",
       "fl": "+-94.1%",
       "deliv": "+-77.0%"
@@ -105,7 +105,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 232,
+          "leads": 233,
           "ms": 56,
           "md": 38,
           "fl": 8
@@ -811,7 +811,7 @@
       "sent": 27849,
       "delivered": 13640,
       "cost": 3069.0,
-      "leads": 12,
+      "leads": 13,
       "ms": 3,
       "md": 3,
       "fl": 2,
@@ -2853,7 +2853,7 @@
         "sent": 27849,
         "delivered": 13640,
         "cost": 3069.0,
-        "leads": 12,
+        "leads": 13,
         "ms": 3,
         "md": 3,
         "fl": 2,
@@ -7825,6 +7825,30 @@
       "notes": "As discussed with proprietor currnet 7 month turnover is 27.4cr , projection is about 40cr .. He is doing mobile trading business ... Product pitched -Paylater with ROI of 15% , Pf 1.5% , Cash Margin - 15%"
     },
     {
+      "lead_id": "56488109",
+      "lsq_id": "549828",
+      "name": "SANDEEP CHHABRA .",
+      "phone": "—",
+      "company": "SAI ENTERPRISES (NEW)",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "LSQ_Mumbai_25Cr_10thNov",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Not Connected (New Lead Lending)",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "Busy<br>Ringing<br>Busy"
+    },
+    {
       "lead_id": "56686571",
       "lsq_id": "681083",
       "name": "JITENDRAPRAJAPAT .",
@@ -12457,18 +12481,18 @@
       "notes": "Ring client said just click the sms no need to loan - switch off -"
     },
     {
-      "lead_id": "58056407",
+      "lead_id": "58056361",
       "lsq_id": "",
-      "name": "FAISAL DHORAJIWALA .",
+      "name": "FAISAL .",
       "phone": "—",
-      "company": "UNITED BLUE CLOTHING PRIVATE LIMITED",
+      "company": "UNITED BLUE CLOTHING PVT LTD",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12478,7 +12502,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "cx is taking lunch and want call back after 1 hrs cx is in meeting and will connect on whatsapp"
     },
     {
       "lead_id": "56388628",
