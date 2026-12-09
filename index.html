@@ -99,7 +99,7 @@
         <span>📊 Leads by Stage</span>
       </button>
       <button onclick="switchTab('this_month')" id="tabBtn-this_month" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition flex items-center gap-1.5 border border-amber-200/60">
-        <span>📈 This Month Analysis (Nov 2026)</span>
+        <span>📈 This Month Analysis (Dec 2026)</span>
         <span class="px-1.5 py-0.2 rounded-full text-[10px] font-extrabold bg-amber-500 text-white shadow-2xs">+255% MoM</span>
       </button>
       <button onclick="switchTab('deep_segments')" id="tabBtn-deep_segments" class="px-4 py-2 rounded-xl text-xs font-bold bg-slate-100 text-slate-600 hover:bg-slate-200 transition flex items-center gap-1.5">
@@ -1833,6 +1833,11 @@
         btnSaas.className = 'flex-1 md:flex-initial flex items-center justify-center gap-2 px-6 py-2.5 rounded-xl text-xs font-black tracking-wide uppercase transition shadow-sm bg-blue-600 text-white cursor-pointer active:scale-98';
 
         renderSaaSDashboard();
+      const tmBtn = document.getElementById('tabBtn-this_month');
+      if (tmBtn) {
+        const curM = new Date().toLocaleString('en-US', { month: 'short', year: 'numeric' });
+        tmBtn.innerHTML = tmBtn.innerHTML.replace(/This Month Analysis \([^)]+\)/, 'This Month Analysis (' + curM + ')');
+      }
       } else {
         saasContainer.classList.add('hidden');
         lendingContainer.classList.remove('hidden');
