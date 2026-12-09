@@ -1,6 +1,6 @@
 {
-  "timestamp": "09-Dec-2026 06:08:50 PM",
-  "updated_at_iso": "2026-12-09T18:08:50.787269+05:30",
+  "timestamp": "09-Dec-2026 06:22:50 PM",
+  "updated_at_iso": "2026-12-09T18:22:50.450166+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -20,19 +20,20 @@
     "cost_fl": "₹5108",
     "kylas_stages": {
       "New Lead Lending": 5,
-      "Not Connected (New Lead Lending)": 102,
+      "Not Connected (New Lead Lending)": 101,
       "In Discussion (Lending)": 26,
-      "Not Interested": 95,
+      "Not Interested": 96,
       "Meeting Scheduled": 26,
       "Disqualified": 48,
       "Meeting Done": 61,
       "File Login on LoS": 5,
-      "Interested to Meet": 6,
+      "Interested to Meet": 5,
       "Interested for KYC": 4,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
       "Renewal": 1,
+      "Pre-Approved Run (Thor)": 1,
       "Won": 1
     },
     "pid_vs_bl": {
@@ -5870,7 +5871,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "TURNOVER - 5 CR AND CIBIL ISSUE call forwarded RINGING RINGING CALL FORWARDED ringing"
+      "notes": "TURNOVER - 5 CR AND CIBIL ISSUE call forwarded RINGING RINGING CALL FORWARDED ringing  ringing ringing"
     },
     {
       "lead_id": "56544576",
@@ -6062,7 +6063,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "switched off ringing ringing  ringing direct call- firm -prop age-69 NOT REACHABLE ringing"
+      "notes": "switched off ringing ringing  ringing direct call- firm -prop age-69 NOT REACHABLE ringing ringing"
     },
     {
       "lead_id": "56613641",
@@ -6662,7 +6663,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring ring, ring, ring, ring, ring ring"
+      "notes": "RING ring ring, ring, ring, ring, ring ring, RING"
     },
     {
       "lead_id": "56730017",
@@ -6710,7 +6711,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy"
     },
     {
       "lead_id": "56769664",
@@ -6988,7 +6989,7 @@
       "campaign": "LSQ_Final_Workable_25Cr_12thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -6998,7 +6999,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "client said call back tomorrow Ring call back turn over 25 cr network issue call back Ring ring"
+      "notes": "client said call back tomorrow Ring call back turn over 25 cr network issue call back Ring ring Disc the call nework issue client confirm on waht's up no need right now"
     },
     {
       "lead_id": "57023578",
@@ -7694,7 +7695,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RECEIVED AND DISCONNECTED BY CX DURING INTRODUCTION ringing not reachable NOT REACHABLE DIRECT CALL- CX IS DRIVING AND WANT CALL BACK AT 3:30PM TODAY ringing not reachable ringing not reachable"
+      "notes": "CALL RECEIVED AND DISCONNECTED BY CX DURING INTRODUCTION ringing not reachable NOT REACHABLE DIRECT CALL- CX IS DRIVING AND WANT CALL BACK AT 3:30PM TODAY ringing not reachable ringing not reachable ringing"
     },
     {
       "lead_id": "56673147",
@@ -9038,7 +9039,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable busy"
+      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable busy call ended"
     },
     {
       "lead_id": "56876521",
@@ -10564,7 +10565,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Interested to Meet",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10574,7 +10575,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "58CR - BUSS -FMCG TRADING - MUMABAI -1.2% TO 1.3% HINDUSTAN LABOUR - OWNER - INTERESTED FOR PID - CX DISCONNECT THE CALL"
+      "notes": "58CR - BUSS -FMCG TRADING - MUMABAI -1.2% TO 1.3% HINDUSTAN LABOUR - OWNER - INTERESTED FOR PID - AS DISCUSSED WITH OVER CALL CUSTOMER TOLD CIBIL SCORE 750 + AGREE TO MEET"
     },
     {
       "lead_id": "57073126",
