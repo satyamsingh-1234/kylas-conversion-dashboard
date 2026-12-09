@@ -1,30 +1,30 @@
 {
-  "timestamp": "09-Dec-2026 05:24:56 PM",
-  "updated_at_iso": "2026-12-09T17:24:56.599700+05:30",
+  "timestamp": "09-Dec-2026 06:08:50 PM",
+  "updated_at_iso": "2026-12-09T18:08:50.787269+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
-    "total_sent": "892,648",
+    "total_sent": "907,150",
     "delivered": "551,751",
-    "delivery_rate": "61.8%",
+    "delivery_rate": "60.8%",
     "inbound_leads": 386,
-    "ms": 106,
+    "ms": 107,
     "md": 81,
     "fl": 18,
-    "meeting_scheduled": 106,
+    "meeting_scheduled": 107,
     "meeting_done": 81,
     "file_login": 18,
-    "total_spend": "₹90,493",
-    "total_cost": 90493,
-    "cpl": "₹234",
-    "cost_ms": "₹854",
-    "cost_fl": "₹5027",
+    "total_spend": "₹91,943",
+    "total_cost": 91943,
+    "cpl": "₹238",
+    "cost_ms": "₹859",
+    "cost_fl": "₹5108",
     "kylas_stages": {
-      "New Lead Lending": 7,
+      "New Lead Lending": 5,
+      "Not Connected (New Lead Lending)": 102,
       "In Discussion (Lending)": 26,
-      "Not Interested": 93,
-      "Meeting Scheduled": 25,
-      "Not Connected (New Lead Lending)": 104,
-      "Disqualified": 47,
+      "Not Interested": 95,
+      "Meeting Scheduled": 26,
+      "Disqualified": 48,
       "Meeting Done": 61,
       "File Login on LoS": 5,
       "Interested to Meet": 6,
@@ -38,31 +38,31 @@
     "pid_vs_bl": {
       "pid": 337,
       "bl": 49,
-      "new_lead_total": 7,
+      "new_lead_total": 5,
       "new_lead_pid": 2,
-      "new_lead_bl": 5
+      "new_lead_bl": 3
     }
   },
   "this_month": {
     "month_label": "December 2026 (Current Month)",
     "criteria": "Kylas Rule: MS = Meeting Date & Time in Dec 2026; MD = Meeting Done Date & Time in Dec 2026",
     "nov": {
-      "sent": 181307,
+      "sent": 195809,
       "deliv": 103259,
       "leads": 129,
       "ms": 28,
       "md": 20,
       "fl": 1,
-      "cost": 20770,
-      "cpl": 161,
-      "deliv_rate": 57.0,
-      "cost_fl": 20770
+      "cost": 22220,
+      "cpl": 172,
+      "deliv_rate": 52.7,
+      "cost_fl": 22220
     },
     "oct": {
       "sent": 711341,
       "deliv": 448492,
       "leads": 257,
-      "ms": 78,
+      "ms": 79,
       "md": 61,
       "fl": 17,
       "cost": 69723,
@@ -72,7 +72,7 @@
     },
     "growth": {
       "leads": "+-49.8%",
-      "ms": "+-64.1%",
+      "ms": "+-64.6%",
       "fl": "+-94.1%",
       "deliv": "+-77.0%"
     },
@@ -100,7 +100,7 @@
       "overall": {
         "EMAIL": {
           "leads": 150,
-          "ms": 50,
+          "ms": 51,
           "md": 42,
           "fl": 10
         },
@@ -142,14 +142,14 @@
         "md": 0,
         "fl": 0,
         "channel": "SMS",
-        "date": "09thDec26",
-        "msg_num": "Live",
+        "date": "09th Dec",
+        "msg_num": "Message 1",
         "completed": "Yes",
         "sent": 0,
         "delivered": 0,
-        "cost": 0,
-        "template": "",
-        "seg_name": "BL_5Cr_25Cr_DB_09thDec26"
+        "cost": 0.0,
+        "template": "BL_SMS_2",
+        "seg_name": "BL_5Cr_25Cr_DB"
       }
     ]
   },
@@ -849,14 +849,14 @@
         "Delivered": "13640",
         "SMS Templated Used": "3",
         "Cost": "3069",
-        "Leads": "12",
+        "Leads": "13",
         "MS": "3",
         "MD": "3",
         "FL": "2",
         "PID Campaign Name": "LSQ_Mumbai_25Cr_10thNov",
-        "MS %": "25.0%",
+        "MS %": "23.1%",
         "MD % (of MS)": "100.0%",
-        "FL % (of Leads)": "16.7%"
+        "FL % (of Leads)": "15.4%"
       }
     },
     {
@@ -922,7 +922,7 @@
       "delivered": 28500,
       "cost": 2850.0,
       "leads": 36,
-      "ms": 13,
+      "ms": 14,
       "md": 12,
       "fl": 3,
       "completed": "Yes",
@@ -944,12 +944,12 @@
         "SMS Templated Used": "0",
         "Cost": "2850",
         "Leads": "36",
-        "MS": "13",
+        "MS": "14",
         "MD": "12",
         "FL": "3",
         "PID Campaign Name": "LSQ_Final_Workable_25Cr_12thNov",
-        "MS %": "36.1%",
-        "MD % (of MS)": "92.3%",
+        "MS %": "38.9%",
+        "MD % (of MS)": "85.7%",
         "FL % (of Leads)": "8.3%"
       }
     },
@@ -1885,14 +1885,14 @@
         "Delivered": "35527",
         "SMS Templated Used": "3",
         "Cost": "7994",
-        "Leads": "31",
+        "Leads": "27",
         "MS": "2",
         "MD": "2",
         "FL": "1",
         "PID Campaign Name": "PID_Industry_DB_27thNov26",
-        "MS %": "0.06",
+        "MS %": "0.07",
         "MD % (of MS)": "1",
-        "FL % (of Leads)": "0.03"
+        "FL % (of Leads)": "0.04"
       }
     },
     {
@@ -2028,11 +2028,11 @@
         "Cost": "18763",
         "Leads": "126",
         "MS": "28",
-        "MD": "19",
+        "MD": "20",
         "FL": "1",
         "PID Campaign Name": "PID_CP_Database_25Cr_3rdDec26",
         "MS %": "22.2%",
-        "MD % (of MS)": "67.9%",
+        "MD % (of MS)": "71.4%",
         "FL % (of Leads)": "0.8%"
       }
     },
@@ -2048,9 +2048,9 @@
       "template_name": "PID_TREds_4",
       "message_text": "Hi [Name],\n\nVendor payments don't wait for your collections, but they don't have to come out of your cash either.\n\nWith CredFlow's TReDS financing:\n• We pay your vendors on time, every time\n• You pay us in 60–90 days, with interest paid monthly\n• It stays off your balance sheet, so your bank limits stay free\n• It costs less than regular invoice financing\n\nYour vendors stay happy, your cash stays in the business, and your finance team has one less thing to juggle each month.\n\n👉 Book a 15-min call\n\n[Sender name]\n[Designation], CredFlow",
       "filtered_audience": "Campaign for TREds plus factoring on BBB+ rated and 500 crore-above-turnover customers Data will be fetched directly from Credflow Engage. After Removing Message 1 and Meesage 2 Leads",
-      "sent": 0,
+      "sent": 14502,
       "delivered": 0,
-      "cost": 0.0,
+      "cost": 1450.0,
       "leads": 0,
       "ms": 0,
       "md": 0,
@@ -2069,10 +2069,10 @@
         "Template Name": "PID_TREds_4",
         "SMS/Email/WA Message templet used": "Hi [Name],\n\nVendor payments don't wait for your collections, but they don't have to come out of your cash either.\n\nWith CredFlow's TReDS financing:\n• We pay your vendors on time, every time\n• You pay us in 60–90 days, with interest paid monthly\n• It stays off your balance sheet, so your bank limits stay free\n• It costs less than regular invoice financing\n\nYour vendors stay happy, your cash stays in the business, and your finance team has one less thing to juggle each month.\n\n👉 Book a 15-min call\n\n[Sender name]\n[Designation], CredFlow",
         "Filtered": "Campaign for TREds plus factoring on BBB+ rated and 500 crore-above-turnover customers Data will be fetched directly from Credflow Engage. After Removing Message 1 and Meesage 2 Leads",
-        "Total Data Sent": "",
+        "Total Data Sent": "14502",
         "Delivered": "",
         "SMS Templated Used": "",
-        "Cost": "0",
+        "Cost": "1450",
         "Leads": "0",
         "MS": "0",
         "MD": "0",
@@ -2081,6 +2081,53 @@
         "MS %": "0",
         "MD % (of MS)": "0",
         "FL % (of Leads)": "0"
+      }
+    },
+    {
+      "row_id": 43,
+      "date": "09th Dec",
+      "channel": "SMS",
+      "mode": "Credflow_Engage",
+      "vertical": "Lending",
+      "msg_num": "Message 1",
+      "seg_name": "BL_5Cr_25Cr_DB",
+      "camp_name": "BL_5Cr_25Cr_DB_09thDec26",
+      "template_name": "BL_SMS_2",
+      "message_text": "Dear {#alp#}\n\nDid you know that your customers/vendors are availing Business Loans through CredFlow?\n\nIs your business also looking for funds?\n\nGet a Business Loan of up to Rs.1 Cr with no collateral, a flexible tenure of 3 to 5 years, and Easy monthly EMIs.\n\nCheck Your Eligibility & Apply Now:  {#urg#}",
+      "filtered_audience": "BL_5cr_25cr_Credflow_Engage",
+      "sent": 0,
+      "delivered": 0,
+      "cost": 0.0,
+      "leads": 3,
+      "ms": 0,
+      "md": 0,
+      "fl": 0,
+      "completed": "Yes",
+      "campaign_live": "Yes",
+      "raw_columns": {
+        "Date": "09th Dec",
+        "Mode": "Credflow_Engage",
+        "Campaign Live": "Yes",
+        "Completed Yes/No": "Yes",
+        "Vertical": "Lending",
+        "Channel": "SMS",
+        "Segment": "BL_5Cr_25Cr_DB",
+        "Follow up - Day": "Message 1",
+        "Template Name": "BL_SMS_2",
+        "SMS/Email/WA Message templet used": "Dear {#alp#}\n\nDid you know that your customers/vendors are availing Business Loans through CredFlow?\n\nIs your business also looking for funds?\n\nGet a Business Loan of up to Rs.1 Cr with no collateral, a flexible tenure of 3 to 5 years, and Easy monthly EMIs.\n\nCheck Your Eligibility & Apply Now:  {#urg#}",
+        "Filtered": "BL_5cr_25cr_Credflow_Engage",
+        "Total Data Sent": "",
+        "Delivered": "",
+        "SMS Templated Used": "",
+        "Cost": "0",
+        "Leads": "3",
+        "MS": "0",
+        "MD": "0",
+        "FL": "0",
+        "PID Campaign Name": "BL_5Cr_25Cr_DB_09thDec26",
+        "MS %": "0.0%",
+        "MD % (of MS)": "0.0%",
+        "FL % (of Leads)": "0.0%"
       }
     }
   ],
@@ -2891,14 +2938,14 @@
           "Delivered": "13640",
           "SMS Templated Used": "3",
           "Cost": "3069",
-          "Leads": "12",
+          "Leads": "13",
           "MS": "3",
           "MD": "3",
           "FL": "2",
           "PID Campaign Name": "LSQ_Mumbai_25Cr_10thNov",
-          "MS %": "25.0%",
+          "MS %": "23.1%",
           "MD % (of MS)": "100.0%",
-          "FL % (of Leads)": "16.7%"
+          "FL % (of Leads)": "15.4%"
         }
       },
       {
@@ -3013,7 +3060,7 @@
         "delivered": 28500,
         "cost": 2850.0,
         "leads": 36,
-        "ms": 13,
+        "ms": 14,
         "md": 12,
         "fl": 3,
         "completed": "Yes",
@@ -3035,12 +3082,12 @@
           "SMS Templated Used": "0",
           "Cost": "2850",
           "Leads": "36",
-          "MS": "13",
+          "MS": "14",
           "MD": "12",
           "FL": "3",
           "PID Campaign Name": "LSQ_Final_Workable_25Cr_12thNov",
-          "MS %": "36.1%",
-          "MD % (of MS)": "92.3%",
+          "MS %": "38.9%",
+          "MD % (of MS)": "85.7%",
           "FL % (of Leads)": "8.3%"
         }
       },
@@ -3651,14 +3698,14 @@
           "Delivered": "35527",
           "SMS Templated Used": "3",
           "Cost": "7994",
-          "Leads": "31",
+          "Leads": "27",
           "MS": "2",
           "MD": "2",
           "FL": "1",
           "PID Campaign Name": "PID_Industry_DB_27thNov26",
-          "MS %": "0.06",
+          "MS %": "0.07",
           "MD % (of MS)": "1",
-          "FL % (of Leads)": "0.03"
+          "FL % (of Leads)": "0.04"
         }
       }
     ],
@@ -3816,9 +3863,9 @@
         "template_name": "PID_TREds_4",
         "message_text": "Hi [Name],\n\nVendor payments don't wait for your collections, but they don't have to come out of your cash either.\n\nWith CredFlow's TReDS financing:\n• We pay your vendors on time, every time\n• You pay us in 60–90 days, with interest paid monthly\n• It stays off your balance sheet, so your bank limits stay free\n• It costs less than regular invoice financing\n\nYour vendors stay happy, your cash stays in the business, and your finance team has one less thing to juggle each month.\n\n👉 Book a 15-min call\n\n[Sender name]\n[Designation], CredFlow",
         "filtered_audience": "Campaign for TREds plus factoring on BBB+ rated and 500 crore-above-turnover customers Data will be fetched directly from Credflow Engage. After Removing Message 1 and Meesage 2 Leads",
-        "sent": 0,
+        "sent": 14502,
         "delivered": 0,
-        "cost": 0.0,
+        "cost": 1450.0,
         "leads": 0,
         "ms": 0,
         "md": 0,
@@ -3837,10 +3884,10 @@
           "Template Name": "PID_TREds_4",
           "SMS/Email/WA Message templet used": "Hi [Name],\n\nVendor payments don't wait for your collections, but they don't have to come out of your cash either.\n\nWith CredFlow's TReDS financing:\n• We pay your vendors on time, every time\n• You pay us in 60–90 days, with interest paid monthly\n• It stays off your balance sheet, so your bank limits stay free\n• It costs less than regular invoice financing\n\nYour vendors stay happy, your cash stays in the business, and your finance team has one less thing to juggle each month.\n\n👉 Book a 15-min call\n\n[Sender name]\n[Designation], CredFlow",
           "Filtered": "Campaign for TREds plus factoring on BBB+ rated and 500 crore-above-turnover customers Data will be fetched directly from Credflow Engage. After Removing Message 1 and Meesage 2 Leads",
-          "Total Data Sent": "",
+          "Total Data Sent": "14502",
           "Delivered": "",
           "SMS Templated Used": "",
-          "Cost": "0",
+          "Cost": "1450",
           "Leads": "0",
           "MS": "0",
           "MD": "0",
@@ -4037,12 +4084,61 @@
           "Cost": "18763",
           "Leads": "126",
           "MS": "28",
-          "MD": "19",
+          "MD": "20",
           "FL": "1",
           "PID Campaign Name": "PID_CP_Database_25Cr_3rdDec26",
           "MS %": "22.2%",
-          "MD % (of MS)": "67.9%",
+          "MD % (of MS)": "71.4%",
           "FL % (of Leads)": "0.8%"
+        }
+      }
+    ],
+    "BL_5Cr_25Cr_DB": [
+      {
+        "row_id": 43,
+        "date": "09th Dec",
+        "channel": "SMS",
+        "mode": "Credflow_Engage",
+        "vertical": "Lending",
+        "msg_num": "Message 1",
+        "seg_name": "BL_5Cr_25Cr_DB",
+        "camp_name": "BL_5Cr_25Cr_DB_09thDec26",
+        "template_name": "BL_SMS_2",
+        "message_text": "Dear {#alp#}\n\nDid you know that your customers/vendors are availing Business Loans through CredFlow?\n\nIs your business also looking for funds?\n\nGet a Business Loan of up to Rs.1 Cr with no collateral, a flexible tenure of 3 to 5 years, and Easy monthly EMIs.\n\nCheck Your Eligibility & Apply Now:  {#urg#}",
+        "filtered_audience": "BL_5cr_25cr_Credflow_Engage",
+        "sent": 0,
+        "delivered": 0,
+        "cost": 0.0,
+        "leads": 3,
+        "ms": 0,
+        "md": 0,
+        "fl": 0,
+        "completed": "Yes",
+        "campaign_live": "Yes",
+        "raw_columns": {
+          "Date": "09th Dec",
+          "Mode": "Credflow_Engage",
+          "Campaign Live": "Yes",
+          "Completed Yes/No": "Yes",
+          "Vertical": "Lending",
+          "Channel": "SMS",
+          "Segment": "BL_5Cr_25Cr_DB",
+          "Follow up - Day": "Message 1",
+          "Template Name": "BL_SMS_2",
+          "SMS/Email/WA Message templet used": "Dear {#alp#}\n\nDid you know that your customers/vendors are availing Business Loans through CredFlow?\n\nIs your business also looking for funds?\n\nGet a Business Loan of up to Rs.1 Cr with no collateral, a flexible tenure of 3 to 5 years, and Easy monthly EMIs.\n\nCheck Your Eligibility & Apply Now:  {#urg#}",
+          "Filtered": "BL_5cr_25cr_Credflow_Engage",
+          "Total Data Sent": "",
+          "Delivered": "",
+          "SMS Templated Used": "",
+          "Cost": "0",
+          "Leads": "3",
+          "MS": "0",
+          "MD": "0",
+          "FL": "0",
+          "PID Campaign Name": "BL_5Cr_25Cr_DB_09thDec26",
+          "MS %": "0.0%",
+          "MD % (of MS)": "0.0%",
+          "FL % (of Leads)": "0.0%"
         }
       }
     ]
@@ -4077,14 +4173,14 @@
       "lsq_id": "",
       "name": "Anil kumar .",
       "phone": "—",
-      "company": "Anil kumar transport",
+      "company": "Anil Kumar Transport",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
       "campaign": "BL_5Cr_25Cr_DB_09thDec26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -4094,7 +4190,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "BUSS - TRANSPORTS SERVICE - BV - 2010 YRS - MORNING -"
     },
     {
       "lead_id": "58124827",
@@ -4108,7 +4204,7 @@
       "campaign": "BL_5Cr_25Cr_DB_09thDec26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -4118,7 +4214,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "BUSS - MANUFUTURING BV 6 GST NUMBER TURN OVER - 20 CR - REQ- 2 CR - RUNNING - COMERRICAL TATA - OWNER NAME SONIYA -BAJAJ ADITYA GODREJ -"
     },
     {
       "lead_id": "56391831",
@@ -4142,7 +4238,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>voice mail<br>voice mail<br>not connect<br>voice mail<br>voice mail<br>voice mail&nbsp; ringing ringing cx said call back after some time voice mail no busy voice mail  call back monday  voice mail"
+      "notes": "ring<br>voice mail<br>voice mail<br>not connect<br>voice mail<br>voice mail<br>voice mail&nbsp; ringing ringing cx said call back after some time voice mail no busy voice mail  call back monday  voice mail Disc the call said no need"
     },
     {
       "lead_id": "56487316",
@@ -4262,7 +4358,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy - cx is busy - cx is busy cx is busy"
+      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy - cx is busy - cx is busy cx is busy - cx is busy"
     },
     {
       "lead_id": "56638738",
@@ -4718,7 +4814,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>client said turn over 40 cr interior design contractor suggest mas finance said he will confirm<br>no busy&nbsp;<br>no busy&nbsp;<br>No busy&nbsp;<br>No busy&nbsp;<br>Ring busy busy busy on another call busy busy busy busy busy direct call-busy ringing BUSY DIRECT CALL- RINGING busy busy"
+      "notes": "ring<br>client said turn over 40 cr interior design contractor suggest mas finance said he will confirm<br>no busy&nbsp;<br>no busy&nbsp;<br>No busy&nbsp;<br>No busy&nbsp;<br>Ring busy busy busy on another call busy busy busy busy busy direct call-busy ringing BUSY DIRECT CALL- RINGING busy busy busy"
     },
     {
       "lead_id": "56680024",
@@ -5030,7 +5126,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "VOICEMAIL RINGNING - VOICEMAIL voicemail voicemail VOICEMAIL cx said call back after 3:30 pm -call back monday - cx is busy"
+      "notes": "VOICEMAIL RINGNING - VOICEMAIL voicemail voicemail VOICEMAIL cx said call back after 3:30 pm -call back monday - cx is busy not interested and disconnect the call"
     },
     {
       "lead_id": "56420099",
@@ -5486,7 +5582,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING -CX DISCONNECT THE CALL ` RINGING ringing - switch off - cx not answering the call -cx is busy"
+      "notes": "RINGING RINGING RINGING -CX DISCONNECT THE CALL ` RINGING ringing - switch off - cx not answering the call -cx is busy - cx is busy"
     },
     {
       "lead_id": "56552942",
@@ -5582,7 +5678,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy Ring call back RINGING RINGING"
+      "notes": "busy Ring call back ringing  RINGING RINGING"
     },
     {
       "lead_id": "56623464",
@@ -5966,7 +6062,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "switched off ringing ringing direct call- firm -prop age-69 NOT REACHABLE ringing"
+      "notes": "switched off ringing ringing  ringing direct call- firm -prop age-69 NOT REACHABLE ringing"
     },
     {
       "lead_id": "56613641",
@@ -6422,7 +6518,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call disconnected<br>ringing<br>ringing<br>ringing Ring Disc the call Disc the call"
+      "notes": "call disconnected<br>ringing<br>ringing<br>ringing Ring Disc the call Disc the call Ring"
     },
     {
       "lead_id": "56666084",
@@ -6734,7 +6830,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing"
+      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded"
     },
     {
       "lead_id": "57022181",
@@ -6758,7 +6854,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy"
     },
     {
       "lead_id": "57022211",
@@ -6988,14 +7084,14 @@
       "campaign": "LSQ_Final_Workable_25Cr_12thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-10 18:30:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
-      "is_ms_nov": false,
+      "is_ms_nov": true,
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "client said he is IT services now he is traveling call back monday ringing  RINGING  call back call back  RINGING  CALL DISCONNECT DURING THE CALL  RINGING CALL DISCONNECT BY CXZ ringing ringing"
@@ -7070,7 +7166,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY"
+      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY - CX IS BUSY"
     },
     {
       "lead_id": "57114220",
@@ -7646,7 +7742,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy"
     },
     {
       "lead_id": "57022218",
@@ -7742,7 +7838,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call cut<br>RING voice mail voice mail"
+      "notes": "call cut<br>RING voice mail voice mail Voice mail"
     },
     {
       "lead_id": "56637458",
@@ -8006,7 +8102,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Provide CA Number - 9703797491- Vaishav  , Discuss With Director And Confirm Interested Or Not , Company Turnover 575 Cr , Rating BBB- , Customer Want - 8 to 9% Roi ,  busy , Ringing , Ringing Ringing"
+      "notes": "Provide CA Number - 9703797491- Vaishav  , Discuss With Director And Confirm Interested Or Not , Company Turnover 575 Cr , Rating BBB- , Customer Want - 8 to 9% Roi ,  busy , Ringing , Ringing Ringing CX IS BUSY"
     },
     {
       "lead_id": "56764269",
@@ -8150,7 +8246,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy"
+      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy"
     },
     {
       "lead_id": "56984199",
@@ -9806,7 +9902,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing RINGING cx disconnect the call -  RINGING  cx is busy - call ringing - cx is busy"
+      "notes": "ringing RINGING cx disconnect the call -  RINGING  cx is busy - call ringing - cx is busy - call ringing"
     },
     {
       "lead_id": "56486720",
@@ -9998,7 +10094,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing"
+      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing - call ringing"
     },
     {
       "lead_id": "56618770",
@@ -10478,7 +10574,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "58CR - BUSS -FMCG TRADING - MUMABAI -1.2% TO 1.3% HINDUSTAN LABOUR - OWNER - INTERESTED FOR PID -"
+      "notes": "58CR - BUSS -FMCG TRADING - MUMABAI -1.2% TO 1.3% HINDUSTAN LABOUR - OWNER - INTERESTED FOR PID - CX DISCONNECT THE CALL"
     },
     {
       "lead_id": "57073126",
@@ -10718,7 +10814,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing ringing"
+      "notes": "busy ringing ringing busy"
     },
     {
       "lead_id": "57120272",
@@ -10742,7 +10838,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, RING"
     },
     {
       "lead_id": "57174174",
@@ -10900,7 +10996,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10910,7 +11006,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "discussed with director 31 March 2025-48 cr 31 March 2026-28 cr(dip due to payment stuck from govt. side). current year projection-120 cr till now done -100 cr NOB-  EXISTING FACILITY-od-8 cr bob- busy -20 cr PITCHED FOR PID ROI-15% LET ME CHECK DOCUMENTS FIRST FOR PID cx will share the documents ASAP busy"
+      "notes": "discussed with director 31 March 2025-48 cr 31 March 2026-28 cr(dip due to payment stuck from govt. side). current year projection-120 cr till now done -100 cr NOB-  EXISTING FACILITY-od-8 cr bob- busy -20 cr PITCHED FOR PID ROI-15% LET ME CHECK DOCUMENTS FIRST FOR PID cx will share the documents ASAP busy cx having petrolpump already process from other sources  pithed for DOD ROI- 16.5-18% CX WILL CONFIRM ON MONDAY TO PROCESS WITH CREDFLOW OR NOT"
     },
     {
       "lead_id": "57864826",
@@ -10934,7 +11030,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side"
+      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy"
     },
     {
       "lead_id": "57864916",
@@ -11044,7 +11140,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11054,7 +11150,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, RING, CX TURNOVER ONLY 30 LAKH"
     },
     {
       "lead_id": "57865413",
@@ -11102,7 +11198,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  Ringing  CALL RINGING  ringing - call disc - CX IS BUSY- cx not answering the call - CX IS BUSY"
+      "notes": "ring  Ringing  CALL RINGING  ringing - call disc - CX IS BUSY- cx not answering the call - CX IS BUSY- cx is busy"
     },
     {
       "lead_id": "57865446",
@@ -11174,7 +11270,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINING  RINGING RINGING CX IS BUSY"
+      "notes": "RINING  RINGING RINGING CX IS BUSY - CALL RINGING"
     },
     {
       "lead_id": "57865535",
@@ -11198,7 +11294,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING RINGING - RINGING - cx disconnect the call"
+      "notes": "RINGING RINGING RINGING RINGING - RINGING - cx disconnect the call -"
     },
     {
       "lead_id": "57865537",
@@ -11318,7 +11414,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Number busy switch off - cx not answering the call - call ringing"
+      "notes": "Number busy switch off - cx not answering the call - call ringing - call ringing -"
     },
     {
       "lead_id": "57865589",
@@ -11366,7 +11462,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING CX IS BUSY ANOTHER CALL  - cx is busy -"
+      "notes": "RINGING RINGING RINGING CX IS BUSY ANOTHER CALL  - cx is busy -call ringing -"
     },
     {
       "lead_id": "57865594",
@@ -11438,7 +11534,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring -call ringing -cx is busy cx not answering the call - call ringing"
+      "notes": "ring  ring -call ringing -cx is busy cx not answering the call - call ringing - cx is busy"
     },
     {
       "lead_id": "57865737",
@@ -11702,7 +11798,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing Ringing CX IS BUSY - CX IS BUSY - cx is busy"
+      "notes": "Ringing Ringing CX IS BUSY - CX IS BUSY - cx is busy - call ringing"
     },
     {
       "lead_id": "57866550",
@@ -11726,7 +11822,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing - BUSY ANOTHER CALL - CALL RINGING -CX NOT AVAILABLE - voice mail"
+      "notes": "Ringing - BUSY ANOTHER CALL - CALL RINGING -CX NOT AVAILABLE - voice mail - cx not available -"
     },
     {
       "lead_id": "57866567",
@@ -11942,7 +12038,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introductions ringing"
+      "notes": "call received and disconnected by cx during introductions ringing ringing"
     },
     {
       "lead_id": "57868280",
@@ -12014,7 +12110,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Hitesh sir shared  8866222076-SHAILESH NARVANI will connect on them cx want call back at 11:30am today discussed with shailesh(Brother) last year turnover- 327 cr current year projection-200 cr nob- manufacturing and trading of edible oil pitched for PID ROI-14-15% Notes: turnover dip because he start new firm in which doing trading only incorporated 1 .5 years back and bharat enterprises he now only doing manufacturing trading:manufacturing-60:40 operating from rajkot and convinced him for virtual meeting call forwarded cx told will do a call back after 15 mins RINGING"
+      "notes": "Hitesh sir shared  8866222076-SHAILESH NARVANI will connect on them cx want call back at 11:30am today discussed with shailesh(Brother) last year turnover- 327 cr current year projection-200 cr nob- manufacturing and trading of edible oil pitched for PID ROI-14-15% Notes: turnover dip because he start new firm in which doing trading only incorporated 1 .5 years back and bharat enterprises he now only doing manufacturing trading:manufacturing-60:40 operating from rajkot and convinced him for virtual meeting call forwarded cx told will do a call back after 15 mins RINGING cx is in function and want call back tomorrow after 12pm"
     },
     {
       "lead_id": "57868744",
@@ -12182,7 +12278,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, RING"
     },
     {
       "lead_id": "57871716",
@@ -12206,7 +12302,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, RING"
     },
     {
       "lead_id": "57882848",
@@ -12220,7 +12316,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12230,7 +12326,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, CX NI NOT SHOWING INTERESTED"
     },
     {
       "lead_id": "57885561",
@@ -12254,7 +12350,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring, RING"
     },
     {
       "lead_id": "57888149",
@@ -12302,7 +12398,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring No busy ring"
+      "notes": "Ring No busy ring No busy Ring Disc the call"
     },
     {
       "lead_id": "57891025",
@@ -12446,7 +12542,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING"
+      "notes": "RING, RING"
     },
     {
       "lead_id": "57923268",
@@ -12590,7 +12686,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx is taking lunch and want call back after 1 hrs cx is in meeting and will connect on whatsapp"
+      "notes": "cx is taking lunch and want call back after 1 hrs cx is in meeting and will connect on whatsapp busy"
     },
     {
       "lead_id": "56388628",
@@ -12926,7 +13022,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING"
+      "notes": "RING, RING , RING"
     },
     {
       "lead_id": "57691617",
@@ -12950,7 +13046,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "NOT REACH"
+      "notes": "NOT REACH, NOT REACH"
     },
     {
       "lead_id": "57816409",
@@ -12988,7 +13084,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12998,7 +13094,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING"
+      "notes": "RING, CX NI"
     },
     {
       "lead_id": "57816743",
@@ -13094,7 +13190,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING"
+      "notes": "RING, RING"
     },
     {
       "lead_id": "57816823",
