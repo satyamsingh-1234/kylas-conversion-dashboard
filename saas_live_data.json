@@ -1,12 +1,12 @@
 {
-  "updated_at": "07-Dec-2026 10:19 AM IST",
+  "updated_at": "09-Dec-2026 11:04 AM IST",
   "summary": {
     "total_sent": 236614,
     "total_delivered": 100858,
     "delivery_rate": 42.6,
     "total_cost": 12533.175,
     "total_leads": 34,
-    "total_demo": 0,
+    "total_demo": 16,
     "total_sale": 0,
     "total_revenue": 0.0,
     "blended_cpl": 368.62
@@ -192,7 +192,7 @@
       "delivered": 2793,
       "cost": 418.95,
       "leads": 9,
-      "demo_done": 0,
+      "demo_done": 1,
       "sale": 0,
       "revenue": 0.0,
       "cpl": 46.55,
@@ -212,7 +212,7 @@
         "SMS Template Used": "2",
         "Cost ": "418.95",
         "Leads": "9",
-        "Demo Done": "0",
+        "Demo Done": "1",
         "Sale": "0",
         "Revenue": "0"
       }
@@ -233,7 +233,7 @@
       "delivered": 2966,
       "cost": 444.9,
       "leads": 3,
-      "demo_done": 0,
+      "demo_done": 1,
       "sale": 0,
       "revenue": 0.0,
       "cpl": 148.3,
@@ -253,7 +253,7 @@
         "SMS Template Used": "2",
         "Cost ": "444.9",
         "Leads": "3",
-        "Demo Done": "0",
+        "Demo Done": "1",
         "Sale": "0",
         "Revenue": "0"
       }
@@ -508,7 +508,7 @@
   "leads": [
     {
       "name": "Mukesh Rustogi",
-      "company": "Mukesh Rustogi (Enterprise)",
+      "company": "V.R. Power Equipments(P) Ltd (Rajasthan)",
       "software": "Tally",
       "phone": "9829502232",
       "email": "mukesh.rustogi@vrgroup.org",
@@ -518,14 +518,14 @@
       "demo_slot": "Initial Form Slot",
       "channel": "Email",
       "source": "Historical Sheet",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "54377398",
+      "stage": "Demo Scheduled",
+      "notes": "busy..whats app msg dropped...call back later he wants to see our latest version features and call back later..",
       "demo_date": ""
     },
     {
       "name": "PArth",
-      "company": "PArth (Enterprise)",
+      "company": "C J Trading Co. (2013-14)",
       "software": "Tally",
       "phone": "8850302114",
       "email": "jndoshi@yahoo.co.in",
@@ -535,14 +535,14 @@
       "demo_slot": "Initial Form Slot",
       "channel": "Email",
       "source": "Historical Sheet",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "55514383",
+      "stage": "Demo Completed",
+      "notes": "Requirement mismatch",
+      "demo_date": "2024-10-21T07:40:00.000Z"
     },
     {
       "name": "Gurvinder Singh",
-      "company": "Gurvinder Singh (Enterprise)",
+      "company": "Gurvinder Singh",
       "software": "Tally",
       "phone": "8736977777",
       "email": "hssachdeva1964@gmail.com",
@@ -552,14 +552,14 @@
       "demo_slot": "Initial Form Slot",
       "channel": "Email",
       "source": "Historical Sheet",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "54314548",
+      "stage": "Demo Scheduled",
+      "notes": "CALL CUT",
       "demo_date": ""
     },
     {
       "name": "Vrushabh Chandan",
-      "company": "Vrushabh Chandan (Enterprise)",
+      "company": "VIMLACHAL IMPEX",
       "software": "Tally",
       "phone": "8000786108",
       "email": "sales@vimlachalimpex.com",
@@ -569,10 +569,10 @@
       "demo_slot": "Initial Form Slot",
       "channel": "Email",
       "source": "Historical Sheet",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "55076915",
+      "stage": "Demo Completed",
+      "notes": "not required now",
+      "demo_date": "2025-03-28T07:21:00.000Z"
     },
     {
       "name": "Punit Kumar Sharma",
@@ -603,9 +603,9 @@
       "demo_slot": "Initial Form Slot",
       "channel": "Email",
       "source": "Historical Sheet",
-      "kylas_id": "",
+      "kylas_id": "57000469",
       "stage": "Lead Captured",
-      "notes": "",
+      "notes": "i will call you please don't call me/ NA",
       "demo_date": ""
     },
     {
@@ -620,10 +620,10 @@
       "demo_slot": "12:00 to 14:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "55074361",
+      "stage": "Demo Completed",
+      "notes": "DNP/call call not connected/call cut by cx/cnc/ credflow sun k call cut /wtsp / kal morning m phir se call karunga/na/ personal or acefone dono se hin na hai thore der m phir se karta hun/na/na",
+      "demo_date": "2025-12-08T13:31:00.000Z"
     },
     {
       "name": "Shabab Lone",
@@ -637,10 +637,10 @@
       "demo_slot": "10:00 to 12:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "55083876",
+      "stage": "Demo Completed",
+      "notes": "KL SUBH 10 KE BAD KRNA//netweok issue bht hai  said mam m btata hu wp p con hia= wp p conn h---abhi need ni h mam - will cll",
+      "demo_date": "2025-11-17T10:59:00.000Z"
     },
     {
       "name": "Sangeet sharma",
@@ -654,9 +654,9 @@
       "demo_slot": "10:00 to 12:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "55440908",
+      "stage": "In Discussion",
+      "notes": "will take demo tomorrow...call NA,",
       "demo_date": ""
     },
     {
@@ -671,9 +671,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57599569",
+      "stage": "In Discussion",
+      "notes": "call back in Jan end",
       "demo_date": ""
     },
     {
@@ -688,8 +688,8 @@
       "demo_slot": "12:00 to 14:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
+      "kylas_id": "55362889",
+      "stage": "In Discussion",
       "notes": "",
       "demo_date": ""
     },
@@ -705,9 +705,9 @@
       "demo_slot": "12:00 to 14:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57602806",
+      "stage": "In Discussion",
+      "notes": "said not required",
       "demo_date": ""
     },
     {
@@ -722,9 +722,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57602562",
+      "stage": "Demo Scheduled",
+      "notes": "said to call on monday",
       "demo_date": ""
     },
     {
@@ -739,10 +739,10 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "54853148",
+      "stage": "Demo Completed",
+      "notes": "cx conceet on whatsapp",
+      "demo_date": "2026-12-05T08:00:00.000Z"
     },
     {
       "name": "MAYUR",
@@ -756,9 +756,9 @@
       "demo_slot": "17:00 to 19:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57594837",
+      "stage": "Demo Scheduled",
+      "notes": "SAID SIR WILL GIVE TIME THEN ONLY WILL CONFIRM FOR DEMO // BOC",
       "demo_date": ""
     },
     {
@@ -773,9 +773,9 @@
       "demo_slot": "17:00 to 19:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57597824",
+      "stage": "Demo Scheduled",
+      "notes": "tally on cloud//cx interested in phn acc//will call back on his own//not ans//",
       "demo_date": ""
     },
     {
@@ -790,9 +790,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57597823",
+      "stage": "Demo Scheduled",
+      "notes": "Demo scheduled for Tomorrow at 6pm ,, not connected same ,,, repeat same response // not connected",
       "demo_date": ""
     },
     {
@@ -807,10 +807,10 @@
       "demo_slot": "17:00 to 19:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "55218252",
+      "stage": "Demo Completed",
+      "notes": "riingg cs wp don",
+      "demo_date": "2026-01-30T14:08:00.000Z"
     },
     {
       "name": "Shadab",
@@ -824,9 +824,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "55835775",
+      "stage": "In Discussion",
+      "notes": "call back , busy user ,.",
       "demo_date": ""
     },
     {
@@ -841,9 +841,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57604426",
+      "stage": "In Discussion",
+      "notes": "nc",
       "demo_date": ""
     },
     {
@@ -858,9 +858,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57694867",
+      "stage": "In Discussion",
+      "notes": "test lead",
       "demo_date": ""
     },
     {
@@ -875,9 +875,9 @@
       "demo_slot": "12:00 to 14:00",
       "channel": "SMS",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57622537",
+      "stage": "In Discussion",
+      "notes": "ni//requirement mismatch want boe",
       "demo_date": ""
     },
     {
@@ -892,10 +892,10 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "55638504",
+      "stage": "Demo Scheduled",
+      "notes": "nc",
+      "demo_date": "2026-09-23T18:23:00.000Z"
     },
     {
       "name": "Amit Kansal",
@@ -909,10 +909,10 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "57634667",
+      "stage": "Demo Completed",
+      "notes": "said need for another software",
+      "demo_date": "2026-11-27T13:00:00.000Z"
     },
     {
       "name": "Gurupreet Singh Gandhi",
@@ -926,9 +926,9 @@
       "demo_slot": "17:00 to 19:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57654908",
+      "stage": "Demo Scheduled",
+      "notes": "call back ,5:30, HE IS ALREDAY USING DEMO FROM ANOTHER NO ., voice mail",
       "demo_date": ""
     },
     {
@@ -943,9 +943,9 @@
       "demo_slot": "12:00 to 14:00",
       "channel": "SMS",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57694867",
+      "stage": "In Discussion",
+      "notes": "test lead",
       "demo_date": ""
     },
     {
@@ -960,9 +960,9 @@
       "demo_slot": "17:00 to 19:00",
       "channel": "SMS",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57699324",
+      "stage": "In Discussion",
+      "notes": "cx said that hw want the data on local server , not in aws\nnot interested",
       "demo_date": ""
     },
     {
@@ -977,9 +977,9 @@
       "demo_slot": "17:00 to 19:00",
       "channel": "SMS",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57735344",
+      "stage": "In Discussion",
+      "notes": "TDL only",
       "demo_date": ""
     },
     {
@@ -994,10 +994,10 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "Email",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
-      "demo_date": ""
+      "kylas_id": "55556129",
+      "stage": "Demo Completed",
+      "notes": "call tom.. na",
+      "demo_date": "2024-07-24T11:00:00.000Z"
     },
     {
       "name": "Shikha Kejriwal",
@@ -1011,9 +1011,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "SMS",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "55580629",
+      "stage": "In Discussion",
+      "notes": "ni",
       "demo_date": ""
     },
     {
@@ -1028,9 +1028,9 @@
       "demo_slot": "10:00 to 12:00",
       "channel": "SMS",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57764329",
+      "stage": "In Discussion",
+      "notes": "nc",
       "demo_date": ""
     },
     {
@@ -1062,9 +1062,9 @@
       "demo_slot": "17:00 to 19:00",
       "channel": "SMS",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57786350",
+      "stage": "In Discussion",
+      "notes": "not connected/ details drop in whatsapp/ NA",
       "demo_date": ""
     },
     {
@@ -1079,9 +1079,9 @@
       "demo_slot": "14:00 to 16:00",
       "channel": "SMS",
       "source": "Live Link Tracker",
-      "kylas_id": "",
-      "stage": "Lead Captured",
-      "notes": "",
+      "kylas_id": "57885405",
+      "stage": "In Discussion",
+      "notes": "Nr",
       "demo_date": ""
     }
   ]
