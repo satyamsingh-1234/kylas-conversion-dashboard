@@ -1,6 +1,6 @@
 {
-  "timestamp": "08-Dec-2026 03:05:44 PM",
-  "updated_at_iso": "2026-12-08T15:05:44.373992+05:30",
+  "timestamp": "09-Dec-2026 10:37:46 AM",
+  "updated_at_iso": "2026-12-09T10:37:46.072862+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -8,10 +8,10 @@
     "delivery_rate": "61.8%",
     "inbound_leads": 382,
     "ms": 106,
-    "md": 77,
+    "md": 80,
     "fl": 18,
     "meeting_scheduled": 106,
-    "meeting_done": 77,
+    "meeting_done": 80,
     "file_login": 18,
     "total_spend": "₹90,493",
     "total_cost": 90493,
@@ -19,12 +19,12 @@
     "cost_ms": "₹854",
     "cost_fl": "₹5027",
     "kylas_stages": {
-      "In Discussion (Lending)": 25,
+      "In Discussion (Lending)": 26,
       "Not Interested": 93,
-      "Meeting Scheduled": 30,
-      "Not Connected (New Lead Lending)": 104,
+      "Meeting Scheduled": 27,
+      "Not Connected (New Lead Lending)": 103,
       "Disqualified": 47,
-      "Meeting Done": 57,
+      "Meeting Done": 60,
       "File Login on LoS": 5,
       "Interested to Meet": 5,
       "New Lead Lending": 5,
@@ -62,7 +62,7 @@
       "deliv": 48332,
       "leads": 169,
       "ms": 46,
-      "md": 29,
+      "md": 32,
       "fl": 3,
       "cost": 9984,
       "cpl": 59,
@@ -106,7 +106,7 @@
         "SMS": {
           "leads": 232,
           "ms": 56,
-          "md": 35,
+          "md": 38,
           "fl": 8
         },
         "WHATSAPP": {
@@ -2418,7 +2418,7 @@
       "cost": 18763.0,
       "leads": 126,
       "ms": 28,
-      "md": 16,
+      "md": 19,
       "fl": 1,
       "completed": "Yes",
       "campaign_live": "Yes",
@@ -4574,7 +4574,7 @@
         "cost": 18763.0,
         "leads": 126,
         "ms": 28,
-        "md": 16,
+        "md": 19,
         "fl": 1,
         "completed": "Yes",
         "campaign_live": "Yes",
@@ -5205,7 +5205,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>client said turn over 40 cr interior design contractor suggest mas finance said he will confirm<br>no busy&nbsp;<br>no busy&nbsp;<br>No busy&nbsp;<br>No busy&nbsp;<br>Ring busy busy busy on another call busy busy busy busy busy direct call-busy ringing BUSY DIRECT CALL- RINGING busy"
+      "notes": "ring<br>client said turn over 40 cr interior design contractor suggest mas finance said he will confirm<br>no busy&nbsp;<br>no busy&nbsp;<br>No busy&nbsp;<br>No busy&nbsp;<br>Ring busy busy busy on another call busy busy busy busy busy direct call-busy ringing BUSY DIRECT CALL- RINGING busy busy"
     },
     {
       "lead_id": "56680024",
@@ -7365,7 +7365,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy voice mail"
+      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy voice mail Ring"
     },
     {
       "lead_id": "57023569",
@@ -10475,12 +10475,12 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-08 12:30:00",
-      "meet_done": "",
+      "meet_done": "2026-12-08 14:00:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -10595,12 +10595,12 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-08 16:30:00",
-      "meet_done": "",
+      "meet_done": "2026-12-08 18:00:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -11181,7 +11181,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing"
+      "notes": "busy ringing ringing"
     },
     {
       "lead_id": "57120272",
@@ -11373,7 +11373,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "discussed with director 31 March 2025-48 cr 31 March 2026-28 cr(dip due to payment stuck from govt. side). current year projection-120 cr till now done -100 cr NOB-  EXISTING FACILITY-od-8 cr bob- busy -20 cr PITCHED FOR PID ROI-15% LET ME CHECK DOCUMENTS FIRST FOR PID cx will share the documents ASAP"
+      "notes": "discussed with director 31 March 2025-48 cr 31 March 2026-28 cr(dip due to payment stuck from govt. side). current year projection-120 cr till now done -100 cr NOB-  EXISTING FACILITY-od-8 cr bob- busy -20 cr PITCHED FOR PID ROI-15% LET ME CHECK DOCUMENTS FIRST FOR PID cx will share the documents ASAP busy"
     },
     {
       "lead_id": "57864826",
@@ -11397,7 +11397,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "during introduction cx want call back tomorrow between 1-2pm busy"
+      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side"
     },
     {
       "lead_id": "57864916",
@@ -12405,7 +12405,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introductions"
+      "notes": "call received and disconnected by cx during introductions ringing"
     },
     {
       "lead_id": "57868280",
@@ -12477,7 +12477,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Hitesh sir shared  8866222076-SHAILESH NARVANI will connect on them cx want call back at 11:30am today discussed with shailesh(Brother) last year turnover- 327 cr current year projection-200 cr nob- manufacturing and trading of edible oil pitched for PID ROI-14-15% Notes: turnover dip because he start new firm in which doing trading only incorporated 1 .5 years back and bharat enterprises he now only doing manufacturing trading:manufacturing-60:40 operating from rajkot and convinced him for virtual meeting call forwarded"
+      "notes": "Hitesh sir shared  8866222076-SHAILESH NARVANI will connect on them cx want call back at 11:30am today discussed with shailesh(Brother) last year turnover- 327 cr current year projection-200 cr nob- manufacturing and trading of edible oil pitched for PID ROI-14-15% Notes: turnover dip because he start new firm in which doing trading only incorporated 1 .5 years back and bharat enterprises he now only doing manufacturing trading:manufacturing-60:40 operating from rajkot and convinced him for virtual meeting call forwarded cx told will do a call back after 15 mins RINGING"
     },
     {
       "lead_id": "57868744",
@@ -12923,7 +12923,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12933,7 +12933,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Voice mail"
+      "notes": "Voice mail client said he is trader of Rice turn over 50 cr need to PID suggest DOD roi pf inform as per policy during the discuss call on hold disc no busy"
     },
     {
       "lead_id": "57946735",
@@ -12947,12 +12947,12 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-08 14:00:00",
-      "meet_done": "",
+      "meet_done": "2026-12-08 08:30:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -13029,7 +13029,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring client said just click the sms no need to loan"
+      "notes": "Ring client said just click the sms no need to loan - switch off -"
     },
     {
       "lead_id": "58056407",
