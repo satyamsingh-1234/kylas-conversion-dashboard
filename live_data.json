@@ -1,29 +1,29 @@
 {
-  "timestamp": "09-Dec-2026 06:22:50 PM",
-  "updated_at_iso": "2026-12-09T18:22:50.450166+05:30",
+  "timestamp": "09-Dec-2026 07:03:52 PM",
+  "updated_at_iso": "2026-12-09T19:03:52.080767+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
     "delivered": "551,751",
     "delivery_rate": "60.8%",
-    "inbound_leads": 386,
-    "ms": 107,
+    "inbound_leads": 387,
+    "ms": 108,
     "md": 81,
     "fl": 18,
-    "meeting_scheduled": 107,
+    "meeting_scheduled": 108,
     "meeting_done": 81,
     "file_login": 18,
     "total_spend": "₹91,943",
     "total_cost": 91943,
     "cpl": "₹238",
-    "cost_ms": "₹859",
+    "cost_ms": "₹851",
     "cost_fl": "₹5108",
     "kylas_stages": {
-      "New Lead Lending": 5,
-      "Not Connected (New Lead Lending)": 101,
-      "In Discussion (Lending)": 26,
+      "New Lead Lending": 6,
+      "Not Connected (New Lead Lending)": 100,
+      "In Discussion (Lending)": 25,
       "Not Interested": 96,
-      "Meeting Scheduled": 26,
+      "Meeting Scheduled": 27,
       "Disqualified": 48,
       "Meeting Done": 61,
       "File Login on LoS": 5,
@@ -33,14 +33,14 @@
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
       "Renewal": 1,
-      "Pre-Approved Run (Thor)": 1,
+      "Pre-Approved Run (Thor)": 2,
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 337,
+      "pid": 338,
       "bl": 49,
-      "new_lead_total": 5,
-      "new_lead_pid": 2,
+      "new_lead_total": 6,
+      "new_lead_pid": 3,
       "new_lead_bl": 3
     }
   },
@@ -50,12 +50,12 @@
     "nov": {
       "sent": 195809,
       "deliv": 103259,
-      "leads": 129,
+      "leads": 130,
       "ms": 28,
       "md": 20,
       "fl": 1,
       "cost": 22220,
-      "cpl": 172,
+      "cpl": 171,
       "deliv_rate": 52.7,
       "cost_fl": 22220
     },
@@ -63,7 +63,7 @@
       "sent": 711341,
       "deliv": 448492,
       "leads": 257,
-      "ms": 79,
+      "ms": 80,
       "md": 61,
       "fl": 17,
       "cost": 69723,
@@ -72,8 +72,8 @@
       "cost_fl": 4101
     },
     "growth": {
-      "leads": "+-49.8%",
-      "ms": "+-64.6%",
+      "leads": "+-49.4%",
+      "ms": "+-65.0%",
       "fl": "+-94.1%",
       "deliv": "+-77.0%"
     },
@@ -86,7 +86,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 129,
+          "leads": 130,
           "ms": 28,
           "md": 20,
           "fl": 1
@@ -106,8 +106,8 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 236,
-          "ms": 56,
+          "leads": 237,
+          "ms": 57,
           "md": 39,
           "fl": 8
         },
@@ -122,7 +122,7 @@
     "top_campaigns": [
       {
         "camp_name": "PID_CP_Database_25Cr_3rdDec26",
-        "leads": 126,
+        "leads": 127,
         "ms": 28,
         "md": 20,
         "fl": 1,
@@ -1442,7 +1442,7 @@
       "delivered": 15308,
       "cost": 3444.0,
       "leads": 16,
-      "ms": 3,
+      "ms": 4,
       "md": 1,
       "fl": 0,
       "completed": "Yes",
@@ -2005,7 +2005,7 @@
       "sent": 149806,
       "delivered": 83392,
       "cost": 18763.0,
-      "leads": 126,
+      "leads": 127,
       "ms": 28,
       "md": 20,
       "fl": 1,
@@ -3393,7 +3393,7 @@
         "delivered": 15308,
         "cost": 3444.0,
         "leads": 16,
-        "ms": 3,
+        "ms": 4,
         "md": 1,
         "fl": 0,
         "completed": "Yes",
@@ -4061,7 +4061,7 @@
         "sent": 149806,
         "delivered": 83392,
         "cost": 18763.0,
-        "leads": 126,
+        "leads": 127,
         "ms": 28,
         "md": 20,
         "fl": 1,
@@ -5103,7 +5103,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx did not pick the call call back monday Ring disc the call No busy No busy"
+      "notes": "cx did not pick the call call back monday Ring disc the call No busy No busy No busy"
     },
     {
       "lead_id": "56414083",
@@ -5223,7 +5223,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING Ring Ring ring No busy"
+      "notes": "RINGING Ring Ring ring No busy Ring"
     },
     {
       "lead_id": "56479292",
@@ -5343,7 +5343,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "client said machine looms Manufeture of Machine looms turn over 13 cr interested in DOD roi PF inform as per policy he will share the documents Ring Ring RIng"
+      "notes": "client said machine looms Manufeture of Machine looms turn over 13 cr interested in DOD roi PF inform as per policy he will share the documents Ring Ring RIng Disc the call"
     },
     {
       "lead_id": "57052187",
@@ -5909,14 +5909,14 @@
       "campaign": "LSQ_BL_10Cr_24Cr_Workable_23rdNov26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-10 11:00:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
-      "is_ms_nov": false,
+      "is_ms_nov": true,
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "cx busy in meeting details send on whatsapp not reachable not reachable not reachable not reachable"
@@ -6687,7 +6687,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "No busy&nbsp;<br>Ring<br>Ring Ring Ring Ring Ring"
+      "notes": "No busy&nbsp;<br>Ring<br>Ring Ring Ring Ring Ring Ring"
     },
     {
       "lead_id": "56755966",
@@ -6975,7 +6975,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy voice mail Ring"
+      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy voice mail Ring Voice mail"
     },
     {
       "lead_id": "57023569",
@@ -7647,7 +7647,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING ring busy ringing busy"
+      "notes": "ring RING ring busy ringing busy busy"
     },
     {
       "lead_id": "57464229",
@@ -8031,7 +8031,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy<br>Ringing<br>Busy"
+      "notes": "Busy<br>Ringing<br>Busy, ring"
     },
     {
       "lead_id": "56686571",
@@ -8079,7 +8079,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction"
+      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing"
     },
     {
       "lead_id": "56707388",
@@ -8199,7 +8199,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING"
+      "notes": "RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring"
     },
     {
       "lead_id": "56966103",
@@ -8343,7 +8343,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ringing direct call- ringing ringing ringing busy"
+      "notes": "ring ringing direct call- ringing ringing ringing busy ringing"
     },
     {
       "lead_id": "56712047",
@@ -8727,7 +8727,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy"
+      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy"
     },
     {
       "lead_id": "56709472",
@@ -8823,7 +8823,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring RING ring RING, irng busy not reachable call forwarded"
+      "notes": "ring  ring RING ring RING, irng busy not reachable call forwarded ringing"
     },
     {
       "lead_id": "56834480",
@@ -8991,7 +8991,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back call back monday cx leave NOT REACH cx monday office jayega fir baat krega ring, ring as discuss with tejas bhagat finance head cx busienss mca services electric and plumbing etc bto-45 cr cx interested for pay later cx discuss before owner after meeting time confirm.cx business operate pune. , ring abhi director se confirm nhi hua h director busy chl rha h time nhi mil pa rha h"
+      "notes": "call back call back monday cx leave NOT REACH cx monday office jayega fir baat krega ring, ring as discuss with tejas bhagat finance head cx busienss mca services electric and plumbing etc bto-45 cr cx interested for pay later cx discuss before owner after meeting time confirm.cx business operate pune. , ring abhi director se confirm nhi hua h director busy chl rha h time nhi mil pa rha h ring"
     },
     {
       "lead_id": "56876519",
@@ -9159,7 +9159,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call forwarded Call ringing.. call ended call forwarded busy , Not Reachable ring, ring, call back, ring, ring"
+      "notes": "ringing call forwarded Call ringing.. call ended call forwarded busy , Not Reachable ring, ring, call back, ring, ring, ring"
     },
     {
       "lead_id": "56493880",
@@ -9471,7 +9471,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring RIING  RING RING ring RING, ring, ring, ring"
+      "notes": "ring ring RIING  RING RING ring RING, ring, ring, ring, ring"
     },
     {
       "lead_id": "56872016",
@@ -9711,7 +9711,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing&nbsp;"
+      "notes": "ringing&nbsp;, ring"
     },
     {
       "lead_id": "56395509",
@@ -10023,7 +10023,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing<br>Voice mail<br>Voice mail, ring"
+      "notes": "Ringing<br>Voice mail<br>Voice mail, ring, ring"
     },
     {
       "lead_id": "56500030",
@@ -10431,7 +10431,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not connected"
+      "notes": "not connected, ring"
     },
     {
       "lead_id": "56772615",
@@ -10551,7 +10551,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call disconnect by cx"
+      "notes": "call disconnect by cx, ring"
     },
     {
       "lead_id": "56780045",
@@ -10575,7 +10575,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "58CR - BUSS -FMCG TRADING - MUMABAI -1.2% TO 1.3% HINDUSTAN LABOUR - OWNER - INTERESTED FOR PID - AS DISCUSSED WITH OVER CALL CUSTOMER TOLD CIBIL SCORE 750 + AGREE TO MEET"
+      "notes": "58CR - BUSS -FMCG TRADING - MUMABAI -1.2% TO 1.3% HINDUSTAN LABOUR - OWNER - INTERESTED FOR PID - AS DISCUSSED WITH OVER CALL CUSTOMER TOLD CIBIL SCORE 750 + AGREE TO MEET - CUSTOMER WILL SHARED DOCS TODAY EVENING -"
     },
     {
       "lead_id": "57073126",
@@ -10685,7 +10685,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10695,7 +10695,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringn CALL BACK CX BTAYEGA"
+      "notes": "ringn CALL BACK CX BTAYEGA As discuss with director Samir vora for pid cx business mailk powder cx business bto-400cr .....cx interested physical meeting but time not comfirm, call back next day"
     },
     {
       "lead_id": "57083658",
@@ -10959,7 +10959,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, ring"
+      "notes": "ring, ring, ring"
     },
     {
       "lead_id": "57864780",
@@ -12423,7 +12423,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back No busy discuss on what's up call call back tomorrow he is busy"
+      "notes": "call back No busy discuss on what's up call call back tomorrow he is busy No busy"
     },
     {
       "lead_id": "57894033",
@@ -12567,7 +12567,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Voice mail client said he is trader of Rice turn over 50 cr need to PID suggest DOD roi pf inform as per policy during the discuss call on hold disc no busy"
+      "notes": "Voice mail client said he is trader of Rice turn over 50 cr need to PID suggest DOD roi pf inform as per policy during the discuss call on hold disc no busy Disc the call"
     },
     {
       "lead_id": "57946735",
@@ -12688,6 +12688,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "cx is taking lunch and want call back after 1 hrs cx is in meeting and will connect on whatsapp busy"
+    },
+    {
+      "lead_id": "58133233",
+      "lsq_id": "",
+      "name": "Mahesh Patel .",
+      "phone": "—",
+      "company": "Ramdev traders",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_CP_Database_25Cr_3rdDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
     },
     {
       "lead_id": "56388628",
@@ -12831,7 +12855,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING"
+      "notes": "RING, ring"
     },
     {
       "lead_id": "57662494",
@@ -12903,7 +12927,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy ringing busy"
+      "notes": "busy busy ringing busy not reachable"
     },
     {
       "lead_id": "57662694",
