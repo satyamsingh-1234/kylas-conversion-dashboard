@@ -1,6 +1,6 @@
 {
-  "timestamp": "09-Dec-2026 04:53:26 PM",
-  "updated_at_iso": "2026-12-09T16:53:26.211034+05:30",
+  "timestamp": "09-Dec-2026 05:08:57 PM",
+  "updated_at_iso": "2026-12-09T17:08:57.847110+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "892,648",
@@ -22,11 +22,11 @@
       "In Discussion (Lending)": 26,
       "Not Interested": 93,
       "Meeting Scheduled": 25,
-      "Not Connected (New Lead Lending)": 105,
+      "Not Connected (New Lead Lending)": 104,
       "Disqualified": 47,
       "Meeting Done": 61,
       "File Login on LoS": 5,
-      "Interested to Meet": 5,
+      "Interested to Meet": 6,
       "New Lead Lending": 4,
       "Interested for KYC": 4,
       "Closed Lost": 2,
@@ -4606,7 +4606,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Call Back After 4 Pm  - cx not answering"
+      "notes": "Call Back After 4 Pm  - cx not answering - call ringing -"
     },
     {
       "lead_id": "56388106",
@@ -9492,7 +9492,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -9502,7 +9502,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL BACK 14 DECEMBER MONAY CALL BACK CUSTOMER IS GOING OUT OFF STATION -"
+      "notes": "CALL BACK 14 DECEMBER MONAY CALL BACK CUSTOMER IS GOING OUT OFF STATION -CALL BACK"
     },
     {
       "lead_id": "56393212",
