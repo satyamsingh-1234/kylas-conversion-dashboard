@@ -1,34 +1,34 @@
 {
-  "timestamp": "10-Dec-2026 05:50:47 PM",
-  "updated_at_iso": "2026-12-10T17:50:47.956388+05:30",
+  "timestamp": "10-Dec-2026 06:06:19 PM",
+  "updated_at_iso": "2026-12-10T18:06:19.967356+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
     "delivered": "551,751",
     "delivery_rate": "60.8%",
-    "inbound_leads": 388,
-    "ms": 110,
+    "inbound_leads": 389,
+    "ms": 111,
     "md": 82,
     "fl": 18,
-    "meeting_scheduled": 110,
+    "meeting_scheduled": 111,
     "meeting_done": 82,
     "file_login": 18,
     "total_spend": "₹91,943",
     "total_cost": 91943,
-    "cpl": "₹237",
-    "cost_ms": "₹836",
+    "cpl": "₹236",
+    "cost_ms": "₹828",
     "cost_fl": "₹5108",
     "kylas_stages": {
-      "New Lead Lending": 6,
-      "Not Connected (New Lead Lending)": 92,
+      "New Lead Lending": 7,
+      "Not Connected (New Lead Lending)": 91,
       "Interested to Meet": 7,
-      "In Discussion (Lending)": 24,
-      "Not Interested": 101,
-      "Meeting Scheduled": 28,
+      "Not Interested": 103,
+      "Meeting Scheduled": 29,
       "Disqualified": 49,
       "Meeting Done": 60,
       "File Login on LoS": 5,
-      "Pre-Approved Run (Thor)": 3,
+      "In Discussion (Lending)": 23,
+      "Pre-Approved Run (Thor)": 2,
       "Interested for KYC": 4,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -38,10 +38,10 @@
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 338,
+      "pid": 339,
       "bl": 50,
-      "new_lead_total": 6,
-      "new_lead_pid": 3,
+      "new_lead_total": 7,
+      "new_lead_pid": 4,
       "new_lead_bl": 3
     }
   },
@@ -52,7 +52,7 @@
       "sent": 195809,
       "deliv": 103259,
       "leads": 131,
-      "ms": 28,
+      "ms": 29,
       "md": 20,
       "fl": 1,
       "cost": 22220,
@@ -63,18 +63,18 @@
     "oct": {
       "sent": 711341,
       "deliv": 448492,
-      "leads": 257,
+      "leads": 258,
       "ms": 82,
       "md": 62,
       "fl": 17,
       "cost": 69723,
-      "cpl": 271,
+      "cpl": 270,
       "deliv_rate": 63.0,
       "cost_fl": 4101
     },
     "growth": {
-      "leads": "+-49.0%",
-      "ms": "+-65.9%",
+      "leads": "+-49.2%",
+      "ms": "+-64.6%",
       "fl": "+-94.1%",
       "deliv": "+-77.0%"
     },
@@ -88,7 +88,7 @@
         },
         "SMS": {
           "leads": 131,
-          "ms": 28,
+          "ms": 29,
           "md": 20,
           "fl": 1
         },
@@ -107,8 +107,8 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 240,
-          "ms": 58,
+          "leads": 241,
+          "ms": 59,
           "md": 40,
           "fl": 8
         },
@@ -124,7 +124,7 @@
       {
         "camp_name": "PID_CP_Database_25Cr_3rdDec26",
         "leads": 127,
-        "ms": 28,
+        "ms": 29,
         "md": 20,
         "fl": 1,
         "channel": "SMS",
@@ -1881,7 +1881,7 @@
       "sent": 66107,
       "delivered": 35527,
       "cost": 7994.0,
-      "leads": 26,
+      "leads": 27,
       "ms": 2,
       "md": 2,
       "fl": 1,
@@ -2023,7 +2023,7 @@
       "delivered": 83392,
       "cost": 18763.0,
       "leads": 127,
-      "ms": 28,
+      "ms": 29,
       "md": 20,
       "fl": 1,
       "completed": "Yes",
@@ -3694,7 +3694,7 @@
         "sent": 66107,
         "delivered": 35527,
         "cost": 7994.0,
-        "leads": 26,
+        "leads": 27,
         "ms": 2,
         "md": 2,
         "fl": 1,
@@ -4079,7 +4079,7 @@
         "delivered": 83392,
         "cost": 18763.0,
         "leads": 127,
-        "ms": 28,
+        "ms": 29,
         "md": 20,
         "fl": 1,
         "completed": "Yes",
@@ -4270,7 +4270,7 @@
       "campaign": "DB_LoanReference_14thOct26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -4280,7 +4280,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>voice mail<br>voice mail<br>not connect<br>voice mail<br>voice mail<br>voice mail&nbsp; ringing ringing cx said call back after some time voice mail no busy voice mail  call back monday  voice mail Disc the call said no need"
+      "notes": "ring<br>voice mail<br>voice mail<br>not connect<br>voice mail<br>voice mail<br>voice mail&nbsp; ringing ringing cx said call back after some time voice mail no busy voice mail  call back monday  voice mail Disc the call said no need no need"
     },
     {
       "lead_id": "56487316",
@@ -5144,7 +5144,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx did not pick the call call back monday Ring disc the call No busy No busy No busy"
+      "notes": "cx did not pick the call call back monday Ring disc the call No busy No busy No busy Ring"
     },
     {
       "lead_id": "56414083",
@@ -5264,7 +5264,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING Ring Ring ring No busy Ring"
+      "notes": "RINGING Ring Ring ring No busy Ring Ring"
     },
     {
       "lead_id": "56479292",
@@ -5384,7 +5384,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "client said machine looms Manufeture of Machine looms turn over 13 cr interested in DOD roi PF inform as per policy he will share the documents Ring Ring RIng Disc the call"
+      "notes": "client said machine looms Manufeture of Machine looms turn over 13 cr interested in DOD roi PF inform as per policy he will share the documents Ring Ring RIng Disc the call Voice mail"
     },
     {
       "lead_id": "57052187",
@@ -6560,7 +6560,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call disconnected<br>ringing<br>ringing<br>ringing Ring Disc the call Disc the call Ring"
+      "notes": "call disconnected<br>ringing<br>ringing<br>ringing Ring Disc the call Disc the call Ring Ring"
     },
     {
       "lead_id": "56666084",
@@ -6728,7 +6728,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "No busy&nbsp;<br>Ring<br>Ring Ring Ring Ring Ring Ring"
+      "notes": "No busy&nbsp;<br>Ring<br>Ring Ring Ring Ring Ring Ring No busy"
     },
     {
       "lead_id": "56755966",
@@ -7808,7 +7808,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call cut<br>RING voice mail voice mail Voice mail"
+      "notes": "call cut<br>RING voice mail voice mail Voice mail voice mail"
     },
     {
       "lead_id": "56637458",
@@ -10534,11 +10534,11 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Pre-Approved Run (Thor)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-10 18:30:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
@@ -12368,7 +12368,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring No busy ring No busy Ring Disc the call"
+      "notes": "Ring No busy ring No busy Ring Disc the call Ring"
     },
     {
       "lead_id": "57891025",
@@ -12392,7 +12392,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back No busy discuss on what's up call call back tomorrow he is busy No busy"
+      "notes": "call back No busy discuss on what's up call call back tomorrow he is busy No busy No busy"
     },
     {
       "lead_id": "57894033",
@@ -12838,7 +12838,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12848,7 +12848,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING"
+      "notes": "RINGING, roi issue cx want 9% roi"
     },
     {
       "lead_id": "57662494",
@@ -13305,6 +13305,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "cx not interested"
+    },
+    {
+      "lead_id": "58187069",
+      "lsq_id": "",
+      "name": "Sivaraj .",
+      "phone": "—",
+      "company": "Outshiny india pvt LTD",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Industry_DB_27thNov26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
     },
     {
       "lead_id": "56646141",
