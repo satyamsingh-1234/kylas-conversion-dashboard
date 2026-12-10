@@ -1,12 +1,12 @@
 {
-  "timestamp": "10-Dec-2026 02:20:37 PM",
-  "updated_at_iso": "2026-12-10T14:20:37.391985+05:30",
+  "timestamp": "10-Dec-2026 02:35:47 PM",
+  "updated_at_iso": "2026-12-10T14:35:47.255431+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
     "delivered": "551,751",
     "delivery_rate": "60.8%",
-    "inbound_leads": 384,
+    "inbound_leads": 385,
     "ms": 110,
     "md": 82,
     "fl": 18,
@@ -19,7 +19,7 @@
     "cost_ms": "₹836",
     "cost_fl": "₹5108",
     "kylas_stages": {
-      "New Lead Lending": 5,
+      "New Lead Lending": 6,
       "Not Connected (New Lead Lending)": 92,
       "In Discussion (Lending)": 24,
       "Not Interested": 100,
@@ -38,10 +38,10 @@
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 335,
+      "pid": 336,
       "bl": 49,
-      "new_lead_total": 5,
-      "new_lead_pid": 2,
+      "new_lead_total": 6,
+      "new_lead_pid": 3,
       "new_lead_bl": 3
     }
   },
@@ -63,17 +63,17 @@
     "oct": {
       "sent": 711341,
       "deliv": 448492,
-      "leads": 254,
+      "leads": 255,
       "ms": 82,
       "md": 62,
       "fl": 17,
       "cost": 69723,
-      "cpl": 274,
+      "cpl": 273,
       "deliv_rate": 63.0,
       "cost_fl": 4101
     },
     "growth": {
-      "leads": "+-48.8%",
+      "leads": "+-49.0%",
       "ms": "+-65.9%",
       "fl": "+-94.1%",
       "deliv": "+-77.0%"
@@ -107,7 +107,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 236,
+          "leads": 237,
           "ms": 58,
           "md": 40,
           "fl": 8
@@ -13361,6 +13361,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "TESTING LEAD"
+    },
+    {
+      "lead_id": "57257254",
+      "lsq_id": "",
+      "name": "Ayush test .",
+      "phone": "—",
+      "company": "Ayush test . Enterprises",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "c4d2fe20-84b2-4ff1-8a95-274b1d90d4fd",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
     }
   ]
 }
