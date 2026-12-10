@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 10:50:52 AM",
-  "updated_at_iso": "2026-12-10T10:50:52.374048+05:30",
+  "timestamp": "10-Dec-2026 11:07:48 AM",
+  "updated_at_iso": "2026-12-10T11:07:48.932791+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -20,9 +20,9 @@
     "cost_fl": "₹5108",
     "kylas_stages": {
       "New Lead Lending": 5,
-      "Not Connected (New Lead Lending)": 98,
+      "Not Connected (New Lead Lending)": 97,
       "In Discussion (Lending)": 25,
-      "Not Interested": 98,
+      "Not Interested": 99,
       "Meeting Scheduled": 26,
       "Disqualified": 47,
       "Meeting Done": 60,
@@ -7696,7 +7696,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING call disconnected due to network issue direct call- ringing not reachable not reachable"
+      "notes": "RING call disconnected due to network issue direct call- ringing not reachable not reachable busy"
     },
     {
       "lead_id": "57321497",
@@ -8608,7 +8608,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy"
+      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded"
     },
     {
       "lead_id": "56705029",
@@ -10216,7 +10216,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy call forwarded call forwarded call forwarded call forwarded"
+      "notes": "busy call forwarded call forwarded call forwarded call forwarded not reachable"
     },
     {
       "lead_id": "56677931",
@@ -10278,7 +10278,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10288,7 +10288,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing During introduction cx told nhi nhi and disconnected the call ringing"
+      "notes": "Ringing During introduction cx told nhi nhi and disconnected the call ringing cx told no requirement and disconnected the call"
     },
     {
       "lead_id": "56754354",
