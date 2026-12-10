@@ -1,12 +1,12 @@
 {
-  "timestamp": "10-Dec-2026 05:05:39 PM",
-  "updated_at_iso": "2026-12-10T17:05:39.997078+05:30",
+  "timestamp": "10-Dec-2026 05:37:26 PM",
+  "updated_at_iso": "2026-12-10T17:37:26.369915+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
     "delivered": "551,751",
     "delivery_rate": "60.8%",
-    "inbound_leads": 386,
+    "inbound_leads": 388,
     "ms": 110,
     "md": 82,
     "fl": 18,
@@ -15,12 +15,12 @@
     "file_login": 18,
     "total_spend": "₹91,943",
     "total_cost": 91943,
-    "cpl": "₹238",
+    "cpl": "₹237",
     "cost_ms": "₹836",
     "cost_fl": "₹5108",
     "kylas_stages": {
-      "New Lead Lending": 6,
-      "Not Connected (New Lead Lending)": 91,
+      "New Lead Lending": 7,
+      "Not Connected (New Lead Lending)": 92,
       "Not Interested": 101,
       "In Discussion (Lending)": 24,
       "Meeting Scheduled": 28,
@@ -38,10 +38,10 @@
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 336,
+      "pid": 338,
       "bl": 50,
-      "new_lead_total": 6,
-      "new_lead_pid": 3,
+      "new_lead_total": 7,
+      "new_lead_pid": 4,
       "new_lead_bl": 3
     }
   },
@@ -63,17 +63,17 @@
     "oct": {
       "sent": 711341,
       "deliv": 448492,
-      "leads": 255,
+      "leads": 257,
       "ms": 82,
       "md": 62,
       "fl": 17,
       "cost": 69723,
-      "cpl": 273,
+      "cpl": 271,
       "deliv_rate": 63.0,
       "cost_fl": 4101
     },
     "growth": {
-      "leads": "+-48.6%",
+      "leads": "+-49.0%",
       "ms": "+-65.9%",
       "fl": "+-94.1%",
       "deliv": "+-77.0%"
@@ -107,7 +107,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 238,
+          "leads": 240,
           "ms": 58,
           "md": 40,
           "fl": 8
@@ -1881,7 +1881,7 @@
       "sent": 66107,
       "delivered": 35527,
       "cost": 7994.0,
-      "leads": 24,
+      "leads": 26,
       "ms": 2,
       "md": 2,
       "fl": 1,
@@ -3694,7 +3694,7 @@
         "sent": 66107,
         "delivered": 35527,
         "cost": 7994.0,
-        "leads": 24,
+        "leads": 26,
         "ms": 2,
         "md": 2,
         "fl": 1,
@@ -12827,6 +12827,30 @@
       "notes": "RING, ring, RING, RING"
     },
     {
+      "lead_id": "57061303",
+      "lsq_id": "",
+      "name": "Sita sinha .",
+      "phone": "—",
+      "company": "ABHAY KUMAR RAAZ KUMAR",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Industry_DB_27thNov26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Not Connected (New Lead Lending)",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "RINGING"
+    },
+    {
       "lead_id": "57662494",
       "lsq_id": "",
       "name": "Selvakumar Murugesan .",
@@ -13257,6 +13281,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "busy busy"
+    },
+    {
+      "lead_id": "58175729",
+      "lsq_id": "",
+      "name": "Perumal S .",
+      "phone": "—",
+      "company": "Hella infra market limited",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Industry_DB_27thNov26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
     },
     {
       "lead_id": "56646141",
