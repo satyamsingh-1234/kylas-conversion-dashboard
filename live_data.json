@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 03:35:59 PM",
-  "updated_at_iso": "2026-12-10T15:35:59.154897+05:30",
+  "timestamp": "10-Dec-2026 03:51:07 PM",
+  "updated_at_iso": "2026-12-10T15:51:07.735749+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -6832,7 +6832,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded"
+      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded call forwarded"
     },
     {
       "lead_id": "57022181",
@@ -6856,7 +6856,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy"
     },
     {
       "lead_id": "57022211",
@@ -8176,7 +8176,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy"
+      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy"
     },
     {
       "lead_id": "56984199",
