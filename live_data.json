@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 01:40:47 PM",
-  "updated_at_iso": "2026-12-10T13:40:47.007954+05:30",
+  "timestamp": "10-Dec-2026 01:53:04 PM",
+  "updated_at_iso": "2026-12-10T13:53:04.043911+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -20,9 +20,9 @@
     "cost_fl": "₹5108",
     "kylas_stages": {
       "New Lead Lending": 5,
-      "Not Connected (New Lead Lending)": 94,
+      "Not Connected (New Lead Lending)": 93,
       "In Discussion (Lending)": 24,
-      "Not Interested": 99,
+      "Not Interested": 100,
       "Meeting Scheduled": 28,
       "Disqualified": 47,
       "Meeting Done": 60,
@@ -8656,7 +8656,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy"
+      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy"
     },
     {
       "lead_id": "56709472",
@@ -10960,7 +10960,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy"
+      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy"
     },
     {
       "lead_id": "57864916",
@@ -11478,7 +11478,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11488,7 +11488,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING ring"
+      "notes": "ring RING ring cx ni"
     },
     {
       "lead_id": "57865739",
@@ -12856,7 +12856,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy ringing busy not reachable"
+      "notes": "busy busy ringing busy not reachable busy"
     },
     {
       "lead_id": "57662694",
