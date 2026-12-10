@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 02:35:47 PM",
-  "updated_at_iso": "2026-12-10T14:35:47.255431+05:30",
+  "timestamp": "10-Dec-2026 02:50:53 PM",
+  "updated_at_iso": "2026-12-10T14:50:53.481454+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -10360,7 +10360,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not connected, ring"
+      "notes": "not connected, ring, RING"
     },
     {
       "lead_id": "56772615",
@@ -10768,7 +10768,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, RING"
+      "notes": "ring, RING, RING"
     },
     {
       "lead_id": "57174174",
@@ -12784,7 +12784,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring"
+      "notes": "RING, ring, RING, RING"
     },
     {
       "lead_id": "57662494",
@@ -13000,7 +13000,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "NOT REACH, NOT REACH"
+      "notes": "NOT REACH, NOT REACH, RING"
     },
     {
       "lead_id": "57816409",
