@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 03:05:43 PM",
-  "updated_at_iso": "2026-12-10T15:05:43.433301+05:30",
+  "timestamp": "10-Dec-2026 03:21:19 PM",
+  "updated_at_iso": "2026-12-10T15:21:19.002908+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -20,11 +20,11 @@
     "cost_fl": "₹5108",
     "kylas_stages": {
       "New Lead Lending": 6,
-      "Not Connected (New Lead Lending)": 92,
+      "Not Connected (New Lead Lending)": 91,
       "In Discussion (Lending)": 24,
       "Not Interested": 100,
       "Meeting Scheduled": 28,
-      "Disqualified": 48,
+      "Disqualified": 49,
       "Meeting Done": 60,
       "File Login on LoS": 5,
       "Interested to Meet": 6,
@@ -6664,7 +6664,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring ring, ring, ring, ring, ring ring, RING"
+      "notes": "RING ring ring, ring, ring, ring, ring ring, RING, ring"
     },
     {
       "lead_id": "56730017",
@@ -7950,7 +7950,7 @@
       "campaign": "LSQ_Mumbai_25Cr_10thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -7960,7 +7960,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy<br>Ringing<br>Busy, ring"
+      "notes": "Busy<br>Ringing<br>Busy, ring, ring..... cx commission agent"
     },
     {
       "lead_id": "56686571",
@@ -10480,7 +10480,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call disconnect by cx, ring"
+      "notes": "call disconnect by cx, ring, ring"
     },
     {
       "lead_id": "56780045",
@@ -10624,7 +10624,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringn CALL BACK CX BTAYEGA As discuss with director Samir vora for pid cx business mailk powder cx business bto-400cr .....cx interested physical meeting but time not comfirm, call back next day"
+      "notes": "ringn CALL BACK CX BTAYEGA, call cut not confirm time  As discuss with director Samir vora for pid cx business mailk powder cx business bto-400cr .....cx interested physical meeting but time not comfirm, call back next day"
     },
     {
       "lead_id": "57083658",
@@ -11032,7 +11032,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "As discuss with shivam sangwan cx business medicien wholesale and trading bto-70cr projection 100cr cx currently busy in meeting call back after some time. CALL BACK, CALL BACK"
+      "notes": "As discuss with shivam sangwan cx business medicien wholesale and trading bto-70cr projection 100cr cx currently busy in meeting call back after some time. CALL BACK, CALL BACK, CALL BACK"
     },
     {
       "lead_id": "57865179",
@@ -12472,7 +12472,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, RING"
+      "notes": "RING, RING, ring"
     },
     {
       "lead_id": "57923268",
@@ -13365,7 +13365,7 @@
     {
       "lead_id": "57257254",
       "lsq_id": "",
-      "name": "Ayush test .",
+      "name": "SaCHIN teST kYLAS",
       "phone": "—",
       "company": "Ayush test . Enterprises",
       "turnover": "Above ₹25 Cr",
