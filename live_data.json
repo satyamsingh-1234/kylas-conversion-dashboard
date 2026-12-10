@@ -1,12 +1,12 @@
 {
-  "timestamp": "10-Dec-2026 10:20:47 AM",
-  "updated_at_iso": "2026-12-10T10:20:47.674268+05:30",
+  "timestamp": "10-Dec-2026 10:32:21 AM",
+  "updated_at_iso": "2026-12-10T10:32:21.673707+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
     "delivered": "551,751",
     "delivery_rate": "60.8%",
-    "inbound_leads": 387,
+    "inbound_leads": 384,
     "ms": 108,
     "md": 81,
     "fl": 18,
@@ -15,16 +15,16 @@
     "file_login": 18,
     "total_spend": "₹91,943",
     "total_cost": 91943,
-    "cpl": "₹238",
+    "cpl": "₹239",
     "cost_ms": "₹851",
     "cost_fl": "₹5108",
     "kylas_stages": {
       "New Lead Lending": 6,
-      "Not Connected (New Lead Lending)": 99,
-      "In Discussion (Lending)": 26,
-      "Not Interested": 97,
+      "Not Connected (New Lead Lending)": 97,
+      "In Discussion (Lending)": 25,
+      "Not Interested": 98,
       "Meeting Scheduled": 26,
-      "Disqualified": 48,
+      "Disqualified": 47,
       "Meeting Done": 60,
       "File Login on LoS": 5,
       "Interested to Meet": 5,
@@ -38,7 +38,7 @@
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 338,
+      "pid": 335,
       "bl": 49,
       "new_lead_total": 6,
       "new_lead_pid": 3,
@@ -63,17 +63,17 @@
     "oct": {
       "sent": 711341,
       "deliv": 448492,
-      "leads": 257,
+      "leads": 254,
       "ms": 80,
       "md": 61,
       "fl": 17,
       "cost": 69723,
-      "cpl": 271,
+      "cpl": 274,
       "deliv_rate": 63.0,
       "cost_fl": 4101
     },
     "growth": {
-      "leads": "+-49.4%",
+      "leads": "+-48.8%",
       "ms": "+-65.0%",
       "fl": "+-94.1%",
       "deliv": "+-77.0%"
@@ -101,13 +101,13 @@
       },
       "overall": {
         "EMAIL": {
-          "leads": 150,
+          "leads": 148,
           "ms": 51,
           "md": 42,
           "fl": 10
         },
         "SMS": {
-          "leads": 237,
+          "leads": 236,
           "ms": 57,
           "md": 39,
           "fl": 8
@@ -1158,7 +1158,7 @@
       "sent": 43670,
       "delivered": 21012,
       "cost": 4728.0,
-      "leads": 20,
+      "leads": 19,
       "ms": 10,
       "md": 8,
       "fl": 4,
@@ -1348,7 +1348,7 @@
       "sent": 27324,
       "delivered": 27324,
       "cost": 2732.0,
-      "leads": 5,
+      "leads": 3,
       "ms": 1,
       "md": 0,
       "fl": 0,
@@ -3108,7 +3108,7 @@
         "sent": 43670,
         "delivered": 21012,
         "cost": 4728.0,
-        "leads": 20,
+        "leads": 19,
         "ms": 10,
         "md": 8,
         "fl": 4,
@@ -3156,7 +3156,7 @@
         "sent": 27324,
         "delivered": 27324,
         "cost": 2732.0,
-        "leads": 5,
+        "leads": 3,
         "ms": 1,
         "md": 0,
         "fl": 0,
@@ -4936,7 +4936,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarded call forwarded busy ringing direct call-call forwarded call forwarded call forwarded call forwarded call forwarded call forwarded call forwarded busy direct call- busy RINGING call forwarded"
+      "notes": "call forwarded call forwarded busy ringing direct call-call forwarded call forwarded call forwarded call forwarded call forwarded call forwarded call forwarded busy direct call- busy RINGING call forwarded RINGING"
     },
     {
       "lead_id": "57235009",
@@ -5392,7 +5392,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx want call back after 12:30pm 31 March 2025-34 cr 31 March 2026-38 cr current year projection-more than last year NOB- Trading of FMCG Product  pitched for PID IN between cx told please come to my office and let me check the details and plan accordingly"
+      "notes": "cx want call back after 12:30pm 31 March 2025-34 cr 31 March 2026-38 cr current year projection-more than last year NOB- Trading of FMCG Product  pitched for PID IN between cx told please come to my office and let me check the details and plan accordingly RINGING"
     },
     {
       "lead_id": "56412651",
@@ -5670,7 +5670,7 @@
       "campaign": "LSQ_BL_10Cr_24Cr_Workable_16thNov26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -5680,7 +5680,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy Ring call back ringing  RINGING RINGING"
+      "notes": "busy Ring call back ringing  RINGING RINGING NOT INTERESTED"
     },
     {
       "lead_id": "56623464",
@@ -6448,7 +6448,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy RING ring ring ring, ring, ring, ring"
+      "notes": "busy RING, ring  ring ring ring, ring, ring, ring"
     },
     {
       "lead_id": "56639907",
@@ -7507,30 +7507,6 @@
       "notes": "ringing call forwarded call forwarded ringing ringing ringing busy Direct call Discussed with Partner Last year Turnover-100 cr+ Current year Projection- More than 100cr+ Nob- Manufacturing denim textile  PITCHED FOR PID ROI-13-15% Notes: cx having a group of company and want to meet on monday as per gst address and cx told share my number to your advisor accordingly we will coordinate."
     },
     {
-      "lead_id": "57167251",
-      "lsq_id": "57167251",
-      "name": "Tushar Thakkar .",
-      "phone": "9725017270",
-      "company": "Shree Uma Infrastructure",
-      "turnover": "₹25 – 100 Cr",
-      "turnover_bucket": "₹25 Cr – ₹50 Cr",
-      "channel": "SMS",
-      "campaign": "LSQ_Final_Workable_25Cr_16thNov",
-      "is_pid": true,
-      "product": "PID (>25 Cr)",
-      "stage": "Not Interested",
-      "meet_time": "",
-      "meet_done": "",
-      "file_login": "",
-      "ms": false,
-      "md": false,
-      "fl": false,
-      "is_ms_nov": false,
-      "is_md_nov": false,
-      "is_fl_nov": false,
-      "notes": "ring Ring Ring RING Discuss with personal mob Owner Tushar he is trader of kapas turn over 34 cr suggest DOD roi pf inform as per policy he said have one more company his friend same business turn over 78 cr suggest PID ready to meet Monday second half gst or location will share on what's up multiple dpd is showing we can not fund"
-    },
-    {
       "lead_id": "57167254",
       "lsq_id": "57167254",
       "name": "Ronak .",
@@ -7721,54 +7697,6 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "RING call disconnected due to network issue direct call- ringing not reachable not reachable"
-    },
-    {
-      "lead_id": "57022181",
-      "lsq_id": "57022181",
-      "name": "TORNALA SILPA SUMANTH .",
-      "phone": "9963281131",
-      "company": "SRI VATSALA ENTERPRISES",
-      "turnover": "Above ₹100 Cr",
-      "turnover_bucket": "Above ₹100 Cr",
-      "channel": "EMAIL",
-      "campaign": "LSQ_Final_Workable_25Cr_20thNov",
-      "is_pid": true,
-      "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
-      "meet_time": "",
-      "meet_done": "",
-      "file_login": "",
-      "ms": false,
-      "md": false,
-      "fl": false,
-      "is_ms_nov": false,
-      "is_md_nov": false,
-      "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy"
-    },
-    {
-      "lead_id": "57022218",
-      "lsq_id": "57022218",
-      "name": "Hari Kiran Ghanta .",
-      "phone": "9177999108",
-      "company": "Indian cotton solutions Limited",
-      "turnover": "Above ₹100 Cr",
-      "turnover_bucket": "Above ₹100 Cr",
-      "channel": "EMAIL",
-      "campaign": "LSQ_Final_Workable_25Cr_20thNov",
-      "is_pid": true,
-      "product": "PID (>25 Cr)",
-      "stage": "Disqualified",
-      "meet_time": "",
-      "meet_done": "",
-      "file_login": "",
-      "ms": false,
-      "md": false,
-      "fl": false,
-      "is_ms_nov": false,
-      "is_md_nov": false,
-      "is_fl_nov": false,
-      "notes": "WRONG NUMBER, RING  , CX NOT REQ"
     },
     {
       "lead_id": "57321497",
@@ -12606,7 +12534,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12616,7 +12544,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx"
+      "notes": "call received and disconnected by cx NOT INTERESTED"
     },
     {
       "lead_id": "57987325",
