@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 05:37:26 PM",
-  "updated_at_iso": "2026-12-10T17:37:26.369915+05:30",
+  "timestamp": "10-Dec-2026 05:50:47 PM",
+  "updated_at_iso": "2026-12-10T17:50:47.956388+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -19,15 +19,15 @@
     "cost_ms": "₹836",
     "cost_fl": "₹5108",
     "kylas_stages": {
-      "New Lead Lending": 7,
+      "New Lead Lending": 6,
       "Not Connected (New Lead Lending)": 92,
-      "Not Interested": 101,
+      "Interested to Meet": 7,
       "In Discussion (Lending)": 24,
+      "Not Interested": 101,
       "Meeting Scheduled": 28,
       "Disqualified": 49,
       "Meeting Done": 60,
       "File Login on LoS": 5,
-      "Interested to Meet": 6,
       "Pre-Approved Run (Thor)": 3,
       "Interested for KYC": 4,
       "Closed Lost": 2,
@@ -40,8 +40,8 @@
     "pid_vs_bl": {
       "pid": 338,
       "bl": 50,
-      "new_lead_total": 7,
-      "new_lead_pid": 4,
+      "new_lead_total": 6,
+      "new_lead_pid": 3,
       "new_lead_bl": 3
     }
   },
@@ -4246,7 +4246,7 @@
       "campaign": "BL_5Cr_25Cr_DB_10thDec26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "Not Interested",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -4256,7 +4256,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring&nbsp;<br>NOT REACH&nbsp;<br>INTERESTED FOR KYC CX BVUSINESS PLASTIC DANE CX BTO- 11 CR CX SUPPLIER IS RATED CX NEED PID&nbsp;<br>docs send today&nbsp;<br>morning me send krega&nbsp;<br>DOCS SEND MORNING HEALTH ISSUE&nbsp;<br>ring&nbsp;<br>ring<br>RING&nbsp;<br>ring<br>ring<br>docs comming today&nbsp;<br>ring<br>client turn over 11 cr manufacture of polymers ready to meet tomorrow but check preapproval is rejected we cannot align meeting&nbsp;<br>cibil issue&nbsp;"
+      "notes": "Discuss with owner mr krishan , regarding for dod , manufacture of PVC Compound Granules, Red Color PVC Granules  , Company turnover is 11cr customer reday for virtual meeting after 1"
     },
     {
       "lead_id": "56391831",
@@ -13294,7 +13294,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13304,7 +13304,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "cx not interested"
     },
     {
       "lead_id": "56646141",
