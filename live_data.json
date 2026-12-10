@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 10:36:20 AM",
-  "updated_at_iso": "2026-12-10T10:36:20.127526+05:30",
+  "timestamp": "10-Dec-2026 10:50:52 AM",
+  "updated_at_iso": "2026-12-10T10:50:52.374048+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -8,10 +8,10 @@
     "delivery_rate": "60.8%",
     "inbound_leads": 384,
     "ms": 108,
-    "md": 81,
+    "md": 82,
     "fl": 18,
     "meeting_scheduled": 108,
-    "meeting_done": 81,
+    "meeting_done": 82,
     "file_login": 18,
     "total_spend": "₹91,943",
     "total_cost": 91943,
@@ -19,8 +19,8 @@
     "cost_ms": "₹851",
     "cost_fl": "₹5108",
     "kylas_stages": {
-      "New Lead Lending": 6,
-      "Not Connected (New Lead Lending)": 97,
+      "New Lead Lending": 5,
+      "Not Connected (New Lead Lending)": 98,
       "In Discussion (Lending)": 25,
       "Not Interested": 98,
       "Meeting Scheduled": 26,
@@ -40,8 +40,8 @@
     "pid_vs_bl": {
       "pid": 335,
       "bl": 49,
-      "new_lead_total": 6,
-      "new_lead_pid": 3,
+      "new_lead_total": 5,
+      "new_lead_pid": 2,
       "new_lead_bl": 3
     }
   },
@@ -65,7 +65,7 @@
       "deliv": 448492,
       "leads": 254,
       "ms": 80,
-      "md": 61,
+      "md": 62,
       "fl": 17,
       "cost": 69723,
       "cpl": 274,
@@ -109,7 +109,7 @@
         "SMS": {
           "leads": 236,
           "ms": 57,
-          "md": 39,
+          "md": 40,
           "fl": 8
         },
         "WHATSAPP": {
@@ -1160,7 +1160,7 @@
       "cost": 4728.0,
       "leads": 19,
       "ms": 10,
-      "md": 8,
+      "md": 9,
       "fl": 4,
       "completed": "Yes",
       "campaign_live": "Yes",
@@ -3110,7 +3110,7 @@
         "cost": 4728.0,
         "leads": 19,
         "ms": 10,
-        "md": 8,
+        "md": 9,
         "fl": 4,
         "completed": "Yes",
         "campaign_live": "Yes",
@@ -7640,13 +7640,13 @@
       "product": "PID (>25 Cr)",
       "stage": "Meeting Done",
       "meet_time": "2026-11-28 16:01:00",
-      "meet_done": "",
+      "meet_done": "2026-12-10 11:00:00",
       "file_login": "2026-12-01 00:00:00",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": true,
       "is_ms_nov": true,
-      "is_md_nov": false,
+      "is_md_nov": true,
       "is_fl_nov": true,
       "notes": "director is interested in PID product. he has agreed to share the docs"
     },
@@ -12630,7 +12630,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12640,7 +12640,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "ring"
     },
     {
       "lead_id": "56388628",
