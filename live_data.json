@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 11:22:54 AM",
-  "updated_at_iso": "2026-12-10T11:22:54.639689+05:30",
+  "timestamp": "10-Dec-2026 11:36:47 AM",
+  "updated_at_iso": "2026-12-10T11:36:47.214518+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -10816,7 +10816,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "As discuss with laxmikant for pid cx business manufacturing cx interested for kyc, ring"
+      "notes": "As discuss with laxmikant for pid cx business manufacturing cx interested for kyc, ring, ring"
     },
     {
       "lead_id": "57258244",
@@ -11104,7 +11104,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, ring, ring"
+      "notes": "ring, ring, ring, ring"
     },
     {
       "lead_id": "57865441",
