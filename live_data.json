@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 01:23:23 PM",
-  "updated_at_iso": "2026-12-10T13:23:23.355574+05:30",
+  "timestamp": "10-Dec-2026 01:40:47 PM",
+  "updated_at_iso": "2026-12-10T13:40:47.007954+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -20,14 +20,14 @@
     "cost_fl": "₹5108",
     "kylas_stages": {
       "New Lead Lending": 5,
-      "Not Connected (New Lead Lending)": 95,
+      "Not Connected (New Lead Lending)": 94,
       "In Discussion (Lending)": 24,
       "Not Interested": 99,
       "Meeting Scheduled": 28,
       "Disqualified": 47,
       "Meeting Done": 60,
       "File Login on LoS": 5,
-      "Interested to Meet": 5,
+      "Interested to Meet": 6,
       "Pre-Approved Run (Thor)": 3,
       "Interested for KYC": 4,
       "Closed Lost": 2,
@@ -7624,7 +7624,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING ring busy ringing busy busy"
+      "notes": "ring RING ring busy ringing busy busy busy"
     },
     {
       "lead_id": "57464229",
@@ -7912,7 +7912,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing not reachable ringing"
+      "notes": "busy ringing not reachable ringing ringing"
     },
     {
       "lead_id": "56423000",
@@ -8008,7 +8008,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing"
+      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing"
     },
     {
       "lead_id": "56707388",
@@ -8752,7 +8752,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring RING ring RING, irng busy not reachable call forwarded ringing"
+      "notes": "ring  ring RING ring RING, irng busy not reachable call forwarded ringing ringing"
     },
     {
       "lead_id": "56834480",
@@ -9952,7 +9952,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing<br>Voice mail<br>Voice mail, ring, ring"
+      "notes": "Ringing<br>Voice mail<br>Voice mail, ring, ring, ring"
     },
     {
       "lead_id": "56500030",
@@ -12630,7 +12630,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12640,7 +12640,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring cx business trading bto-60cr ........cx out of city call back after 4days 15dec"
     },
     {
       "lead_id": "56388628",
