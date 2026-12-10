@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 03:21:19 PM",
-  "updated_at_iso": "2026-12-10T15:21:19.002908+05:30",
+  "timestamp": "10-Dec-2026 03:35:59 PM",
+  "updated_at_iso": "2026-12-10T15:35:59.154897+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -6712,7 +6712,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "56769664",
@@ -6784,7 +6784,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring,  ring ring, cx busienss petrol pump cx bto- 30cr cx busy family wedding cx back december  1st week, ring"
+      "notes": "RING ring,  ring ring, cx busienss petrol pump cx bto- 30cr cx busy family wedding cx back december  1st week, ring, ring"
     },
     {
       "lead_id": "56862287",
@@ -7480,7 +7480,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back cx ne bola h morning m call kr lo, ring"
+      "notes": "call back cx ne bola h morning m call kr lo, ring, ring"
     },
     {
       "lead_id": "56779695",
@@ -8128,7 +8128,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring"
+      "notes": "RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring, ring"
     },
     {
       "lead_id": "56966103",
@@ -9400,7 +9400,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring RIING  RING RING ring RING, ring, ring, ring, ring"
+      "notes": "ring ring RIING  RING RING ring RING, ring, ring, ring, ring, ring"
     },
     {
       "lead_id": "56872016",
