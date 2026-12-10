@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 11:07:48 AM",
-  "updated_at_iso": "2026-12-10T11:07:48.932791+05:30",
+  "timestamp": "10-Dec-2026 11:22:54 AM",
+  "updated_at_iso": "2026-12-10T11:22:54.639689+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -7792,7 +7792,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing"
+      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded"
     },
     {
       "lead_id": "56671501",
@@ -8632,7 +8632,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing not reachable ringing busy CX TOLD I AM IN GOLF COURSE AND NOT SHARE CALL BACK TIME AND DISCONNECTED THE CALL busy ,Ringing busy ringing ringing ringing direct call- cx is playing golf and disconnected the call ringing busy on another call RINGING RINGING RINGING RINGING ringing"
+      "notes": "ringing not reachable ringing busy CX TOLD I AM IN GOLF COURSE AND NOT SHARE CALL BACK TIME AND DISCONNECTED THE CALL busy ,Ringing busy ringing ringing ringing direct call- cx is playing golf and disconnected the call ringing busy on another call RINGING RINGING RINGING RINGING ringing busy"
     },
     {
       "lead_id": "56708804",
@@ -9304,7 +9304,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY busy"
+      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY busy busy"
     },
     {
       "lead_id": "56861429",
