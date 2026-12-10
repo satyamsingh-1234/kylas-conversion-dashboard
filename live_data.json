@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 01:09:32 PM",
-  "updated_at_iso": "2026-12-10T13:09:32.738193+05:30",
+  "timestamp": "10-Dec-2026 01:23:23 PM",
+  "updated_at_iso": "2026-12-10T13:23:23.355574+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -21,20 +21,20 @@
     "kylas_stages": {
       "New Lead Lending": 5,
       "Not Connected (New Lead Lending)": 95,
-      "In Discussion (Lending)": 25,
+      "In Discussion (Lending)": 24,
       "Not Interested": 99,
       "Meeting Scheduled": 28,
       "Disqualified": 47,
       "Meeting Done": 60,
       "File Login on LoS": 5,
       "Interested to Meet": 5,
+      "Pre-Approved Run (Thor)": 3,
       "Interested for KYC": 4,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
       "Not interested": 1,
       "Renewal": 1,
-      "Pre-Approved Run (Thor)": 2,
       "Won": 1
     },
     "pid_vs_bl": {
@@ -5070,7 +5070,7 @@
       "campaign": "LSQ_25Cr_Industry_19thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -5080,7 +5080,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarded just brief about the company details pitched for PID ROI-13-15% CX WANT CALL BACK IN EVENING ringing ringing"
+      "notes": "call forwarded just brief about the company details pitched for PID ROI-13-15% CX WANT CALL BACK IN EVENING ringing ringing Discussed with Owner 31 March 2025-60 cr 31 March 2026-100 cr current year projection-150 cr till now done 100 cr NOB-underground/surface drilling, raise boring, and civil/electrical works Pitched for PID ROI-15% Existing exposure-15 cr Notes: As per Customer firm is registered on Treds cx is interested for virtual meeting tomorrow at 12pm will share email id on whatsapp"
     },
     {
       "lead_id": "56413643",
