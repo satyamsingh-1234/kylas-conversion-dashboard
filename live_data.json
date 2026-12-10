@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 12:50:58 PM",
-  "updated_at_iso": "2026-12-10T12:50:58.385279+05:30",
+  "timestamp": "10-Dec-2026 01:09:32 PM",
+  "updated_at_iso": "2026-12-10T13:09:32.738193+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -23,7 +23,7 @@
       "Not Connected (New Lead Lending)": 95,
       "In Discussion (Lending)": 25,
       "Not Interested": 99,
-      "Meeting Scheduled": 27,
+      "Meeting Scheduled": 28,
       "Disqualified": 47,
       "Meeting Done": 60,
       "File Login on LoS": 5,
@@ -32,9 +32,9 @@
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
       "Future Lead": 3,
-      "Pre-Approved Run (Thor)": 3,
       "Not interested": 1,
       "Renewal": 1,
+      "Pre-Approved Run (Thor)": 2,
       "Won": 1
     },
     "pid_vs_bl": {
@@ -4984,7 +4984,7 @@
       "is_ms_nov": true,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring Discuss with personal Mob account manger Chetan he is Manufeture of Pharmasutical business turn over 46-44 cr DIP Due to war situation or tariff roi pf inform as per policy he will confirm monday meeting time ring client said he will confirm dirctor call back day after tomorrow cx still not discuss with director and want to confirm tomorrow whether do a meeting or not. RINGING DIRECT CALL- RINGING ringing ringing direct call- ringing ringing ringing"
+      "notes": "Ring Discuss with personal Mob account manger Chetan he is Manufeture of Pharmasutical business turn over 46-44 cr DIP Due to war situation or tariff roi pf inform as per policy he will confirm monday meeting time ring client said he will confirm dirctor call back day after tomorrow cx still not discuss with director and want to confirm tomorrow whether do a meeting or not. RINGING DIRECT CALL- RINGING ringing ringing direct call- ringing ringing ringing RINGING"
     },
     {
       "lead_id": "56632599",
@@ -7432,7 +7432,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing"
+      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing"
     },
     {
       "lead_id": "56715697",
@@ -7984,7 +7984,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy, Busy busy , Busy ringing ringing busy ringing busy busy RINGING ringing BUSY switched off"
+      "notes": "busy busy, Busy busy , Busy ringing ringing busy ringing busy busy RINGING ringing BUSY switched off BUSY"
     },
     {
       "lead_id": "56707297",
@@ -8440,7 +8440,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
+      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
     },
     {
       "lead_id": "56402182",
@@ -8920,7 +8920,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back call back monday cx leave NOT REACH cx monday office jayega fir baat krega ring, ring as discuss with tejas bhagat finance head cx busienss mca services electric and plumbing etc bto-45 cr cx interested for pay later cx discuss before owner after meeting time confirm.cx business operate pune. , ring abhi director se confirm nhi hua h director busy chl rha h time nhi mil pa rha h ring"
+      "notes": "call back call back monday cx leave NOT REACH cx monday office jayega fir baat krega ring, ring as discuss with tejas bhagat finance head cx busienss mca services electric and plumbing etc bto-45 cr cx interested for pay later cx discuss before owner after meeting time confirm.cx business operate pune. , ring abhi director se confirm nhi hua h director busy chl rha h time nhi mil pa rha h ring ring"
     },
     {
       "lead_id": "56876519",
@@ -9078,7 +9078,7 @@
       "campaign": "Lending_customer_25Cr_Bangalore_3rdNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Pre-Approved Run (Thor)",
+      "stage": "Meeting Scheduled",
       "meet_time": "2026-12-11 12:00:00",
       "meet_done": "",
       "file_login": "",
@@ -9376,7 +9376,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING RING RING ring, ring, ring RINGING RINGING not reachable"
+      "notes": "ring RING RING RING ring, ring, ring RINGING RINGING not reachable RINGING"
     },
     {
       "lead_id": "56869566",
