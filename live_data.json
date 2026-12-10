@@ -1,6 +1,6 @@
 {
-  "timestamp": "10-Dec-2026 11:36:47 AM",
-  "updated_at_iso": "2026-12-10T11:36:47.214518+05:30",
+  "timestamp": "10-Dec-2026 11:50:04 AM",
+  "updated_at_iso": "2026-12-10T11:50:04.488216+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -20,8 +20,8 @@
     "cost_fl": "₹5108",
     "kylas_stages": {
       "New Lead Lending": 5,
-      "Not Connected (New Lead Lending)": 97,
-      "In Discussion (Lending)": 25,
+      "Not Connected (New Lead Lending)": 96,
+      "In Discussion (Lending)": 26,
       "Not Interested": 99,
       "Meeting Scheduled": 26,
       "Disqualified": 47,
@@ -6976,7 +6976,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy voice mail Ring Voice mail"
+      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy voice mail Ring Voice mail Voice mail"
     },
     {
       "lead_id": "57023569",
@@ -9640,7 +9640,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing&nbsp;, ring"
+      "notes": "ringing&nbsp;, ring, ring, ring"
     },
     {
       "lead_id": "56395509",
@@ -10600,7 +10600,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringn, ring"
+      "notes": "ringn, ring, ring , ring"
     },
     {
       "lead_id": "57082939",
@@ -11176,7 +11176,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, RING, ring"
+      "notes": "ring, RING, ring, ring"
     },
     {
       "lead_id": "57865516",
@@ -12496,7 +12496,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Voice mail client said he is trader of Rice turn over 50 cr need to PID suggest DOD roi pf inform as per policy during the discuss call on hold disc no busy Disc the call"
+      "notes": "Voice mail client said he is trader of Rice turn over 50 cr need to PID suggest DOD roi pf inform as per policy during the discuss call on hold disc no busy Disc the call Voice mail"
     },
     {
       "lead_id": "57946735",
@@ -12966,7 +12966,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12976,7 +12976,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, RING , RING"
+      "notes": "RING, RING , RING, call back"
     },
     {
       "lead_id": "57691617",
