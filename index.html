@@ -129,14 +129,14 @@
 
         <!-- 1. Month Filter -->
         <select id="globalFilterMonth" onchange="applyGlobalFilters()" class="text-xs font-semibold bg-slate-50 border border-slate-300 text-slate-800 rounded-xl px-2.5 py-1.5 focus:outline-none focus:border-blue-500 focus:bg-white cursor-pointer shadow-2xs">
-          <option value="ALL">📅 Month: All Time (237)</option>
+          <option value="ALL">📅 Month: All Time (399)</option>
           <option value="NOV">📅 Month: November 2026 (194)</option>
           <option value="OCT">📅 Month: October 2026 (43)</option>
         </select>
 
         <!-- 2. Product Filter -->
         <select id="globalFilterProduct" onchange="applyGlobalFilters()" class="text-xs font-semibold bg-slate-50 border border-slate-300 text-slate-800 rounded-xl px-2.5 py-1.5 focus:outline-none focus:border-blue-500 focus:bg-white cursor-pointer shadow-2xs">
-          <option value="ALL">🎯 Product: All (237)</option>
+          <option value="ALL">🎯 Product: All (399)</option>
           <option value="PID">🎯 Strict PID &gt;25Cr (185)</option>
           <option value="BL">🎯 Business Loan 10–24Cr (45)</option>
         </select>
@@ -146,7 +146,7 @@
           <button type="button" id="turnoverBucketDropdownBtn" onclick="toggleTurnoverBucketDropdown(event)" class="text-xs font-semibold bg-slate-50 border border-slate-300 text-slate-800 rounded-xl px-2.5 py-1.5 focus:outline-none focus:border-blue-500 focus:bg-white flex items-center justify-between gap-1.5 cursor-pointer shadow-2xs hover:bg-slate-100 transition">
             <span class="flex items-center gap-1">
               <span>💼 Turnover:</span>
-              <span id="turnoverBucketBtnLabel" class="font-bold text-blue-700">All Buckets (237)</span>
+              <span id="turnoverBucketBtnLabel" class="font-bold text-blue-700">All Buckets (399)</span>
             </span>
             <svg id="turnoverBucketCaret" class="w-3.5 h-3.5 text-slate-400 transition-transform duration-200" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 9l-7 7-7-7"></path></svg>
           </button>
@@ -191,7 +191,7 @@
 
         <!-- 4. Stage Filter -->
         <select id="globalFilterStage" onchange="applyGlobalFilters()" class="text-xs font-semibold bg-slate-50 border border-slate-300 text-slate-800 rounded-xl px-2.5 py-1.5 focus:outline-none focus:border-blue-500 focus:bg-white cursor-pointer shadow-2xs">
-          <option value="ALL">⚡ Stage: All Stages (237)</option>
+          <option value="ALL">⚡ Stage: All Stages (399)</option>
           <option value="File Login on LoS">📁 File Login on LoS</option>
           <option value="Meeting Done">🤝 Meeting Done</option>
           <option value="Meeting Scheduled">📅 Meeting Scheduled</option>
@@ -217,7 +217,7 @@
       <!-- Filter Stats & Reset -->
       <div class="flex items-center gap-2 shrink-0">
         <span id="globalFilteredCountBadge" class="px-3 py-1.5 rounded-xl text-xs font-bold bg-blue-50 text-blue-700 border border-blue-200 shadow-2xs">
-          Showing 237 Leads
+          Showing 399 Leads
         </span>
         <button onclick="resetGlobalFilters()" class="px-3 py-1.5 rounded-xl text-xs font-bold text-slate-600 hover:text-red-700 hover:bg-red-50 hover:border-red-200 transition flex items-center gap-1 border border-slate-300 bg-white shadow-2xs">
           <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path></svg>
@@ -726,9 +726,9 @@
         <div>
           <div class="flex items-center gap-2 mb-2">
             <span class="px-2.5 py-0.5 rounded-full text-[11px] font-bold bg-amber-400 text-slate-950 uppercase tracking-wide">Month-to-Date (MTD)</span>
-            <span class="text-xs text-slate-300 font-semibold">1st Nov 2026 – Present</span>
+            <span class="text-xs text-slate-300 font-semibold">1st Dec 2026 – Present</span>
           </div>
-          <h2 class="text-xl md:text-2xl font-black tracking-tight">📈 November 2026 — This Month Performance &amp; Growth Analysis</h2>
+          <h2 class="text-xl md:text-2xl font-black tracking-tight">📈 December 2026 — This Month Performance &amp; Growth Analysis</h2>
           <p class="text-xs text-slate-300 mt-1">Deep analysis of 25 November campaign blasts, Month-over-Month growth, weekly progress, and channel performance.</p>
         </div>
 
@@ -826,9 +826,9 @@
       <div class="flex items-center justify-between mb-4">
         <div>
           <h3 class="text-base font-bold text-slate-900 flex items-center gap-2">
-            <span>📅 November Week-by-Week Progress</span>
+            <span>📅 Current Month Week-by-Week Progress</span>
           </h3>
-          <p class="text-xs text-slate-500 mt-0.5">Performance broken down across the 4 execution weeks of November 2026</p>
+          <p class="text-xs text-slate-500 mt-0.5">Performance broken down across the 4 execution weeks of Current Month</p>
         </div>
         <span class="text-xs font-semibold text-blue-600 bg-blue-50 px-3 py-1 rounded-full border border-blue-100">4-Week Breakdown</span>
       </div>
