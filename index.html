@@ -4345,7 +4345,8 @@ function renderLeadsTable(leadList = null) {
       const ch = currentFilters.channel || 'ALL';
       const prod = currentFilters.product || 'ALL';
       
-      const novLeads = filteredLeads.filter(l => !(l.campaign || '').toLowerCase().includes('oct'));
+      const curMonAbbr = new Date().toLocaleString('en-US', { month: 'short' }).toLowerCase();
+      const novLeads = filteredLeads.filter(l => (l.campaign || '').toLowerCase().includes(curMonAbbr));
       const octLeads = allLeadsData.filter(l => {
         const isOct = (l.campaign || '').toLowerCase().includes('oct');
         if (!isOct) return false;
@@ -4361,7 +4362,7 @@ function renderLeadsTable(leadList = null) {
       const octMs = octLeads.filter(l => l.ms).length;
       const novMd = novLeads.filter(l => l.md).length;
       const octMd = octLeads.filter(l => l.md).length;
-      const novFl = novLeads.filter(l => l.is_fl_nov).length;
+      const novFl = novLeads.filter(l => l.fl).length;
       const octFl = octLeads.filter(l => l.fl).length;
 
       const mKey = (ch === 'EMAIL' || ch === 'SMS') ? ch : 'ALL';
