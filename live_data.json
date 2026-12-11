@@ -1,6 +1,6 @@
 {
-  "timestamp": "11-Dec-2026 11:24:38 AM",
-  "updated_at_iso": "2026-12-11T11:24:38.062807+05:30",
+  "timestamp": "11-Dec-2026 11:36:47 AM",
+  "updated_at_iso": "2026-12-11T11:36:47.854223+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "907,150",
@@ -10479,7 +10479,7 @@
       "is_pid": true,
       "product": "PID (>25 Cr)",
       "stage": "Meeting Scheduled",
-      "meet_time": "2026-12-14 16:00:00",
+      "meet_time": "2026-12-22 11:30:00",
       "meet_done": "",
       "file_login": "",
       "ms": true,
