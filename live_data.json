@@ -1,12 +1,12 @@
 {
-  "timestamp": "16-Dec-2026 02:51:29 PM",
-  "updated_at_iso": "2026-12-16T14:51:29.553682+05:30",
+  "timestamp": "16-Dec-2026 03:07:15 PM",
+  "updated_at_iso": "2026-12-16T15:07:15.107781+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
     "delivered": "650,702",
     "delivery_rate": "59.8%",
-    "inbound_leads": 415,
+    "inbound_leads": 416,
     "ms": 125,
     "md": 98,
     "fl": 24,
@@ -19,7 +19,7 @@
     "cost_ms": "₹861",
     "cost_fl": "₹4486",
     "kylas_stages": {
-      "Not Interested": 116,
+      "Not Interested": 117,
       "Not Connected (New Lead Lending)": 76,
       "Disqualified": 54,
       "Meeting Done": 77,
@@ -39,7 +39,7 @@
     },
     "pid_vs_bl": {
       "pid": 363,
-      "bl": 52,
+      "bl": 53,
       "new_lead_total": 11,
       "new_lead_pid": 8,
       "new_lead_bl": 3
@@ -51,12 +51,12 @@
     "nov": {
       "sent": 386766,
       "deliv": 207010,
-      "leads": 159,
+      "leads": 160,
       "ms": 38,
       "md": 28,
       "fl": 6,
       "cost": 39011,
-      "cpl": 245,
+      "cpl": 244,
       "deliv_rate": 53.5,
       "cost_fl": 6502
     },
@@ -73,7 +73,7 @@
       "cost_fl": 3814
     },
     "growth": {
-      "leads": "+-37.9%",
+      "leads": "+-37.5%",
       "ms": "+-56.3%",
       "fl": "+-66.7%",
       "deliv": "+-53.3%"
@@ -87,7 +87,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 159,
+          "leads": 160,
           "ms": 38,
           "md": 28,
           "fl": 6
@@ -107,7 +107,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 267,
+          "leads": 268,
           "ms": 72,
           "md": 54,
           "fl": 14
@@ -218,6 +218,22 @@
         "seg_name": "BL_5Cr_25Cr_DB"
       },
       {
+        "camp_name": "BL_5Cr_25Cr_DB_16thDec26",
+        "leads": 2,
+        "ms": 0,
+        "md": 0,
+        "fl": 0,
+        "channel": "SMS",
+        "date": "15th Dec",
+        "msg_num": "Message 2",
+        "completed": "Yes",
+        "sent": 14502,
+        "delivered": 0,
+        "cost": 1450.0,
+        "template": "BL_Email_BBP",
+        "seg_name": "BL_5Cr_25Cr_DB"
+      },
+      {
         "camp_name": "BL_5Cr_25Cr_DB_10thDec26",
         "leads": 1,
         "ms": 1,
@@ -231,22 +247,6 @@
         "delivered": 11291,
         "cost": 2540.0,
         "template": "DYK_BL",
-        "seg_name": "BL_5Cr_25Cr_DB"
-      },
-      {
-        "camp_name": "BL_5Cr_25Cr_DB_16thDec26",
-        "leads": 1,
-        "ms": 0,
-        "md": 0,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "15th Dec",
-        "msg_num": "Message 2",
-        "completed": "Yes",
-        "sent": 14502,
-        "delivered": 0,
-        "cost": 1450.0,
-        "template": "BL_Email_BBP",
         "seg_name": "BL_5Cr_25Cr_DB"
       }
     ]
@@ -2431,7 +2431,7 @@
       "sent": 22605,
       "delivered": 0,
       "cost": 2261.0,
-      "leads": 1,
+      "leads": 2,
       "ms": 0,
       "md": 0,
       "fl": 0,
@@ -2478,7 +2478,7 @@
       "sent": 14502,
       "delivered": 0,
       "cost": 1450.0,
-      "leads": 1,
+      "leads": 2,
       "ms": 0,
       "md": 0,
       "fl": 0,
@@ -4677,7 +4677,7 @@
         "sent": 22605,
         "delivered": 0,
         "cost": 2261.0,
-        "leads": 1,
+        "leads": 2,
         "ms": 0,
         "md": 0,
         "fl": 0,
@@ -4724,7 +4724,7 @@
         "sent": 14502,
         "delivered": 0,
         "cost": 1450.0,
-        "leads": 1,
+        "leads": 2,
         "ms": 0,
         "md": 0,
         "fl": 0,
@@ -4951,6 +4951,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": ""
+    },
+    {
+      "lead_id": "58430327",
+      "lsq_id": "",
+      "name": "Horster life science .",
+      "phone": "—",
+      "company": "Horster life science",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "BL_5Cr_25Cr_DB_16thDec26",
+      "is_pid": false,
+      "product": "BL (10-24 Cr)",
+      "stage": "Not Interested",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "cx not interested"
     },
     {
       "lead_id": "56391831",
