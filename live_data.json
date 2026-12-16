@@ -1,6 +1,6 @@
 {
-  "timestamp": "16-Dec-2026 04:07:13 PM",
-  "updated_at_iso": "2026-12-16T16:07:13.217497+05:30",
+  "timestamp": "16-Dec-2026 04:27:13 PM",
+  "updated_at_iso": "2026-12-16T16:27:13.024830+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -25,8 +25,8 @@
       "Meeting Done": 78,
       "Meeting Scheduled": 25,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 27,
-      "Interested to Meet": 7,
+      "In Discussion (Lending)": 26,
+      "Interested to Meet": 8,
       "New Lead Lending": 7,
       "Interested for KYC": 5,
       "Closed Lost": 2,
@@ -13446,7 +13446,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing"
+      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy"
     },
     {
       "lead_id": "58277844",
@@ -13532,7 +13532,7 @@
       "campaign": "PID_Database_Above100Cr_15thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13542,7 +13542,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING client said hold the call disc call back no busy"
+      "notes": "RINGING client said hold the call disc call back no busy Discuss with CFO he is Manufacturing of Automobile Component Turnover 218 Cr to 278 Cr Rating is BBB- ROI or PF Inform as per Policy ready to meet Virtual meetings on Friday at 11 am accounts@fitex.in"
     },
     {
       "lead_id": "58349186",
@@ -13590,7 +13590,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call ended"
+      "notes": "call ended number not on whatsapp"
     },
     {
       "lead_id": "57061303",
@@ -14574,7 +14574,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring Ring busy client messages me call me Wednesday Ring"
+      "notes": "ring Ring busy client messages me call me Wednesday Ring Ring"
     },
     {
       "lead_id": "58221108",
