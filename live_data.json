@@ -1,6 +1,6 @@
 {
-  "timestamp": "16-Dec-2026 03:07:15 PM",
-  "updated_at_iso": "2026-12-16T15:07:15.107781+05:30",
+  "timestamp": "16-Dec-2026 03:21:58 PM",
+  "updated_at_iso": "2026-12-16T15:21:58.705832+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -19,15 +19,15 @@
     "cost_ms": "₹861",
     "cost_fl": "₹4486",
     "kylas_stages": {
-      "Not Interested": 117,
+      "Not Interested": 118,
       "Not Connected (New Lead Lending)": 76,
       "Disqualified": 54,
       "Meeting Done": 77,
-      "New Lead Lending": 11,
       "Meeting Scheduled": 25,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 26,
       "Interested to Meet": 7,
+      "New Lead Lending": 10,
       "Interested for KYC": 5,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -40,9 +40,9 @@
     "pid_vs_bl": {
       "pid": 363,
       "bl": 53,
-      "new_lead_total": 11,
+      "new_lead_total": 10,
       "new_lead_pid": 8,
-      "new_lead_bl": 3
+      "new_lead_bl": 2
     }
   },
   "this_month": {
@@ -4940,7 +4940,7 @@
       "campaign": "BL_5Cr_25Cr_DB_16thDec26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -4950,7 +4950,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "component and cast manufacturing bto-25cr cx interested pay later but cash margin not comfortable agr cash margin pr interest milega to meeting kr skta h"
     },
     {
       "lead_id": "58430327",
