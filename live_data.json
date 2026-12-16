@@ -1,6 +1,6 @@
 {
-  "timestamp": "16-Dec-2026 06:22:28 PM",
-  "updated_at_iso": "2026-12-16T18:22:28.394379+05:30",
+  "timestamp": "16-Dec-2026 06:53:29 PM",
+  "updated_at_iso": "2026-12-16T18:53:29.979588+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -8934,7 +8934,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing"
+      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing ringing"
     },
     {
       "lead_id": "56984199",
@@ -9414,7 +9414,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy"
+      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy ringing"
     },
     {
       "lead_id": "56709472",
@@ -13446,7 +13446,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy"
+      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy"
     },
     {
       "lead_id": "58277844",
@@ -13566,7 +13566,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy Direct call-busy"
+      "notes": "busy busy Direct call-busy busy"
     },
     {
       "lead_id": "58349972",
