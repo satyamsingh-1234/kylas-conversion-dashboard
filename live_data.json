@@ -1,12 +1,12 @@
 {
-  "timestamp": "16-Dec-2026 02:23:02 PM",
-  "updated_at_iso": "2026-12-16T14:23:02.674232+05:30",
+  "timestamp": "16-Dec-2026 02:36:01 PM",
+  "updated_at_iso": "2026-12-16T14:36:01.530048+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
     "delivered": "650,702",
     "delivery_rate": "59.8%",
-    "inbound_leads": 414,
+    "inbound_leads": 415,
     "ms": 125,
     "md": 98,
     "fl": 24,
@@ -15,7 +15,7 @@
     "file_login": 24,
     "total_spend": "₹107,654",
     "total_cost": 107654,
-    "cpl": "₹260",
+    "cpl": "₹259",
     "cost_ms": "₹861",
     "cost_fl": "₹4486",
     "kylas_stages": {
@@ -23,11 +23,11 @@
       "Not Connected (New Lead Lending)": 76,
       "Disqualified": 54,
       "Meeting Done": 77,
+      "New Lead Lending": 11,
       "Meeting Scheduled": 25,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 26,
       "Interested to Meet": 7,
-      "New Lead Lending": 10,
       "Interested for KYC": 5,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -39,10 +39,10 @@
     },
     "pid_vs_bl": {
       "pid": 363,
-      "bl": 51,
-      "new_lead_total": 10,
+      "bl": 52,
+      "new_lead_total": 11,
       "new_lead_pid": 8,
-      "new_lead_bl": 2
+      "new_lead_bl": 3
     }
   },
   "this_month": {
@@ -51,12 +51,12 @@
     "nov": {
       "sent": 386766,
       "deliv": 207010,
-      "leads": 158,
+      "leads": 159,
       "ms": 38,
       "md": 28,
       "fl": 6,
       "cost": 39011,
-      "cpl": 247,
+      "cpl": 245,
       "deliv_rate": 53.5,
       "cost_fl": 6502
     },
@@ -73,7 +73,7 @@
       "cost_fl": 3814
     },
     "growth": {
-      "leads": "+-38.3%",
+      "leads": "+-37.9%",
       "ms": "+-56.3%",
       "fl": "+-66.7%",
       "deliv": "+-53.3%"
@@ -87,7 +87,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 158,
+          "leads": 159,
           "ms": 38,
           "md": 28,
           "fl": 6
@@ -107,7 +107,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 266,
+          "leads": 267,
           "ms": 72,
           "md": 54,
           "fl": 14
@@ -231,6 +231,22 @@
         "delivered": 11291,
         "cost": 2540.0,
         "template": "DYK_BL",
+        "seg_name": "BL_5Cr_25Cr_DB"
+      },
+      {
+        "camp_name": "BL_5Cr_25Cr_DB_16thDec26",
+        "leads": 1,
+        "ms": 0,
+        "md": 0,
+        "fl": 0,
+        "channel": "SMS",
+        "date": "15th Dec",
+        "msg_num": "Message 2",
+        "completed": "Yes",
+        "sent": 14502,
+        "delivered": 0,
+        "cost": 1450.0,
+        "template": "BL_Email_BBP",
         "seg_name": "BL_5Cr_25Cr_DB"
       }
     ]
@@ -2415,7 +2431,7 @@
       "sent": 22605,
       "delivered": 0,
       "cost": 2261.0,
-      "leads": 0,
+      "leads": 1,
       "ms": 0,
       "md": 0,
       "fl": 0,
@@ -2462,7 +2478,7 @@
       "sent": 14502,
       "delivered": 0,
       "cost": 1450.0,
-      "leads": 0,
+      "leads": 1,
       "ms": 0,
       "md": 0,
       "fl": 0,
@@ -4661,7 +4677,7 @@
         "sent": 22605,
         "delivered": 0,
         "cost": 2261.0,
-        "leads": 0,
+        "leads": 1,
         "ms": 0,
         "md": 0,
         "fl": 0,
@@ -4708,7 +4724,7 @@
         "sent": 14502,
         "delivered": 0,
         "cost": 1450.0,
-        "leads": 0,
+        "leads": 1,
         "ms": 0,
         "md": 0,
         "fl": 0,
@@ -4911,6 +4927,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "Discussed with Owner Mr. Krishan regarding DOD. Customer is engaged in the manufacturing of PVC compound granules and red PVC granules, with an annual turnover of 11 Cr. Lokesh Sir confirmed with the customer that there are no CIBIL-related issues in the last four years. Customer has recently availed loans from Clix Capital and UGRO Capital and has shared the required documents.  Meeting is done by Lokesh Sir."
+    },
+    {
+      "lead_id": "56668545",
+      "lsq_id": "580100",
+      "name": "Ashwinkumar Patel .",
+      "phone": "—",
+      "company": "ASHWIN AUTO-CAST PVT. LTD.",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "BL_5Cr_25Cr_DB_16thDec26",
+      "is_pid": false,
+      "product": "BL (10-24 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
     },
     {
       "lead_id": "56391831",
