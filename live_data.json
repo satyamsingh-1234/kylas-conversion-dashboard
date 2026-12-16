@@ -1,6 +1,6 @@
 {
-  "timestamp": "16-Dec-2026 05:56:15 PM",
-  "updated_at_iso": "2026-12-16T17:56:15.344880+05:30",
+  "timestamp": "16-Dec-2026 06:11:51 PM",
+  "updated_at_iso": "2026-12-16T18:11:51.435584+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -26,7 +26,7 @@
       "Meeting Scheduled": 26,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 26,
-      "Interested to Meet": 8,
+      "Interested to Meet": 7,
       "New Lead Lending": 7,
       "Interested for KYC": 5,
       "Closed Lost": 2,
@@ -34,7 +34,7 @@
       "Future Lead": 6,
       "Not interested": 1,
       "Renewal": 1,
-      "Pre-Approved Run (Thor)": 1,
+      "Pre-Approved Run (Thor)": 2,
       "Won": 1
     },
     "pid_vs_bl": {
@@ -11742,7 +11742,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back"
+      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back cx want call back on friday"
     },
     {
       "lead_id": "57864916",
@@ -13494,7 +13494,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "SAID, \"I DON'T HAVE TIME NOW.\"&nbsp;<br>beep<br>SAID, \"I DON'T HAVE TIME NOW.\"&nbsp ;<br>call dropped &nbsp;by customer said i dont have time now&nbsp;<br>ringing NOT INTERESTED ring"
+      "notes": "SAID, \"I DON'T HAVE TIME NOW.\"&nbsp;<br>beep<br>SAID, \"I DON'T HAVE TIME NOW.\"&nbsp ;<br>call dropped &nbsp;by customer said i dont have time now&nbsp;<br>ringing NOT INTERESTED ring ring"
     },
     {
       "lead_id": "56636019",
@@ -13532,7 +13532,7 @@
       "campaign": "PID_Database_Above100Cr_15thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Interested to Meet",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
