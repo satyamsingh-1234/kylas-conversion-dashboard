@@ -1,6 +1,6 @@
 {
-  "timestamp": "16-Dec-2026 03:52:22 PM",
-  "updated_at_iso": "2026-12-16T15:52:22.531215+05:30",
+  "timestamp": "16-Dec-2026 04:07:13 PM",
+  "updated_at_iso": "2026-12-16T16:07:13.217497+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -8,10 +8,10 @@
     "delivery_rate": "59.8%",
     "inbound_leads": 416,
     "ms": 125,
-    "md": 98,
+    "md": 99,
     "fl": 24,
     "meeting_scheduled": 125,
-    "meeting_done": 98,
+    "meeting_done": 99,
     "file_login": 24,
     "total_spend": "₹107,654",
     "total_cost": 107654,
@@ -20,14 +20,14 @@
     "cost_fl": "₹4486",
     "kylas_stages": {
       "Not Interested": 118,
-      "Not Connected (New Lead Lending)": 76,
+      "Not Connected (New Lead Lending)": 77,
       "Disqualified": 54,
-      "Meeting Done": 77,
+      "Meeting Done": 78,
       "Meeting Scheduled": 25,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 26,
+      "In Discussion (Lending)": 27,
       "Interested to Meet": 7,
-      "New Lead Lending": 10,
+      "New Lead Lending": 7,
       "Interested for KYC": 5,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -40,8 +40,8 @@
     "pid_vs_bl": {
       "pid": 363,
       "bl": 53,
-      "new_lead_total": 10,
-      "new_lead_pid": 8,
+      "new_lead_total": 7,
+      "new_lead_pid": 5,
       "new_lead_bl": 2
     }
   },
@@ -53,7 +53,7 @@
       "deliv": 207010,
       "leads": 160,
       "ms": 38,
-      "md": 28,
+      "md": 29,
       "fl": 6,
       "cost": 39011,
       "cpl": 244,
@@ -89,7 +89,7 @@
         "SMS": {
           "leads": 160,
           "ms": 38,
-          "md": 28,
+          "md": 29,
           "fl": 6
         },
         "WHATSAPP": {
@@ -109,7 +109,7 @@
         "SMS": {
           "leads": 268,
           "ms": 72,
-          "md": 54,
+          "md": 55,
           "fl": 14
         },
         "WHATSAPP": {
@@ -125,7 +125,7 @@
         "camp_name": "PID_CP_Database_25Cr_3rdDec26",
         "leads": 130,
         "ms": 33,
-        "md": 24,
+        "md": 25,
         "fl": 5,
         "channel": "SMS",
         "date": "3rd Dec",
@@ -2057,7 +2057,7 @@
       "cost": 18763.0,
       "leads": 130,
       "ms": 33,
-      "md": 24,
+      "md": 25,
       "fl": 5,
       "completed": "Yes",
       "campaign_live": "Yes",
@@ -4536,7 +4536,7 @@
         "cost": 18763.0,
         "leads": 130,
         "ms": 33,
-        "md": 24,
+        "md": 25,
         "fl": 5,
         "completed": "Yes",
         "campaign_live": "Yes",
@@ -12716,12 +12716,12 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-07 11:30:00",
-      "meet_done": "",
+      "meet_done": "2026-12-07 16:00:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -13532,7 +13532,7 @@
       "campaign": "PID_Database_Above100Cr_15thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13542,7 +13542,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING"
+      "notes": "RINGING client said hold the call disc call back no busy"
     },
     {
       "lead_id": "58349186",
@@ -13556,7 +13556,7 @@
       "campaign": "PID_Database_Above100Cr_15thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13566,7 +13566,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "busy"
     },
     {
       "lead_id": "58349972",
@@ -13580,7 +13580,7 @@
       "campaign": "PID_Database_Above100Cr_15thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13590,7 +13590,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "call ended"
     },
     {
       "lead_id": "57061303",
