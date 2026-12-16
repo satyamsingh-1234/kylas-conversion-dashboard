@@ -1,6 +1,6 @@
 {
-  "timestamp": "16-Dec-2026 04:27:13 PM",
-  "updated_at_iso": "2026-12-16T16:27:13.024830+05:30",
+  "timestamp": "16-Dec-2026 04:41:23 PM",
+  "updated_at_iso": "2026-12-16T16:41:23.432767+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -13494,7 +13494,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "SAID, \"I DON'T HAVE TIME NOW.\"&nbsp;<br>beep<br>SAID, \"I DON'T HAVE TIME NOW.\"&nbsp ;<br>call dropped &nbsp;by customer said i dont have time now&nbsp;<br>ringing NOT INTERESTED"
+      "notes": "SAID, \"I DON'T HAVE TIME NOW.\"&nbsp;<br>beep<br>SAID, \"I DON'T HAVE TIME NOW.\"&nbsp ;<br>call dropped &nbsp;by customer said i dont have time now&nbsp;<br>ringing NOT INTERESTED ring"
     },
     {
       "lead_id": "56636019",
