@@ -1,12 +1,12 @@
 {
-  "timestamp": "16-Dec-2026 01:37:03 PM",
-  "updated_at_iso": "2026-12-16T13:37:03.888970+05:30",
+  "timestamp": "16-Dec-2026 02:06:20 PM",
+  "updated_at_iso": "2026-12-16T14:06:20.710895+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
     "delivered": "650,702",
     "delivery_rate": "59.8%",
-    "inbound_leads": 413,
+    "inbound_leads": 414,
     "ms": 125,
     "md": 98,
     "fl": 24,
@@ -15,11 +15,11 @@
     "file_login": 24,
     "total_spend": "₹107,654",
     "total_cost": 107654,
-    "cpl": "₹261",
+    "cpl": "₹260",
     "cost_ms": "₹861",
     "cost_fl": "₹4486",
     "kylas_stages": {
-      "Not Interested": 115,
+      "Not Interested": 116,
       "Not Connected (New Lead Lending)": 76,
       "Disqualified": 54,
       "Meeting Done": 77,
@@ -38,7 +38,7 @@
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 362,
+      "pid": 363,
       "bl": 51,
       "new_lead_total": 10,
       "new_lead_pid": 8,
@@ -51,12 +51,12 @@
     "nov": {
       "sent": 386766,
       "deliv": 207010,
-      "leads": 157,
+      "leads": 158,
       "ms": 38,
       "md": 28,
       "fl": 6,
       "cost": 39011,
-      "cpl": 248,
+      "cpl": 247,
       "deliv_rate": 53.5,
       "cost_fl": 6502
     },
@@ -73,7 +73,7 @@
       "cost_fl": 3814
     },
     "growth": {
-      "leads": "+-38.7%",
+      "leads": "+-38.3%",
       "ms": "+-56.3%",
       "fl": "+-66.7%",
       "deliv": "+-53.3%"
@@ -87,7 +87,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 157,
+          "leads": 158,
           "ms": 38,
           "md": 28,
           "fl": 6
@@ -107,7 +107,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 265,
+          "leads": 266,
           "ms": 72,
           "md": 54,
           "fl": 14
@@ -152,6 +152,22 @@
         "cost": 4952.0,
         "template": "PID_SMS_Industry_2",
         "seg_name": "LSQ_Industry_25Cr"
+      },
+      {
+        "camp_name": "PID_Database_Above100Cr_15thDec26",
+        "leads": 5,
+        "ms": 0,
+        "md": 0,
+        "fl": 0,
+        "channel": "SMS",
+        "date": "15th Dec",
+        "msg_num": "Message 1",
+        "completed": "NO",
+        "sent": 30778,
+        "delivered": 15391,
+        "cost": 2309.0,
+        "template": "PID_Big_Order_FY2627",
+        "seg_name": "PID_Database_Above100Cr"
       },
       {
         "camp_name": "TREds_BBB_500 Cr_11thDec26",
@@ -200,22 +216,6 @@
         "cost": 969.0,
         "template": "BL_SMS_2",
         "seg_name": "BL_5Cr_25Cr_DB"
-      },
-      {
-        "camp_name": "PID_Database_Above100Cr_15thDec26",
-        "leads": 4,
-        "ms": 0,
-        "md": 0,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "15th Dec",
-        "msg_num": "Message 1",
-        "completed": "NO",
-        "sent": 30778,
-        "delivered": 15391,
-        "cost": 2309.0,
-        "template": "PID_Big_Order_FY2627",
-        "seg_name": "PID_Database_Above100Cr"
       },
       {
         "camp_name": "BL_5Cr_25Cr_DB_10thDec26",
@@ -2368,7 +2368,7 @@
       "sent": 30778,
       "delivered": 15391,
       "cost": 2309.0,
-      "leads": 4,
+      "leads": 5,
       "ms": 0,
       "md": 0,
       "fl": 0,
@@ -4757,7 +4757,7 @@
         "sent": 30778,
         "delivered": 15391,
         "cost": 2309.0,
-        "leads": 4,
+        "leads": 5,
         "ms": 0,
         "md": 0,
         "fl": 0,
@@ -9436,7 +9436,7 @@
       "campaign": "LSQ_Mumbai_25Cr_4thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -9446,7 +9446,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring RING ring RING, irng busy not reachable call forwarded ringing ringing call forwarded busy direct call- busy call forwarded busy busy"
+      "notes": "ring  ring RING ring RING, irng busy not reachable call forwarded ringing ringing call forwarded busy direct call- busy call forwarded busy busy direct call- cx told no requirement"
     },
     {
       "lead_id": "56834480",
@@ -11678,7 +11678,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx"
+      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back"
     },
     {
       "lead_id": "57864916",
@@ -13455,6 +13455,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "Ringing Busy"
+    },
+    {
+      "lead_id": "57084821",
+      "lsq_id": "",
+      "name": "vijay singh .",
+      "phone": "—",
+      "company": "FITEX INDS LTD.",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Database_Above100Cr_15thDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Not Connected (New Lead Lending)",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "RINGING"
     },
     {
       "lead_id": "58349186",
