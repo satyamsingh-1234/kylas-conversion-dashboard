@@ -1,6 +1,6 @@
 {
-  "timestamp": "17-Dec-2026 10:26:18 AM",
-  "updated_at_iso": "2026-12-17T10:26:18.866191+05:30",
+  "timestamp": "17-Dec-2026 10:38:53 AM",
+  "updated_at_iso": "2026-12-17T10:38:53.876482+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -19,13 +19,13 @@
     "cost_ms": "₹848",
     "cost_fl": "₹4486",
     "kylas_stages": {
-      "Not Interested": 118,
+      "Not Interested": 117,
       "Not Connected (New Lead Lending)": 76,
       "Disqualified": 54,
       "Meeting Done": 78,
       "Meeting Scheduled": 27,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 26,
+      "In Discussion (Lending)": 27,
       "Interested to Meet": 7,
       "New Lead Lending": 7,
       "Interested for KYC": 5,
@@ -11982,7 +11982,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINING  RINGING RINGING CX IS BUSY - CALL RINGING , Ringing , Last year turnover - 50Lac req:-10lac 12year bto:-70lac home loan 35th emi pay"
+      "notes": "RINING  RINGING RINGING CX IS BUSY - CALL RINGING ,  Ringing , Last year turnover - 50Lac req:-10lac 12year bto:-70lac home loan 35th emi pay ring"
     },
     {
       "lead_id": "57865535",
@@ -12006,7 +12006,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING RINGING RINGING - RINGING - cx disconnect the call  not interested"
+      "notes": "RINGING RINGING RINGING RINGING - RINGING - cx disconnect the call  not interested busy"
     },
     {
       "lead_id": "57865537",
@@ -12366,7 +12366,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "NO NEED cx side call dis"
+      "notes": "NO NEED cx side call dis cx side call dis"
     },
     {
       "lead_id": "57866409",
@@ -12956,7 +12956,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Interested",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12966,7 +12966,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx is not interested to roi    cx is not interested to roi"
+      "notes": "cx is not interested to roi    cx is not interested to roi call back tomm"
     },
     {
       "lead_id": "57871052",
@@ -13638,7 +13638,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx not interested cx side call dis"
+      "notes": "cx not interested cx side call dis ring"
     },
     {
       "lead_id": "58187069",
@@ -14766,7 +14766,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "TESTING LEAD  TESTING LEAD"
+      "notes": "TESTING LEAD  TESTING LEAD ring"
     },
     {
       "lead_id": "57257254",
