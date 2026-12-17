@@ -1,12 +1,12 @@
 {
-  "timestamp": "17-Dec-2026 04:57:23 PM",
-  "updated_at_iso": "2026-12-17T16:57:23.745272+05:30",
+  "timestamp": "17-Dec-2026 05:10:57 PM",
+  "updated_at_iso": "2026-12-17T17:10:57.744723+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
     "delivered": "650,702",
     "delivery_rate": "59.8%",
-    "inbound_leads": 425,
+    "inbound_leads": 426,
     "ms": 128,
     "md": 99,
     "fl": 24,
@@ -23,25 +23,25 @@
       "Not Connected (New Lead Lending)": 79,
       "Disqualified": 53,
       "Meeting Done": 78,
-      "Meeting Scheduled": 28,
+      "Meeting Scheduled": 29,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 27,
       "Interested to Meet": 7,
-      "New Lead Lending": 12,
+      "New Lead Lending": 13,
       "Interested for KYC": 6,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
       "Future Lead": 6,
       "Not interested": 2,
       "Renewal": 1,
-      "Pre-Approved Run (Thor)": 2,
+      "Pre-Approved Run (Thor)": 1,
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 372,
+      "pid": 373,
       "bl": 53,
-      "new_lead_total": 12,
-      "new_lead_pid": 10,
+      "new_lead_total": 13,
+      "new_lead_pid": 11,
       "new_lead_bl": 2
     }
   },
@@ -51,12 +51,12 @@
     "nov": {
       "sent": 386766,
       "deliv": 207010,
-      "leads": 169,
+      "leads": 170,
       "ms": 41,
       "md": 29,
       "fl": 6,
       "cost": 39011,
-      "cpl": 231,
+      "cpl": 229,
       "deliv_rate": 53.5,
       "cost_fl": 6502
     },
@@ -73,7 +73,7 @@
       "cost_fl": 3814
     },
     "growth": {
-      "leads": "+-34.0%",
+      "leads": "+-33.6%",
       "ms": "+-52.9%",
       "fl": "+-66.7%",
       "deliv": "+-53.3%"
@@ -87,7 +87,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 169,
+          "leads": 170,
           "ms": 41,
           "md": 29,
           "fl": 6
@@ -107,7 +107,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 277,
+          "leads": 278,
           "ms": 75,
           "md": 55,
           "fl": 14
@@ -139,7 +139,7 @@
       },
       {
         "camp_name": "PID_Database_25Cr_100Cr_17thDec26",
-        "leads": 10,
+        "leads": 11,
         "ms": 0,
         "md": 0,
         "fl": 0,
@@ -13705,6 +13705,30 @@
       "notes": ""
     },
     {
+      "lead_id": "58512378",
+      "lsq_id": "",
+      "name": "Vishal karthik Makam .",
+      "phone": "—",
+      "company": "Srinvasa fabrication",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Database_25Cr_100Cr_17thDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
+    },
+    {
       "lead_id": "56394964",
       "lsq_id": "304809",
       "name": "Rajesh punamiya .",
@@ -13716,7 +13740,7 @@
       "campaign": "PID_Database_Above100Cr_15thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Pre-Approved Run (Thor)",
+      "stage": "Meeting Scheduled",
       "meet_time": "2026-12-21 14:00:00",
       "meet_done": "",
       "file_login": "",
