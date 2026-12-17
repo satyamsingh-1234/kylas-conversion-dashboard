@@ -1,6 +1,6 @@
 {
-  "timestamp": "17-Dec-2026 11:07:59 AM",
-  "updated_at_iso": "2026-12-17T11:07:59.068269+05:30",
+  "timestamp": "17-Dec-2026 11:22:51 AM",
+  "updated_at_iso": "2026-12-17T11:22:51.344962+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -19,20 +19,20 @@
     "cost_ms": "₹848",
     "cost_fl": "₹4486",
     "kylas_stages": {
-      "Not Interested": 115,
+      "Not Interested": 116,
       "Not Connected (New Lead Lending)": 76,
       "Disqualified": 53,
       "Meeting Done": 78,
       "Meeting Scheduled": 27,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 29,
+      "In Discussion (Lending)": 27,
       "Interested to Meet": 7,
       "New Lead Lending": 7,
       "Interested for KYC": 6,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
       "Future Lead": 6,
-      "Not interested": 1,
+      "Not interested": 2,
       "Renewal": 1,
       "Pre-Approved Run (Thor)": 1,
       "Won": 1
@@ -6884,7 +6884,7 @@
       "campaign": "LSQ_BL_10Cr_24Cr_Workable_23rdNov26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -6894,7 +6894,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Call back tom at 11:00 Am ... regard loan , limit previously running company in prop.firm  call back  and it converted into pvt.ltd in december 2025 nob- manufacturing or processing unit in manesar and daal ,aata etc. let me discuss with lokesh sir and confirm tomorrow whether we can process or not DISCUSSED WITH LOKESH SIR WE CAN NOT PROCESS   AS PER CURRENT ROFILE business vintage issue"
+      "notes": "Call back tom at 11:00 Am ... regard loan , limit previously running company in prop.firm  call back  and it converted into pvt.ltd in december 2025 nob- manufacturing or processing unit in manesar and daal ,aata etc. let me discuss with lokesh sir and confirm tomorrow whether we can process or not DISCUSSED WITH LOKESH SIR WE CAN NOT PROCESS   AS PER CURRENT ROFILE business vintage issue not interested"
     },
     {
       "lead_id": "57434746",
@@ -8310,7 +8310,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "He said share all details on whts app customer said he will share docs tomorrow call disconnect by cx not interested due to high ROI not interested"
+      "notes": "He said share all details on whts app customer said he will share docs tomorrow call disconnect by cx not interested due to high ROI not interested cx side call dis"
     },
     {
       "lead_id": "57174827",
@@ -12894,7 +12894,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "The CX used to work here but has now left the company  voice issue  busy"
+      "notes": "The CX used to work here but has now left the company  voice issue  busy  not interested"
     },
     {
       "lead_id": "57869765",
@@ -13364,7 +13364,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Not interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13374,7 +13374,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring client said just click the sms no need to loan - switch off - call back tomm"
+      "notes": "Ring client said just click the sms no need to loan - switch off - call back tomm not interested cx side call dis"
     },
     {
       "lead_id": "58056361",
@@ -14262,7 +14262,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx told visit one week ago and now fulfill requirement with local finance and no additional requirement call back tomm"
+      "notes": "cx told visit one week ago and now fulfill requirement with local finance and no additional requirement call back tomm   busy"
     },
     {
       "lead_id": "57816801",
