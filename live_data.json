@@ -1,12 +1,12 @@
 {
-  "timestamp": "17-Dec-2026 12:38:06 PM",
-  "updated_at_iso": "2026-12-17T12:38:06.242128+05:30",
+  "timestamp": "17-Dec-2026 12:54:55 PM",
+  "updated_at_iso": "2026-12-17T12:54:55.661837+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
     "delivered": "650,702",
     "delivery_rate": "59.8%",
-    "inbound_leads": 416,
+    "inbound_leads": 415,
     "ms": 127,
     "md": 99,
     "fl": 24,
@@ -27,7 +27,7 @@
       "File Login on LoS": 5,
       "In Discussion (Lending)": 27,
       "Interested to Meet": 7,
-      "New Lead Lending": 7,
+      "New Lead Lending": 6,
       "Interested for KYC": 6,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -39,10 +39,10 @@
     },
     "pid_vs_bl": {
       "pid": 363,
-      "bl": 53,
-      "new_lead_total": 7,
+      "bl": 52,
+      "new_lead_total": 6,
       "new_lead_pid": 5,
-      "new_lead_bl": 2
+      "new_lead_bl": 1
     }
   },
   "this_month": {
@@ -63,17 +63,17 @@
     "oct": {
       "sent": 702200,
       "deliv": 443692,
-      "leads": 256,
+      "leads": 255,
       "ms": 87,
       "md": 70,
       "fl": 18,
       "cost": 68643,
-      "cpl": 268,
+      "cpl": 269,
       "deliv_rate": 63.2,
       "cost_fl": 3814
     },
     "growth": {
-      "leads": "+-37.5%",
+      "leads": "+-37.3%",
       "ms": "+-54.0%",
       "fl": "+-66.7%",
       "deliv": "+-53.3%"
@@ -101,7 +101,7 @@
       },
       "overall": {
         "EMAIL": {
-          "leads": 148,
+          "leads": 147,
           "ms": 53,
           "md": 44,
           "fl": 10
@@ -1491,7 +1491,7 @@
       "sent": 53574,
       "delivered": 53574,
       "cost": 5357.0,
-      "leads": 2,
+      "leads": 1,
       "ms": 0,
       "md": 0,
       "fl": 0,
@@ -3724,7 +3724,7 @@
         "sent": 53574,
         "delivered": 53574,
         "cost": 5357.0,
-        "leads": 2,
+        "leads": 1,
         "ms": 0,
         "md": 0,
         "fl": 0,
@@ -6511,30 +6511,6 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "No need to loan by mistake click NOT INTERESTED"
-    },
-    {
-      "lead_id": "56725671",
-      "lsq_id": "739724",
-      "name": "Ravikant Gupta .",
-      "phone": "—",
-      "company": "ONIX ENCLAVES PRIVATE LIMITED",
-      "turnover": "Above ₹25 Cr",
-      "turnover_bucket": "₹25 Cr – ₹50 Cr",
-      "channel": "EMAIL",
-      "campaign": "LSQ_BL_10Cr_24Cr_Workable_20thNov26",
-      "is_pid": false,
-      "product": "BL (10-24 Cr)",
-      "stage": "New Lead Lending",
-      "meet_time": "",
-      "meet_done": "",
-      "file_login": "",
-      "ms": false,
-      "md": false,
-      "fl": false,
-      "is_ms_nov": false,
-      "is_md_nov": false,
-      "is_fl_nov": false,
-      "notes": ""
     },
     {
       "lead_id": "57331332",
