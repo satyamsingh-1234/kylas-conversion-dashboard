@@ -1,6 +1,6 @@
 {
-  "timestamp": "17-Dec-2026 11:41:26 AM",
-  "updated_at_iso": "2026-12-17T11:41:26.061649+05:30",
+  "timestamp": "17-Dec-2026 11:53:10 AM",
+  "updated_at_iso": "2026-12-17T11:53:10.917052+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -14574,7 +14574,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring Ring busy client messages me call me Wednesday Ring Ring"
+      "notes": "ring Ring busy client messages me call me Wednesday Ring Ring Ring"
     },
     {
       "lead_id": "58221108",
