@@ -1,6 +1,6 @@
 {
-  "timestamp": "17-Dec-2026 05:52:46 PM",
-  "updated_at_iso": "2026-12-17T17:52:46.949261+05:30",
+  "timestamp": "17-Dec-2026 06:07:35 PM",
+  "updated_at_iso": "2026-12-17T18:07:35.374620+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -8902,7 +8902,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring, ring, RING"
+      "notes": "ring  RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring, ring, RING, CALLC UT"
     },
     {
       "lead_id": "56966103",
@@ -9718,7 +9718,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy busy , Busy , Busy , Busy"
+      "notes": "busy busy busy , Busy , Busy , Busy, RING"
     },
     {
       "lead_id": "56876520",
@@ -11494,7 +11494,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "steel trading  bto- 29cr ........ projection 31cr ....... propritership firm cx pitch pid and pay later cvx interested for kyc DETAILS SHARE ON MAIL, ring, ring, ring"
+      "notes": "steel trading  bto- 29cr ........ projection 31cr ....... propritership firm cx pitch pid and pay later cvx interested for kyc DETAILS SHARE ON MAIL, ring, ring, ring, RING"
     },
     {
       "lead_id": "57116898",
@@ -11950,7 +11950,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call disc  ring, RING, ring, ring"
+      "notes": "call disc  ring, RING, ring, ring, RING"
     },
     {
       "lead_id": "57865516",
@@ -13510,7 +13510,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<strong><em>ring<br>ring ring</em></strong> call ringing"
+      "notes": "Shri Durga Trader 27 CR MAA AMBEY TRADERS 27 CR Gupta Steel and Wire Traders  37 CR ROI IS PITCH -1.1 TO 1.25 % CUSTOMER WANT TO MEET TOMORROW AFTER 11 SE 3.30 PM"
     },
     {
       "lead_id": "56627455",
@@ -13582,7 +13582,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Discussed with owner 31 March 24-25- 32 cr 31 March 25-26-75 cr current year projection-85 cr NOB-distributor of electronics item/multiple brand pitched for PID ROI-15% CX is interested for virtual meeting tomorrow at 01:30 pm \"leogiridhar@gmail.com\""
+      "notes": "Discussed with owner 31 March 24-25- 32 cr 31 March 25-26-75 cr current year projection-85 cr NOB-distributor of electronics item/multiple brand pitched for PID ROI-15% Existing cc limit-22 cr indian bank CX is interested for virtual meeting tomorrow at 01:30 pm \"leogiridhar@gmail.com\""
     },
     {
       "lead_id": "56758507",
@@ -14926,7 +14926,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring Ring busy client messages me call me Wednesday Ring Ring Ring call back evening"
+      "notes": "ring Ring busy client messages me call me Wednesday Ring Ring Ring call back evening Ring"
     },
     {
       "lead_id": "58221108",
