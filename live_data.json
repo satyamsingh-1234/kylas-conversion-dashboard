@@ -1,6 +1,6 @@
 {
-  "timestamp": "17-Dec-2026 10:52:51 AM",
-  "updated_at_iso": "2026-12-17T10:52:51.186705+05:30",
+  "timestamp": "17-Dec-2026 11:07:59 AM",
+  "updated_at_iso": "2026-12-17T11:07:59.068269+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -19,16 +19,16 @@
     "cost_ms": "₹848",
     "cost_fl": "₹4486",
     "kylas_stages": {
-      "Not Interested": 117,
+      "Not Interested": 115,
       "Not Connected (New Lead Lending)": 76,
-      "Disqualified": 54,
+      "Disqualified": 53,
       "Meeting Done": 78,
       "Meeting Scheduled": 27,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 27,
+      "In Discussion (Lending)": 29,
       "Interested to Meet": 7,
       "New Lead Lending": 7,
-      "Interested for KYC": 5,
+      "Interested for KYC": 6,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
       "Future Lead": 6,
@@ -6486,7 +6486,7 @@
       "is_ms_nov": true,
       "is_md_nov": true,
       "is_fl_nov": false,
-      "notes": "client said textile business turn over 4 cr interested in DOD he wants to face to face meeting tomorrow   11:30 location will share on what's up meeting done with Harsh     voice mail"
+      "notes": "client said textile business turn over 4 cr interested in DOD he wants to face to face meeting tomorrow   11:30 location will share on what's up meeting done with Harsh     voice mail  voice mail"
     },
     {
       "lead_id": "57169055",
@@ -6860,7 +6860,7 @@
       "campaign": "LSQ_BL_10Cr_24Cr_Workable_23rdNov26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "Not Interested",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -6870,7 +6870,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx is not interested for roi cx want roi 12 to 13 % but cx is tournover is 7 cr   busy"
+      "notes": "cx is not interested for roi cx want roi 12 to 13 % but cx is tournover is 7 cr   busy cx side call dis"
     },
     {
       "lead_id": "57434457",
@@ -11180,7 +11180,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Disqualified",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11190,7 +11190,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not answered Ring Discuss with personal mob client said he is Lighting trader turn over 1.5 to 1 cr dip we cannot any fund as per policy   voice issue"
+      "notes": "not answered Ring Discuss with personal mob client said he is Lighting trader turn over 1.5 to 1 cr dip we cannot any fund as per policy   voice issue cx side call dis"
     },
     {
       "lead_id": "56774230",
@@ -11684,7 +11684,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Interested",
+      "stage": "Interested for KYC",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11694,7 +11694,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx not interested busy"
+      "notes": "cx not interested busy details share on what,sapp"
     },
     {
       "lead_id": "57864824",
