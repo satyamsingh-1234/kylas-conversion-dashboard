@@ -1,33 +1,33 @@
 {
-  "timestamp": "17-Dec-2026 06:22:24 PM",
-  "updated_at_iso": "2026-12-17T18:22:24.189376+05:30",
+  "timestamp": "17-Dec-2026 06:37:14 PM",
+  "updated_at_iso": "2026-12-17T18:37:14.281226+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
     "delivered": "650,702",
     "delivery_rate": "59.8%",
     "inbound_leads": 430,
-    "ms": 130,
+    "ms": 131,
     "md": 99,
     "fl": 24,
-    "meeting_scheduled": 130,
+    "meeting_scheduled": 131,
     "meeting_done": 99,
     "file_login": 24,
     "total_spend": "₹107,654",
     "total_cost": 107654,
     "cpl": "₹250",
-    "cost_ms": "₹828",
+    "cost_ms": "₹822",
     "cost_fl": "₹4486",
     "kylas_stages": {
-      "Not Interested": 115,
-      "Not Connected (New Lead Lending)": 83,
+      "Not Interested": 116,
+      "Not Connected (New Lead Lending)": 82,
       "Disqualified": 54,
       "Meeting Done": 78,
-      "Meeting Scheduled": 31,
+      "Meeting Scheduled": 32,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 27,
       "Interested to Meet": 8,
-      "New Lead Lending": 9,
+      "New Lead Lending": 8,
       "Interested for KYC": 6,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -40,8 +40,8 @@
     "pid_vs_bl": {
       "pid": 377,
       "bl": 53,
-      "new_lead_total": 9,
-      "new_lead_pid": 7,
+      "new_lead_total": 8,
+      "new_lead_pid": 6,
       "new_lead_bl": 2
     }
   },
@@ -52,7 +52,7 @@
       "sent": 386766,
       "deliv": 207010,
       "leads": 174,
-      "ms": 43,
+      "ms": 44,
       "md": 29,
       "fl": 6,
       "cost": 39011,
@@ -74,7 +74,7 @@
     },
     "growth": {
       "leads": "+-32.0%",
-      "ms": "+-50.6%",
+      "ms": "+-49.4%",
       "fl": "+-66.7%",
       "deliv": "+-53.3%"
     },
@@ -88,7 +88,7 @@
         },
         "SMS": {
           "leads": 174,
-          "ms": 43,
+          "ms": 44,
           "md": 29,
           "fl": 6
         },
@@ -108,7 +108,7 @@
         },
         "SMS": {
           "leads": 282,
-          "ms": 77,
+          "ms": 78,
           "md": 55,
           "fl": 14
         },
@@ -140,7 +140,7 @@
       {
         "camp_name": "PID_Database_25Cr_100Cr_17thDec26",
         "leads": 15,
-        "ms": 2,
+        "ms": 3,
         "md": 0,
         "fl": 0,
         "channel": "SMS",
@@ -8950,7 +8950,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing ringing not reachable"
+      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing ringing not reachable ringing"
     },
     {
       "lead_id": "56984199",
@@ -9382,7 +9382,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded"
+      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY"
     },
     {
       "lead_id": "56705029",
@@ -9430,7 +9430,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy ringing busy"
+      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy ringing busy busy"
     },
     {
       "lead_id": "56709472",
@@ -9646,7 +9646,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended"
+      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended call ended"
     },
     {
       "lead_id": "56876517",
@@ -10990,7 +10990,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx said i am busy right now call back tomorrow Cx said hello and not response cx disconnect the call -cx disconnect the call -cx disconnect the call - Busy , Busy"
+      "notes": "cx said i am busy right now call back tomorrow Cx said hello and not response cx disconnect the call -cx disconnect the call -cx disconnect the call - Busy , Busy,, RING"
     },
     {
       "lead_id": "56671061",
@@ -12228,7 +12228,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12238,7 +12238,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring -call ringing -cx is busy cx not answering the call - call ringing - cx is busy , Busy"
+      "notes": "ring  ring -call ringing -cx is busy cx not answering the call - call ringing - cx is busy , Busy, CX NOT INTERESTED"
     },
     {
       "lead_id": "57865737",
@@ -13438,7 +13438,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing"
+      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing call disconnected due to network issue"
     },
     {
       "lead_id": "58277844",
@@ -13510,7 +13510,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Shri Durga Trader 27 CR MAA AMBEY TRADERS 27 CR Gupta Steel and Wire Traders  37 CR ROI IS PITCH -1.1 TO 1.25 % CUSTOMER WANT TO MEET TOMORROW AFTER 11 SE 3.30 PM"
+      "notes": "Shri Durga Trader 27 CR MAA AMBEY TRADERS 27 CR Gupta Steel and Wire Traders  37 CR ROI IS PITCH -1.1 TO 1.25 % CUSTOMER WANT TO MEET TOMORROW AFTER 11 SE 3.30 PM -"
     },
     {
       "lead_id": "56627455",
@@ -13534,7 +13534,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING&nbsp;<br>ringing&nbsp;"
+      "notes": "RINGING&nbsp;<br>ringing&nbsp; not reachable"
     },
     {
       "lead_id": "56753944",
@@ -13788,17 +13788,17 @@
       "campaign": "PID_Database_25Cr_100Cr_17thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-19 14:30:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "JANTA IMPEX Name - SATISH Mob - 7383047747 Accountant  Buss- Steel round baar  B.to - 48cr Projection - 55cr Gst - 24AITPK8079Q1Z3 Loc - PLOT NO. 8, SURVEY NO. 19, Old Ghuntu Road, Morbi, Morbi, Gujarat, 363642 E-mail - jantaimpex22473@gmail.co"
     },
     {
       "lead_id": "58513769",
