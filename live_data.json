@@ -1,12 +1,12 @@
 {
-  "timestamp": "17-Dec-2026 05:25:35 PM",
-  "updated_at_iso": "2026-12-17T17:25:35.107903+05:30",
+  "timestamp": "17-Dec-2026 05:37:08 PM",
+  "updated_at_iso": "2026-12-17T17:37:08.724690+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
     "delivered": "650,702",
     "delivery_rate": "59.8%",
-    "inbound_leads": 426,
+    "inbound_leads": 428,
     "ms": 128,
     "md": 99,
     "fl": 24,
@@ -15,19 +15,19 @@
     "file_login": 24,
     "total_spend": "₹107,654",
     "total_cost": 107654,
-    "cpl": "₹253",
+    "cpl": "₹252",
     "cost_ms": "₹841",
     "cost_fl": "₹4486",
     "kylas_stages": {
       "Not Interested": 115,
-      "Not Connected (New Lead Lending)": 79,
+      "Not Connected (New Lead Lending)": 80,
       "Disqualified": 53,
       "Meeting Done": 78,
       "Meeting Scheduled": 29,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 27,
       "Interested to Meet": 7,
-      "New Lead Lending": 13,
+      "New Lead Lending": 14,
       "Interested for KYC": 6,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -38,10 +38,10 @@
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 373,
+      "pid": 375,
       "bl": 53,
-      "new_lead_total": 13,
-      "new_lead_pid": 11,
+      "new_lead_total": 14,
+      "new_lead_pid": 12,
       "new_lead_bl": 2
     }
   },
@@ -51,12 +51,12 @@
     "nov": {
       "sent": 386766,
       "deliv": 207010,
-      "leads": 170,
+      "leads": 172,
       "ms": 41,
       "md": 29,
       "fl": 6,
       "cost": 39011,
-      "cpl": 229,
+      "cpl": 227,
       "deliv_rate": 53.5,
       "cost_fl": 6502
     },
@@ -73,7 +73,7 @@
       "cost_fl": 3814
     },
     "growth": {
-      "leads": "+-33.6%",
+      "leads": "+-32.8%",
       "ms": "+-52.9%",
       "fl": "+-66.7%",
       "deliv": "+-53.3%"
@@ -87,7 +87,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 170,
+          "leads": 172,
           "ms": 41,
           "md": 29,
           "fl": 6
@@ -107,7 +107,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 278,
+          "leads": 280,
           "ms": 75,
           "md": 55,
           "fl": 14
@@ -139,7 +139,7 @@
       },
       {
         "camp_name": "PID_Database_25Cr_100Cr_17thDec26",
-        "leads": 11,
+        "leads": 13,
         "ms": 0,
         "md": 0,
         "fl": 0,
@@ -5686,7 +5686,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX DISCONNECT THE CALL - VOICE MAIL -VOICE MAIL-CX IS DISCONNECT THE CALL - cx disconnect the call"
+      "notes": "CX DISCONNECT THE CALL - VOICE MAIL -VOICE MAIL-CX IS DISCONNECT THE CALL - cx disconnect the call voice mail"
     },
     {
       "lead_id": "57208506",
@@ -6430,7 +6430,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL Disconnect CALL DISCONNECT - CX IS BUSY  CALL DISCONNECT BY CX BUSY ring voicemail CX IS BUSY - CX IS BUSY - CX IS BUSY"
+      "notes": "CALL Disconnect CALL DISCONNECT - CX IS BUSY  CALL DISCONNECT BY CX BUSY ring voicemail CX IS BUSY - CX IS BUSY - CX IS BUSY ringing"
     },
     {
       "lead_id": "56616872",
@@ -11422,7 +11422,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringn CALL BACK CX BTAYEGA, call cut not confirm time  As discuss with director Samir vora for pid cx business mailk powder cx business bto-400cr .....cx interested physical meeting but time not comfirm, call back next day"
+      "notes": "ringn CALL BACK CX BTAYEGA, call cut not confirm time  As discuss with director Samir vora for pid cx business mailk powder cx business bto-400cr .....cx interested physical meeting but time not comfirm, call back next day CX NE BOLA H ABHI DEMAND NHI H BTAYEGA"
     },
     {
       "lead_id": "57083658",
@@ -12766,7 +12766,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "BUSY ringing call forwarded busy"
+      "notes": "BUSY ringing call forwarded busy ringing"
     },
     {
       "lead_id": "57868640",
@@ -13585,6 +13585,30 @@
       "notes": ""
     },
     {
+      "lead_id": "56758507",
+      "lsq_id": "757773",
+      "name": "Surender Singh .",
+      "phone": "—",
+      "company": "SHREE JI OVERSEAS",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Database_25Cr_100Cr_17thDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
+    },
+    {
       "lead_id": "57112624",
       "lsq_id": "",
       "name": "Test Sachin .",
@@ -13668,7 +13692,7 @@
       "campaign": "PID_Database_25Cr_100Cr_17thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13678,7 +13702,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "CX ROI WANT 10%"
     },
     {
       "lead_id": "58512008",
@@ -13710,6 +13734,30 @@
       "name": "Vishal karthik Makam .",
       "phone": "—",
       "company": "Srinvasa fabrication",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Database_25Cr_100Cr_17thDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
+    },
+    {
+      "lead_id": "58513592",
+      "lsq_id": "",
+      "name": "JANTA IMPEX .",
+      "phone": "—",
+      "company": "JANTA IMPEX",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
