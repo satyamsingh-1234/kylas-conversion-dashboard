@@ -1,12 +1,12 @@
 {
-  "timestamp": "17-Dec-2026 04:24:16 PM",
-  "updated_at_iso": "2026-12-17T16:24:16.569657+05:30",
+  "timestamp": "17-Dec-2026 04:43:15 PM",
+  "updated_at_iso": "2026-12-17T16:43:15.748673+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
     "delivered": "650,702",
     "delivery_rate": "59.8%",
-    "inbound_leads": 416,
+    "inbound_leads": 417,
     "ms": 127,
     "md": 99,
     "fl": 24,
@@ -15,7 +15,7 @@
     "file_login": 24,
     "total_spend": "₹107,654",
     "total_cost": 107654,
-    "cpl": "₹259",
+    "cpl": "₹258",
     "cost_ms": "₹848",
     "cost_fl": "₹4486",
     "kylas_stages": {
@@ -23,7 +23,7 @@
       "Not Connected (New Lead Lending)": 76,
       "Disqualified": 53,
       "Meeting Done": 78,
-      "Meeting Scheduled": 27,
+      "Meeting Scheduled": 28,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 27,
       "Interested to Meet": 7,
@@ -38,7 +38,7 @@
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 363,
+      "pid": 364,
       "bl": 53,
       "new_lead_total": 7,
       "new_lead_pid": 5,
@@ -51,12 +51,12 @@
     "nov": {
       "sent": 386766,
       "deliv": 207010,
-      "leads": 160,
+      "leads": 161,
       "ms": 40,
       "md": 29,
       "fl": 6,
       "cost": 39011,
-      "cpl": 244,
+      "cpl": 242,
       "deliv_rate": 53.5,
       "cost_fl": 6502
     },
@@ -73,7 +73,7 @@
       "cost_fl": 3814
     },
     "growth": {
-      "leads": "+-37.5%",
+      "leads": "+-37.1%",
       "ms": "+-54.0%",
       "fl": "+-66.7%",
       "deliv": "+-53.3%"
@@ -87,7 +87,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 160,
+          "leads": 161,
           "ms": 40,
           "md": 29,
           "fl": 6
@@ -107,7 +107,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 268,
+          "leads": 269,
           "ms": 74,
           "md": 55,
           "fl": 14
@@ -248,6 +248,22 @@
         "cost": 2540.0,
         "template": "DYK_BL",
         "seg_name": "BL_5Cr_25Cr_DB"
+      },
+      {
+        "camp_name": "PID_Database_25Cr_100Cr_17thDec26",
+        "leads": 1,
+        "ms": 0,
+        "md": 0,
+        "fl": 0,
+        "channel": "SMS",
+        "date": "17thDec26",
+        "msg_num": "Live",
+        "completed": "Yes",
+        "sent": 0,
+        "delivered": 0,
+        "cost": 0,
+        "template": "",
+        "seg_name": "PID_Database_25Cr_100Cr_17thDec26"
       }
     ]
   },
@@ -13473,6 +13489,30 @@
       "notes": "ring busy"
     },
     {
+      "lead_id": "57112624",
+      "lsq_id": "",
+      "name": "Test Sachin .",
+      "phone": "—",
+      "company": "Credflow",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Database_25Cr_100Cr_17thDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Meeting Scheduled",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
+    },
+    {
       "lead_id": "56394964",
       "lsq_id": "304809",
       "name": "Rajesh punamiya .",
@@ -14190,7 +14230,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, CX NI"
+      "notes": "RING, CX NI, RING"
     },
     {
       "lead_id": "57816743",
@@ -14286,7 +14326,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RING, RING, RING, RING"
+      "notes": "ring  RING, RING, RING, RING, RING, RING, RING"
     },
     {
       "lead_id": "57816823",
