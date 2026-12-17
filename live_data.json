@@ -1,6 +1,6 @@
 {
-  "timestamp": "17-Dec-2026 03:36:43 PM",
-  "updated_at_iso": "2026-12-17T15:36:43.629174+05:30",
+  "timestamp": "17-Dec-2026 03:54:10 PM",
+  "updated_at_iso": "2026-12-17T15:54:10.101242+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,088,966",
@@ -7470,7 +7470,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy"
     },
     {
       "lead_id": "56769664",
@@ -8382,7 +8382,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING ring busy ringing busy busy busy busy ringing direct call- ringing busy busy"
+      "notes": "ring RING ring busy ringing busy busy busy busy ringing direct call- ringing busy busy busy"
     },
     {
       "lead_id": "57464229",
@@ -8670,7 +8670,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy"
+      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy busy"
     },
     {
       "lead_id": "56423000",
@@ -9726,7 +9726,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable busy call ended not reachable not reachable BUSY DIRECT CALL- RINGING ringing not reachable ringing"
+      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable busy call ended not reachable not reachable BUSY DIRECT CALL- RINGING ringing not reachable ringing busy"
     },
     {
       "lead_id": "56876521",
@@ -13998,7 +13998,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy ringing busy not reachable busy busy BUSY direct call-busy busy ringing busy"
+      "notes": "busy busy ringing busy not reachable busy busy BUSY direct call-busy busy ringing busy busy"
     },
     {
       "lead_id": "57662694",
@@ -14238,7 +14238,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy not accepting call busy busy busy direct call-busy busy busy"
+      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy"
     },
     {
       "lead_id": "57816777",
@@ -14382,7 +14382,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing busy direct call-busy cx confirmed on whatsapp want call back at 1pm discussed with owner 31 March 2025-135 cr 31 March 2026-117 cr Current year Projection-120 cr Nob- daal manufacturing unit in narela PID ROI-14-15% CX HAVING CIBIL ISSUE -689  LET ME CHECK THE AUDITED FINANCIALS TO CHECK WHETHER WE CAN PROCESS OR NOT Notes: discussed with lokesh sir and will share audited financial on whatsapp and accordingly will scheduled meeting cx will try to share documents asap"
+      "notes": "ringing busy direct call-busy cx confirmed on whatsapp want call back at 1pm discussed with owner 31 March 2025-135 cr 31 March 2026-117 cr Current year Projection-120 cr Nob- daal manufacturing unit in narela PID ROI-14-15% CX HAVING CIBIL ISSUE -689  LET ME CHECK THE AUDITED FINANCIALS TO CHECK WHETHER WE CAN PROCESS OR NOT Notes: discussed with lokesh sir and will share audited financial on whatsapp and accordingly will scheduled meeting cx will try to share documents asap busy"
     },
     {
       "lead_id": "56646141",
