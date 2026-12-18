@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 03:11:42 PM",
-  "updated_at_iso": "2026-12-18T15:11:42.363434+05:30",
+  "timestamp": "18-Dec-2026 03:26:16 PM",
+  "updated_at_iso": "2026-12-18T15:26:16.037457+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -20,8 +20,8 @@
     "cost_fl": "₹4327",
     "kylas_stages": {
       "Not Interested": 117,
-      "Not Connected (New Lead Lending)": 82,
-      "Disqualified": 57,
+      "Not Connected (New Lead Lending)": 81,
+      "Disqualified": 58,
       "Meeting Done": 78,
       "Meeting Scheduled": 32,
       "File Login on LoS": 5,
@@ -7128,7 +7128,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy busy"
     },
     {
       "lead_id": "56769664",
@@ -7272,7 +7272,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing ringing"
     },
     {
       "lead_id": "57022211",
@@ -8856,7 +8856,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
+      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
     },
     {
       "lead_id": "56402182",
@@ -11030,7 +11030,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11040,7 +11040,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ringn, ring, ring , ring call back"
+      "notes": "ring  ringn, ring, ring , ring call back 6 month vintage as per gst"
     },
     {
       "lead_id": "57082939",
@@ -11112,7 +11112,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "BUSY Discussed in Ankit (Finance) last year -20 cr current year projection-22 cr nob-flour mill manufacturing unit pitched for PID AND PAYLATER ROI-1.25% cx will share email on whatsapp and will try to do a virtual meeting on monday once received a confirmation from cx side ringing ringing cx will share the official email id on whatsapp and meeting time busy busy busy busy busy"
+      "notes": "BUSY Discussed in Ankit (Finance) last year -20 cr current year projection-22 cr nob-flour mill manufacturing unit pitched for PID AND PAYLATER ROI-1.25% cx will share email on whatsapp and will try to do a virtual meeting on monday once received a confirmation from cx side ringing ringing cx will share the official email id on whatsapp and meeting time busy busy busy busy busy busy"
     },
     {
       "lead_id": "57102747",
