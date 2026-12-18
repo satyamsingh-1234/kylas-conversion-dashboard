@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 02:38:47 PM",
-  "updated_at_iso": "2026-12-18T14:38:47.697070+05:30",
+  "timestamp": "18-Dec-2026 02:53:19 PM",
+  "updated_at_iso": "2026-12-18T14:53:19.101297+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -20,14 +20,14 @@
     "cost_fl": "₹4327",
     "kylas_stages": {
       "Not Interested": 117,
-      "Not Connected (New Lead Lending)": 81,
+      "Not Connected (New Lead Lending)": 82,
       "Disqualified": 57,
       "Meeting Done": 78,
       "Meeting Scheduled": 32,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 27,
       "Interested to Meet": 8,
-      "New Lead Lending": 8,
+      "New Lead Lending": 7,
       "Interested for KYC": 6,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -40,8 +40,8 @@
     "pid_vs_bl": {
       "pid": 379,
       "bl": 54,
-      "new_lead_total": 8,
-      "new_lead_pid": 6,
+      "new_lead_total": 7,
+      "new_lead_pid": 5,
       "new_lead_bl": 2
     }
   },
@@ -7200,7 +7200,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring,  ring ring, cx busienss petrol pump cx bto- 30cr cx busy family wedding cx back december  1st week, ring, ring"
+      "notes": "RING ring,  ring ring, cx busienss petrol pump cx bto- 30cr cx busy family wedding cx back december  1st week, ring, ring, ring"
     },
     {
       "lead_id": "56862287",
@@ -9072,7 +9072,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy ringing busy busy"
+      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy ringing busy busy busy"
     },
     {
       "lead_id": "56709472",
@@ -12168,7 +12168,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing"
+      "notes": "Ringing, ring"
     },
     {
       "lead_id": "57866567",
@@ -13128,7 +13128,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Lead sent to voice boat as 2nd lot<br>ringing<br>busy<br>ringing<br>ringing<br>ringing , ringing , Ringing"
+      "notes": "Lead sent to voice boat as 2nd lot<br>ringing<br>busy<br>ringing<br>ringing<br>ringing , ringing , Ringing , ringing"
     },
     {
       "lead_id": "56530996",
@@ -13286,7 +13286,7 @@
       "campaign": "PID_Database_25Cr_100Cr_17thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13296,7 +13296,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "ringing"
     },
     {
       "lead_id": "57112624",
@@ -13608,7 +13608,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy Direct call-busy busy busy direct call-ringing busy"
+      "notes": "busy busy Direct call-busy busy busy direct call-ringing busy busy"
     },
     {
       "lead_id": "58349972",
