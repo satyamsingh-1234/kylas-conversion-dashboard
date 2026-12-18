@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 01:59:38 PM",
-  "updated_at_iso": "2026-12-18T13:59:38.207438+05:30",
+  "timestamp": "18-Dec-2026 02:10:29 PM",
+  "updated_at_iso": "2026-12-18T14:10:29.328331+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,8 +19,8 @@
     "cost_ms": "₹793",
     "cost_fl": "₹4327",
     "kylas_stages": {
-      "Not Interested": 116,
-      "Not Connected (New Lead Lending)": 82,
+      "Not Interested": 117,
+      "Not Connected (New Lead Lending)": 81,
       "Disqualified": 57,
       "Meeting Done": 78,
       "Meeting Scheduled": 32,
@@ -4776,7 +4776,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy - cx is busy - cx is busy cx is busy - cx is busy"
+      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing No busy - cx is busy - cx is busy cx is busy - cx is busy, switchoff"
     },
     {
       "lead_id": "56638738",
@@ -7584,7 +7584,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY - CX IS BUSY , Busy"
+      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY - CX IS BUSY , Busy, ring"
     },
     {
       "lead_id": "57114220",
@@ -8592,7 +8592,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing ringing not reachable ringing"
+      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing ringing not reachable ringing busy"
     },
     {
       "lead_id": "56984199",
@@ -10248,7 +10248,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy"
+      "notes": "Busy, ring , ring"
     },
     {
       "lead_id": "56486720",
@@ -11534,7 +11534,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11544,7 +11544,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  Ringing  CALL RINGING  ringing - call disc - CX IS BUSY- cx not answering the call - CX IS BUSY- cx is busy , Ringing"
+      "notes": "ring  Ringing  CALL RINGING , ring cx ni  ringing - call disc - CX IS BUSY- cx not answering the call - CX IS BUSY- cx is busy , Ringing"
     },
     {
       "lead_id": "57865446",
@@ -13080,7 +13080,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing call disconnected due to network issue"
+      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing call disconnected due to network issue not reachable"
     },
     {
       "lead_id": "58277844",
@@ -13176,7 +13176,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING&nbsp;<br>ringing&nbsp; not reachable"
+      "notes": "RINGING&nbsp;<br>ringing&nbsp; not reachable busy"
     },
     {
       "lead_id": "56753944",
