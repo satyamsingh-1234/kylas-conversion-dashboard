@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 01:41:19 PM",
-  "updated_at_iso": "2026-12-18T13:41:19.974983+05:30",
+  "timestamp": "18-Dec-2026 01:59:38 PM",
+  "updated_at_iso": "2026-12-18T13:59:38.207438+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -9024,7 +9024,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY"
+      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY call forwarded"
     },
     {
       "lead_id": "56705029",
@@ -9288,7 +9288,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended call ended"
+      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended call ended switched off"
     },
     {
       "lead_id": "56876517",
@@ -10464,7 +10464,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing - call ringing"
+      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing - call ringing, ring"
     },
     {
       "lead_id": "56618770",
@@ -11040,7 +11040,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ringn, ring, ring , ring"
+      "notes": "ring  ringn, ring, ring , ring call back"
     },
     {
       "lead_id": "57082939",
@@ -12888,7 +12888,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RING, RING, ring"
+      "notes": "ring  RING, RING, ring, ring"
     },
     {
       "lead_id": "57923268",
