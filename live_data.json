@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 11:23:31 AM",
-  "updated_at_iso": "2026-12-18T11:23:31.056052+05:30",
+  "timestamp": "18-Dec-2026 11:37:50 AM",
+  "updated_at_iso": "2026-12-18T11:37:50.660250+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -20,14 +20,14 @@
     "cost_fl": "₹4327",
     "kylas_stages": {
       "Not Interested": 116,
-      "Not Connected (New Lead Lending)": 82,
+      "Not Connected (New Lead Lending)": 81,
       "Disqualified": 55,
       "Meeting Done": 78,
       "New Lead Lending": 9,
       "Meeting Scheduled": 32,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 27,
-      "Interested to Meet": 8,
+      "Interested to Meet": 9,
       "Interested for KYC": 6,
       "Closed Lost": 2,
       "File Login on LoS Pending": 1,
@@ -13262,7 +13262,7 @@
       "campaign": "PID_Database_25Cr_100Cr_17thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13272,7 +13272,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "voice mal"
+      "notes": "cx nature of business - petroleum so i discuss for DOD cx interested to meet on virtual call tomorrow i will share the all details on Whatsapp  email id pending"
     },
     {
       "lead_id": "57112624",
