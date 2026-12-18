@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 03:52:16 PM",
-  "updated_at_iso": "2026-12-18T15:52:16.048530+05:30",
+  "timestamp": "18-Dec-2026 04:07:12 PM",
+  "updated_at_iso": "2026-12-18T16:07:12.046776+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -8040,7 +8040,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING ring busy ringing busy busy busy busy ringing direct call- ringing busy busy busy busy"
+      "notes": "ring RING ring busy ringing busy busy busy busy ringing direct call- ringing busy busy busy busy busy"
     },
     {
       "lead_id": "57464229",
@@ -8544,7 +8544,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring, ring, RING, CALLC UT"
+      "notes": "ring  RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring, ring, RING, CALLC UT., call cut"
     },
     {
       "lead_id": "56966103",
@@ -11184,7 +11184,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing ringing busy ringing ringing ringing busy busy busy busy ringing"
+      "notes": "busy ringing ringing busy ringing ringing ringing busy busy busy busy ringing ringing"
     },
     {
       "lead_id": "57120272",
