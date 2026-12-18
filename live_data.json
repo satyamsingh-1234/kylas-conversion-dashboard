@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 05:26:15 PM",
-  "updated_at_iso": "2026-12-18T17:26:15.913170+05:30",
+  "timestamp": "18-Dec-2026 05:40:52 PM",
+  "updated_at_iso": "2026-12-18T17:40:52.782464+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -11927,7 +11927,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING call ringing CX IS BUSY cx is busy busy  ring"
+      "notes": "RINGING RINGING call ringing CX IS BUSY cx is busy busy  ring ring"
     },
     {
       "lead_id": "57866321",
@@ -12695,7 +12695,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, RING, RING, RING, RING ring"
+      "notes": "ring, RING, RING, RING, RING ring ring"
     },
     {
       "lead_id": "57888149",
@@ -13103,7 +13103,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring busy"
+      "notes": "ring busy busy"
     },
     {
       "lead_id": "56401688",
@@ -13127,7 +13127,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Lead sent to voice boat as 2nd lot<br>ringing<br>busy<br>ringing<br>ringing<br>ringing , ringing , Ringing , ringing"
+      "notes": "Lead sent to voice boat as 2nd lot<br>ringing<br>busy<br>ringing<br>ringing<br>ringing , ringing , Ringing , ringing , ringing"
     },
     {
       "lead_id": "56530996",
@@ -13295,7 +13295,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing"
+      "notes": "ringing ringing"
     },
     {
       "lead_id": "57112624",
@@ -13703,7 +13703,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "No busy No busy busy"
+      "notes": "No busy No busy busy busy"
     },
     {
       "lead_id": "58195842",
@@ -14015,7 +14015,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "just brief about the company Details cx is busy and want call back on monday RINGING ringing call received and disconnected by cx during introduction busy"
+      "notes": "just brief about the company Details cx is busy and want call back on monday RINGING ringing call received and disconnected by cx during introduction busy busy"
     },
     {
       "lead_id": "57662585",
@@ -14063,7 +14063,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "just brief about the company details and disconnected the call in between BUSY busy busy busy busy"
+      "notes": "just brief about the company details and disconnected the call in between BUSY busy busy busy busy busy busy"
     },
     {
       "lead_id": "57662695",
@@ -14135,7 +14135,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "switched off switched off switched off switched off switched off switched off switched off"
+      "notes": "switched off switched off switched off switched off switched off switched off switched off switched off"
     },
     {
       "lead_id": "57670232",
