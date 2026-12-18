@@ -1,12 +1,12 @@
 {
-  "timestamp": "18-Dec-2026 11:54:23 AM",
-  "updated_at_iso": "2026-12-18T11:54:23.866057+05:30",
+  "timestamp": "18-Dec-2026 12:09:26 PM",
+  "updated_at_iso": "2026-12-18T12:09:26.146526+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
     "delivered": "678,352",
     "delivery_rate": "62.9%",
-    "inbound_leads": 432,
+    "inbound_leads": 433,
     "ms": 131,
     "md": 99,
     "fl": 24,
@@ -20,10 +20,10 @@
     "cost_fl": "₹4327",
     "kylas_stages": {
       "Not Interested": 116,
-      "Not Connected (New Lead Lending)": 81,
-      "Disqualified": 55,
+      "Not Connected (New Lead Lending)": 80,
+      "Disqualified": 56,
       "Meeting Done": 78,
-      "New Lead Lending": 9,
+      "New Lead Lending": 10,
       "Meeting Scheduled": 32,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 27,
@@ -38,10 +38,10 @@
       "Won": 1
     },
     "pid_vs_bl": {
-      "pid": 378,
+      "pid": 379,
       "bl": 54,
-      "new_lead_total": 9,
-      "new_lead_pid": 6,
+      "new_lead_total": 10,
+      "new_lead_pid": 7,
       "new_lead_bl": 3
     }
   },
@@ -51,12 +51,12 @@
     "nov": {
       "sent": 264391,
       "deliv": 166695,
-      "leads": 176,
+      "leads": 177,
       "ms": 44,
       "md": 29,
       "fl": 6,
       "cost": 21306,
-      "cpl": 121,
+      "cpl": 120,
       "deliv_rate": 63.0,
       "cost_fl": 3551
     },
@@ -73,7 +73,7 @@
       "cost_fl": 4585
     },
     "growth": {
-      "leads": "+-31.2%",
+      "leads": "+-30.9%",
       "ms": "+-49.4%",
       "fl": "+-66.7%",
       "deliv": "+-67.4%"
@@ -87,7 +87,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 176,
+          "leads": 177,
           "ms": 44,
           "md": 29,
           "fl": 6
@@ -107,7 +107,7 @@
           "fl": 10
         },
         "SMS": {
-          "leads": 284,
+          "leads": 285,
           "ms": 78,
           "md": 55,
           "fl": 14
@@ -139,7 +139,7 @@
       },
       {
         "camp_name": "PID_Database_25Cr_100Cr_17thDec26",
-        "leads": 16,
+        "leads": 17,
         "ms": 3,
         "md": 0,
         "fl": 0,
@@ -2307,7 +2307,7 @@
       "sent": 62987,
       "delivered": 31222,
       "cost": 4683.0,
-      "leads": 16,
+      "leads": 17,
       "ms": 3,
       "md": 0,
       "fl": 0,
@@ -4407,7 +4407,7 @@
         "sent": 62987,
         "delivered": 31222,
         "cost": 4683.0,
-        "leads": 16,
+        "leads": 17,
         "ms": 3,
         "md": 0,
         "fl": 0,
@@ -10046,7 +10046,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10056,7 +10056,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ringing&nbsp;, ring, ring, ring, ring"
+      "notes": "ring  ringing&nbsp;, ring, ring, ring, ring, ring cx jwellery business np"
     },
     {
       "lead_id": "56395509",
@@ -10368,7 +10368,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING"
+      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING, ring"
     },
     {
       "lead_id": "56500030",
@@ -13273,6 +13273,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "cx nature of business - petroleum so i discuss for DOD cx interested to meet on virtual call tomorrow i will share the all details on Whatsapp  email id pending"
+    },
+    {
+      "lead_id": "57080612",
+      "lsq_id": "",
+      "name": "Ajay Aggarwal .",
+      "phone": "—",
+      "company": "A.S. FOOD PRODUCTS",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Database_25Cr_100Cr_17thDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
     },
     {
       "lead_id": "57112624",
