@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 04:27:17 PM",
-  "updated_at_iso": "2026-12-18T16:27:17.068392+05:30",
+  "timestamp": "18-Dec-2026 04:42:00 PM",
+  "updated_at_iso": "2026-12-18T16:42:00.163478+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,13 +19,13 @@
     "cost_ms": "₹793",
     "cost_fl": "₹4327",
     "kylas_stages": {
-      "Not Interested": 118,
+      "Not Interested": 119,
       "Not Connected (New Lead Lending)": 80,
       "Disqualified": 58,
       "Meeting Done": 78,
       "Meeting Scheduled": 32,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 26,
+      "In Discussion (Lending)": 25,
       "Interested to Meet": 8,
       "New Lead Lending": 7,
       "Interested for KYC": 6,
@@ -6517,7 +6517,7 @@
       "campaign": "LSQ_BL_10Cr_24Cr_Workable_23rdNov26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -6527,7 +6527,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx is not interested for roi cx want roi 12 to 13 % but cx is tournover is 7 cr   busy cx side call dis"
+      "notes": "cx is not interested for roi cx want roi 12 to 13 % but cx is tournover is 7 cr   busy cx side call dis not interested"
     },
     {
       "lead_id": "57434457",
