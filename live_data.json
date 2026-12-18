@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 10:32:18 AM",
-  "updated_at_iso": "2026-12-18T10:32:18.433852+05:30",
+  "timestamp": "18-Dec-2026 10:56:47 AM",
+  "updated_at_iso": "2026-12-18T10:56:47.770417+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -13392,7 +13392,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX ROI WANT 10%"
+      "notes": "CX ROI WANT 10% ] CALL RINGING -"
     },
     {
       "lead_id": "58512008",
