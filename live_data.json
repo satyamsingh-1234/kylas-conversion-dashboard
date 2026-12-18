@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 05:52:50 PM",
-  "updated_at_iso": "2026-12-18T17:52:50.054248+05:30",
+  "timestamp": "18-Dec-2026 06:07:31 PM",
+  "updated_at_iso": "2026-12-18T18:07:31.620934+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -22,10 +22,10 @@
       "Not Interested": 121,
       "Disqualified": 58,
       "Meeting Done": 78,
-      "Not Connected (New Lead Lending)": 77,
+      "Not Connected (New Lead Lending)": 76,
       "Meeting Scheduled": 32,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 26,
+      "In Discussion (Lending)": 27,
       "Interested to Meet": 8,
       "New Lead Lending": 7,
       "Interested for KYC": 6,
@@ -9368,12 +9368,12 @@
       "phone": "9108685036",
       "company": "Khanal Foods Private Limited",
       "turnover": "₹25 – 100 Cr",
-      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "turnover_bucket": "₹50 Cr – ₹100 Cr",
       "channel": "EMAIL",
       "campaign": "LSQ_Mumbai_25Cr_4thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -9383,7 +9383,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable busy call ended not reachable not reachable BUSY DIRECT CALL- RINGING ringing not reachable ringing busy not reachable not reachable"
+      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable busy call ended not reachable not reachable BUSY DIRECT CALL- RINGING ringing not reachable ringing busy not reachable not reachable Direct call last year turnover-80 cr nob- pet foods cx want call back on monday at 12pm"
     },
     {
       "lead_id": "56876521",
