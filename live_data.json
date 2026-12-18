@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 05:40:52 PM",
-  "updated_at_iso": "2026-12-18T17:40:52.782464+05:30",
+  "timestamp": "18-Dec-2026 05:52:50 PM",
+  "updated_at_iso": "2026-12-18T17:52:50.054248+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,13 +19,13 @@
     "cost_ms": "₹793",
     "cost_fl": "₹4327",
     "kylas_stages": {
-      "Not Interested": 120,
+      "Not Interested": 121,
       "Disqualified": 58,
       "Meeting Done": 78,
-      "Not Connected (New Lead Lending)": 79,
+      "Not Connected (New Lead Lending)": 77,
       "Meeting Scheduled": 32,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 25,
+      "In Discussion (Lending)": 26,
       "Interested to Meet": 8,
       "New Lead Lending": 7,
       "Interested for KYC": 6,
@@ -7127,7 +7127,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy busy busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy busy busy direct call- busy"
     },
     {
       "lead_id": "56769664",
@@ -8029,7 +8029,7 @@
       "campaign": "LSQ_Final_Workable_25Cr_16thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -8039,7 +8039,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING ring busy ringing busy busy busy busy ringing direct call- ringing busy busy busy busy busy"
+      "notes": "ring RING ring busy ringing busy busy busy busy ringing direct call- ringing busy busy busy busy busy direct call- during introduction cx told not interested and disconnected the call"
     },
     {
       "lead_id": "57464229",
@@ -8327,7 +8327,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy busy ringing busy"
+      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy busy ringing busy direct call-ringing"
     },
     {
       "lead_id": "56423000",
@@ -11173,7 +11173,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11183,7 +11183,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing ringing busy ringing ringing ringing busy busy busy busy ringing ringing"
+      "notes": "busy ringing ringing busy ringing ringing ringing busy busy busy busy ringing ringing direct call- cx is on the way and want call back after 1 hrs"
     },
     {
       "lead_id": "57120272",
@@ -11759,7 +11759,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Number busy switch off - cx not answering the call - call ringing - call ringing - ring"
+      "notes": "Number busy switch off - cx not answering the call - call ringing - call ringing - ring busy"
     },
     {
       "lead_id": "57865589",
@@ -13727,7 +13727,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring Tamil Language required Tamil Language required"
+      "notes": "Ring Tamil Language required Tamil Language required ring"
     },
     {
       "lead_id": "58196057",
