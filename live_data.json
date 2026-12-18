@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 06:07:31 PM",
-  "updated_at_iso": "2026-12-18T18:07:31.620934+05:30",
+  "timestamp": "18-Dec-2026 06:25:28 PM",
+  "updated_at_iso": "2026-12-18T18:25:28.148826+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -22,10 +22,10 @@
       "Not Interested": 121,
       "Disqualified": 58,
       "Meeting Done": 78,
-      "Not Connected (New Lead Lending)": 76,
+      "Not Connected (New Lead Lending)": 75,
       "Meeting Scheduled": 32,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 27,
+      "In Discussion (Lending)": 28,
       "Interested to Meet": 8,
       "New Lead Lending": 7,
       "Interested for KYC": 6,
@@ -6599,7 +6599,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off"
+      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off switched off"
     },
     {
       "lead_id": "56395472",
@@ -7271,7 +7271,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing ringing"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing ringing busy"
     },
     {
       "lead_id": "57022211",
@@ -8207,7 +8207,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing"
+      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing ringing"
     },
     {
       "lead_id": "56671501",
@@ -8245,7 +8245,7 @@
       "campaign": "LSQ_Final_Workable_25Cr_24thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -8255,7 +8255,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded"
+      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm"
     },
     {
       "lead_id": "56770512",
@@ -8831,7 +8831,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call received and disconnected by cx during introductions ringing ringing not reachable call received and disconnected by cx during introduction call forwarded call received and disconnected by cx during introductions call received and disconnected by cx during introductions ringing ringing RINGING RINGING busy direct call- call received and disconnected by cx during introduction ringing ringing ringing ringing not reachable"
+      "notes": "ringing call received and disconnected by cx during introductions ringing ringing not reachable call received and disconnected by cx during introduction call forwarded call received and disconnected by cx during introductions call received and disconnected by cx during introductions ringing ringing RINGING RINGING busy direct call- call received and disconnected by cx during introduction ringing ringing ringing ringing not reachable not reachable"
     },
     {
       "lead_id": "57200143",
@@ -8855,7 +8855,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
+      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
     },
     {
       "lead_id": "56402182",
@@ -9023,7 +9023,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY call forwarded"
+      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY call forwarded busy"
     },
     {
       "lead_id": "56705029",
@@ -11111,7 +11111,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "BUSY Discussed in Ankit (Finance) last year -20 cr current year projection-22 cr nob-flour mill manufacturing unit pitched for PID AND PAYLATER ROI-1.25% cx will share email on whatsapp and will try to do a virtual meeting on monday once received a confirmation from cx side ringing ringing cx will share the official email id on whatsapp and meeting time busy busy busy busy busy busy"
+      "notes": "BUSY Discussed in Ankit (Finance) last year -20 cr current year projection-22 cr nob-flour mill manufacturing unit pitched for PID AND PAYLATER ROI-1.25% cx will share email on whatsapp and will try to do a virtual meeting on monday once received a confirmation from cx side ringing ringing cx will share the official email id on whatsapp and meeting time busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "57102747",
@@ -12383,7 +12383,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introductions ringing ringing busy ringing busy ringing ringing ringing busy"
+      "notes": "call received and disconnected by cx during introductions ringing ringing busy ringing busy ringing ringing ringing busy ringing"
     },
     {
       "lead_id": "57868280",
@@ -13631,7 +13631,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call ended number not on whatsapp call ended call ended call ended call ended"
+      "notes": "call ended number not on whatsapp call ended call ended call ended call ended call ended"
     },
     {
       "lead_id": "57061303",
