@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 01:26:48 PM",
-  "updated_at_iso": "2026-12-18T13:26:48.575527+05:30",
+  "timestamp": "18-Dec-2026 01:41:19 PM",
+  "updated_at_iso": "2026-12-18T13:41:19.974983+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -20,8 +20,8 @@
     "cost_fl": "₹4327",
     "kylas_stages": {
       "Not Interested": 116,
-      "Not Connected (New Lead Lending)": 83,
-      "Disqualified": 56,
+      "Not Connected (New Lead Lending)": 82,
+      "Disqualified": 57,
       "Meeting Done": 78,
       "Meeting Scheduled": 32,
       "File Login on LoS": 5,
@@ -13200,7 +13200,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy"
+      "notes": "busy call forwarded"
     },
     {
       "lead_id": "56754671",
@@ -13502,7 +13502,7 @@
       "campaign": "PID_Database_25Cr_100Cr_17thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13512,7 +13512,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "import-domestic- 100 %  70:30 - russia saudi arabiaN  24-25 -45 CR 25-26- 22 CR  CC-2.5 CR -AXIS BANK -  DIP IN TURNOVER RECENTLY START LLP FIRM 6MONTHS BACK"
+      "notes": "import-domestic- 100 %  70:30 - russia saudi arabiaN  24-25 -45 CR 25-26- 22 CR  CC-2.5 CR -AXIS BANK -  DIP IN TURNOVER RECENTLY START LLP FIRM 6MONTHS BACK dip in turnover"
     },
     {
       "lead_id": "56394964",
@@ -14280,7 +14280,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy"
+      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy"
     },
     {
       "lead_id": "57816777",
