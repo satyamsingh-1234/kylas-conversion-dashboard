@@ -1,6 +1,6 @@
 {
-  "timestamp": "19-Dec-2026 03:07:57 PM",
-  "updated_at_iso": "2026-12-19T15:07:57.308139+05:30",
+  "timestamp": "19-Dec-2026 03:23:01 PM",
+  "updated_at_iso": "2026-12-19T15:23:01.864155+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -8,10 +8,10 @@
     "delivery_rate": "62.9%",
     "inbound_leads": 433,
     "ms": 131,
-    "md": 101,
+    "md": 102,
     "fl": 24,
     "meeting_scheduled": 131,
-    "meeting_done": 101,
+    "meeting_done": 102,
     "file_login": 24,
     "total_spend": "₹103,844",
     "total_cost": 103844,
@@ -21,9 +21,9 @@
     "kylas_stages": {
       "Not Interested": 124,
       "Disqualified": 60,
-      "Meeting Done": 80,
+      "Meeting Done": 81,
       "Not Connected (New Lead Lending)": 70,
-      "Meeting Scheduled": 30,
+      "Meeting Scheduled": 29,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 28,
       "Interested to Meet": 7,
@@ -52,7 +52,7 @@
       "deliv": 166695,
       "leads": 177,
       "ms": 44,
-      "md": 31,
+      "md": 32,
       "fl": 6,
       "cost": 21306,
       "cpl": 120,
@@ -88,7 +88,7 @@
         "SMS": {
           "leads": 177,
           "ms": 44,
-          "md": 31,
+          "md": 32,
           "fl": 6
         },
         "WHATSAPP": {
@@ -108,7 +108,7 @@
         "SMS": {
           "leads": 285,
           "ms": 78,
-          "md": 57,
+          "md": 58,
           "fl": 14
         },
         "WHATSAPP": {
@@ -124,7 +124,7 @@
         "camp_name": "PID_CP_Database_25Cr_3rdDec26",
         "leads": 129,
         "ms": 33,
-        "md": 26,
+        "md": 27,
         "fl": 5,
         "channel": "SMS",
         "date": "3rdDec26",
@@ -8207,7 +8207,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing ringing"
+      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing ringing busy"
     },
     {
       "lead_id": "56671501",
@@ -8831,7 +8831,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call received and disconnected by cx during introductions ringing ringing not reachable call received and disconnected by cx during introduction call forwarded call received and disconnected by cx during introductions call received and disconnected by cx during introductions ringing ringing RINGING RINGING busy direct call- call received and disconnected by cx during introduction ringing ringing ringing ringing not reachable not reachable ringing"
+      "notes": "ringing call received and disconnected by cx during introductions ringing ringing not reachable call received and disconnected by cx during introduction call forwarded call received and disconnected by cx during introductions call received and disconnected by cx during introductions ringing ringing RINGING RINGING busy direct call- call received and disconnected by cx during introduction ringing ringing ringing ringing not reachable not reachable ringing ringing"
     },
     {
       "lead_id": "57200143",
@@ -10429,12 +10429,12 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-15 14:00:00",
-      "meet_done": "",
+      "meet_done": "2026-12-11 15:30:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -12383,7 +12383,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introductions ringing ringing busy ringing busy ringing ringing ringing busy ringing"
+      "notes": "call received and disconnected by cx during introductions ringing ringing busy ringing busy ringing ringing ringing busy ringing ringing"
     },
     {
       "lead_id": "57868280",
