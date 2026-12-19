@@ -1,6 +1,6 @@
 {
-  "timestamp": "18-Dec-2026 06:56:04 PM",
-  "updated_at_iso": "2026-12-18T18:56:04.256430+05:30",
+  "timestamp": "19-Dec-2026 10:26:31 AM",
+  "updated_at_iso": "2026-12-19T10:26:31.651931+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -8,10 +8,10 @@
     "delivery_rate": "62.9%",
     "inbound_leads": 433,
     "ms": 131,
-    "md": 99,
+    "md": 101,
     "fl": 24,
     "meeting_scheduled": 131,
-    "meeting_done": 99,
+    "meeting_done": 101,
     "file_login": 24,
     "total_spend": "₹103,844",
     "total_cost": 103844,
@@ -21,9 +21,9 @@
     "kylas_stages": {
       "Not Interested": 121,
       "Disqualified": 58,
-      "Meeting Done": 78,
+      "Meeting Done": 80,
       "Not Connected (New Lead Lending)": 75,
-      "Meeting Scheduled": 32,
+      "Meeting Scheduled": 30,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 28,
       "Interested to Meet": 8,
@@ -52,7 +52,7 @@
       "deliv": 166695,
       "leads": 177,
       "ms": 44,
-      "md": 29,
+      "md": 31,
       "fl": 6,
       "cost": 21306,
       "cpl": 120,
@@ -88,7 +88,7 @@
         "SMS": {
           "leads": 177,
           "ms": 44,
-          "md": 29,
+          "md": 31,
           "fl": 6
         },
         "WHATSAPP": {
@@ -108,7 +108,7 @@
         "SMS": {
           "leads": 285,
           "ms": 78,
-          "md": 55,
+          "md": 57,
           "fl": 14
         },
         "WHATSAPP": {
@@ -124,7 +124,7 @@
         "camp_name": "PID_CP_Database_25Cr_3rdDec26",
         "leads": 129,
         "ms": 33,
-        "md": 25,
+        "md": 26,
         "fl": 5,
         "channel": "SMS",
         "date": "3rdDec26",
@@ -140,7 +140,7 @@
         "camp_name": "PID_Database_25Cr_100Cr_17thDec26",
         "leads": 17,
         "ms": 3,
-        "md": 0,
+        "md": 1,
         "fl": 0,
         "channel": "SMS",
         "date": "",
@@ -2308,7 +2308,7 @@
       "cost": 4683.0,
       "leads": 17,
       "ms": 3,
-      "md": 0,
+      "md": 1,
       "fl": 0,
       "completed": "NO",
       "campaign_live": "Yes",
@@ -4408,7 +4408,7 @@
         "cost": 4683.0,
         "leads": 17,
         "ms": 3,
-        "md": 0,
+        "md": 1,
         "fl": 0,
         "completed": "NO",
         "campaign_live": "Yes",
@@ -9047,7 +9047,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing not reachable ringing busy CX TOLD I AM IN GOLF COURSE AND NOT SHARE CALL BACK TIME AND DISCONNECTED THE CALL busy ,Ringing busy ringing ringing ringing direct call- cx is playing golf and disconnected the call ringing busy on another call RINGING RINGING RINGING RINGING ringing busy ringing direct call- ringing ringing ringing ringing ringing busy busy busy"
+      "notes": "ringing not reachable ringing busy CX TOLD I AM IN GOLF COURSE AND NOT SHARE CALL BACK TIME AND DISCONNECTED THE CALL busy ,Ringing busy ringing ringing ringing direct call- cx is playing golf and disconnected the call ringing busy on another call RINGING RINGING RINGING RINGING ringing busy ringing direct call- ringing ringing ringing ringing ringing busy busy busy busy"
     },
     {
       "lead_id": "56708804",
@@ -9287,7 +9287,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended call ended switched off"
+      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended call ended switched off switched off"
     },
     {
       "lead_id": "56876517",
@@ -10645,12 +10645,12 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-16 11:00:00",
-      "meet_done": "",
+      "meet_done": "2026-12-18 08:00:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -13079,7 +13079,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing call disconnected due to network issue not reachable"
+      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing call disconnected due to network issue not reachable cx is not comfortable on call to discuss and told will visit our office and shared details to srinivas"
     },
     {
       "lead_id": "58277844",
@@ -13141,12 +13141,12 @@
       "campaign": "PID_Database_25Cr_100Cr_17thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-18 11:00:00",
-      "meet_done": "",
+      "meet_done": "2026-12-18 13:30:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -13199,7 +13199,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy call forwarded"
+      "notes": "busy call forwarded not reachable"
     },
     {
       "lead_id": "56754671",
@@ -14279,7 +14279,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy"
+      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy busy not accepting call"
     },
     {
       "lead_id": "57816777",
