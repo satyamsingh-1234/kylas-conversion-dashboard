@@ -1,6 +1,6 @@
 {
-  "timestamp": "19-Dec-2026 02:37:53 PM",
-  "updated_at_iso": "2026-12-19T14:37:53.009003+05:30",
+  "timestamp": "19-Dec-2026 02:52:50 PM",
+  "updated_at_iso": "2026-12-19T14:52:50.148045+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -8327,7 +8327,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy busy ringing busy direct call-ringing"
+      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy busy ringing busy direct call-ringing ringing"
     },
     {
       "lead_id": "56423000",
@@ -9815,7 +9815,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring, ring  RIING  RING RING ring RING, ring, ring, ring, ring, ring, RING"
+      "notes": "ring ring, ring  RIING  RING RING ring RING, ring, ring, ring, ring, ring, RING, RING"
     },
     {
       "lead_id": "56872016",
@@ -10463,7 +10463,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing - call ringing, ring"
+      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing - call ringing, ring, RING"
     },
     {
       "lead_id": "56618770",
@@ -11519,7 +11519,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "v-mail  ring, ring, ring, ring, ring,not reach"
+      "notes": "v-mail  ring, ring, ring, ring, ring,not reach, RING"
     },
     {
       "lead_id": "57865441",
@@ -14159,7 +14159,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, RING , RING, call back, ring, ring"
+      "notes": "RING, RING , RING, call back, ring, ring, CALL CUT"
     },
     {
       "lead_id": "57691617",
@@ -14375,7 +14375,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing ringing ringing ringing ringing ringing not reachable"
+      "notes": "busy ringing ringing ringing ringing ringing ringing not reachable not reachable"
     },
     {
       "lead_id": "57978186",
