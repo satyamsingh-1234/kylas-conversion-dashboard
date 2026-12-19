@@ -1,6 +1,6 @@
 {
-  "timestamp": "19-Dec-2026 01:24:51 PM",
-  "updated_at_iso": "2026-12-19T13:24:51.628725+05:30",
+  "timestamp": "19-Dec-2026 01:37:43 PM",
+  "updated_at_iso": "2026-12-19T13:37:43.618068+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,10 +19,10 @@
     "cost_ms": "₹793",
     "cost_fl": "₹4327",
     "kylas_stages": {
-      "Not Interested": 122,
+      "Not Interested": 123,
       "Disqualified": 58,
       "Meeting Done": 80,
-      "Not Connected (New Lead Lending)": 73,
+      "Not Connected (New Lead Lending)": 72,
       "Meeting Scheduled": 30,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 28,
@@ -8255,7 +8255,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm"
+      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm not reachable"
     },
     {
       "lead_id": "56770512",
@@ -11135,7 +11135,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "steel trading  bto- 29cr ........ projection 31cr ....... propritership firm cx pitch pid and pay later cvx interested for kyc DETAILS SHARE ON MAIL, ring, ring, ring, RING call back"
+      "notes": "steel trading  bto- 29cr ........ projection 31cr ....... propritership firm cx pitch pid and pay later cvx interested for kyc DETAILS SHARE ON MAIL, ring, ring, ring, RING call back, CALL BACK AFTER 4 DAYS"
     },
     {
       "lead_id": "57116898",
@@ -12157,7 +12157,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -12167,7 +12167,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing, ring"
+      "notes": "Ringing, ring, RING, NI"
     },
     {
       "lead_id": "57866567",
