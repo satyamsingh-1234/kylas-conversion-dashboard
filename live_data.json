@@ -1,6 +1,6 @@
 {
-  "timestamp": "19-Dec-2026 10:54:01 AM",
-  "updated_at_iso": "2026-12-19T10:54:01.400111+05:30",
+  "timestamp": "19-Dec-2026 11:10:44 AM",
+  "updated_at_iso": "2026-12-19T11:10:44.637056+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -5999,7 +5999,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING busy  RINGING -CX DISCONNECT THE CALL ` RINGING ringing - switch off - cx not answering the call -cx is busy - cx is busy busy"
+      "notes": "RINGING RINGING busy  RINGING -CX DISCONNECT THE CALL ` RINGING ringing - switch off - cx not answering the call -cx is busy - cx is busy busy   RINGING"
     },
     {
       "lead_id": "56552942",
@@ -10079,7 +10079,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX CUT THE CALL -&nbsp;<br>ringing<br>ringing<br>ringing<br>call dscnctd , ringing ring ring"
+      "notes": "CX CUT THE CALL -&nbsp;<br>ringing<br>ringing<br>ringing<br>call dscnctd , ringing ring ring busy"
     },
     {
       "lead_id": "56395658",
@@ -11759,7 +11759,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Number busy switch off - cx not answering the call - call ringing - call ringing - ring busy"
+      "notes": "Number busy switch off - cx not answering the call - call ringing - call ringing - ring busy  busy"
     },
     {
       "lead_id": "57865589",
@@ -12143,7 +12143,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing Ringing CX IS BUSY - CX IS BUSY - cx is busy - call ringing  ring ring"
+      "notes": "Ringing Ringing CX IS BUSY - CX IS BUSY - cx is busy - call ringing  ring ring   ring"
     },
     {
       "lead_id": "57866550",
@@ -13103,7 +13103,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring busy busy"
+      "notes": "ring busy busy   ring"
     },
     {
       "lead_id": "56401688",
@@ -13703,7 +13703,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "No busy No busy busy busy"
+      "notes": "No busy No busy busy busy  busy"
     },
     {
       "lead_id": "58195842",
@@ -14063,7 +14063,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "just brief about the company details and disconnected the call in between BUSY busy busy busy busy busy busy"
+      "notes": "just brief about the company details and disconnected the call in between BUSY busy busy busy busy busy busy    busy"
     },
     {
       "lead_id": "57662695",
@@ -14591,7 +14591,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring out of service Call drop ring busy"
+      "notes": "ring out of service Call drop ring busy   ring"
     },
     {
       "lead_id": "58220739",
