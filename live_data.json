@@ -1,6 +1,6 @@
 {
-  "timestamp": "19-Dec-2026 11:37:24 AM",
-  "updated_at_iso": "2026-12-19T11:37:24.308452+05:30",
+  "timestamp": "19-Dec-2026 11:52:14 AM",
+  "updated_at_iso": "2026-12-19T11:52:14.920731+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -7127,7 +7127,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy busy busy direct call- busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy busy busy direct call- busy not reachable"
     },
     {
       "lead_id": "56769664",
@@ -10367,7 +10367,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING, ring"
+      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING, ring, RING"
     },
     {
       "lead_id": "56500030",
@@ -11375,7 +11375,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back cx want call back on friday busy"
+      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back cx want call back on friday busy ringing"
     },
     {
       "lead_id": "57864916",
@@ -11927,7 +11927,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING RINGING call ringing CX IS BUSY cx is busy busy  ring ring"
+      "notes": "RINGING RINGING call ringing CX IS BUSY cx is busy busy  ring ring  busy"
     },
     {
       "lead_id": "57866321",
@@ -12695,7 +12695,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, RING, RING, RING, RING ring ring"
+      "notes": "ring, RING, RING, RING, RING ring ring  busy"
     },
     {
       "lead_id": "57888149",
@@ -13295,7 +13295,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing"
+      "notes": "ringing ringing ringing"
     },
     {
       "lead_id": "57112624",
@@ -13727,7 +13727,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring Tamil Language required Tamil Language required ring"
+      "notes": "Ring Tamil Language required Tamil Language required ring switch off"
     },
     {
       "lead_id": "58196057",
@@ -14135,7 +14135,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "switched off switched off switched off switched off switched off switched off switched off switched off"
+      "notes": "switched off switched off switched off switched off switched off switched off switched off switched off switched off"
     },
     {
       "lead_id": "57670232",
@@ -14423,7 +14423,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing busy direct call-busy cx confirmed on whatsapp want call back at 1pm discussed with owner 31 March 2025-135 cr 31 March 2026-117 cr Current year Projection-120 cr Nob- daal manufacturing unit in narela PID ROI-14-15% CX HAVING CIBIL ISSUE -689  LET ME CHECK THE AUDITED FINANCIALS TO CHECK WHETHER WE CAN PROCESS OR NOT Notes: discussed with lokesh sir and will share audited financial on whatsapp and accordingly will scheduled meeting cx will try to share documents asap busy busy"
+      "notes": "ringing busy direct call-busy cx confirmed on whatsapp want call back at 1pm discussed with owner 31 March 2025-135 cr 31 March 2026-117 cr Current year Projection-120 cr Nob- daal manufacturing unit in narela PID ROI-14-15% CX HAVING CIBIL ISSUE -689  LET ME CHECK THE AUDITED FINANCIALS TO CHECK WHETHER WE CAN PROCESS OR NOT Notes: discussed with lokesh sir and will share audited financial on whatsapp and accordingly will scheduled meeting cx will try to share documents asap busy busy busy"
     },
     {
       "lead_id": "56646141",
@@ -14783,7 +14783,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Discussed with Abhishek 31 March 2026-380 cr current year Projection-400 cr Nob- MANUFACTURING OF TRUNKS, SUIT-CASES, VANITY-CASES, EXECUTIVE- CASES, BRIEF-CASES, SCHOOL SATCHELS, SPECTACLE CASES, Product- Vendor financing rating-BBB Discussed with rahul sir and awaiting for confirmation on whatsapp for virtual meeting CALL FORWARDED call forwarded"
+      "notes": "Discussed with Abhishek 31 March 2026-380 cr current year Projection-400 cr Nob- MANUFACTURING OF TRUNKS, SUIT-CASES, VANITY-CASES, EXECUTIVE- CASES, BRIEF-CASES, SCHOOL SATCHELS, SPECTACLE CASES, Product- Vendor financing rating-BBB Discussed with rahul sir and awaiting for confirmation on whatsapp for virtual meeting CALL FORWARDED call forwarded call ended"
     },
     {
       "lead_id": "57464083",
