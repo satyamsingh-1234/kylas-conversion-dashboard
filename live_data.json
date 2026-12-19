@@ -1,6 +1,6 @@
 {
-  "timestamp": "19-Dec-2026 10:39:39 AM",
-  "updated_at_iso": "2026-12-19T10:39:39.322126+05:30",
+  "timestamp": "19-Dec-2026 10:54:01 AM",
+  "updated_at_iso": "2026-12-19T10:54:01.400111+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,10 +19,10 @@
     "cost_ms": "₹793",
     "cost_fl": "₹4327",
     "kylas_stages": {
-      "Not Interested": 121,
+      "Not Interested": 122,
       "Disqualified": 58,
       "Meeting Done": 80,
-      "Not Connected (New Lead Lending)": 75,
+      "Not Connected (New Lead Lending)": 73,
       "Meeting Scheduled": 30,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 28,
@@ -30,7 +30,7 @@
       "New Lead Lending": 7,
       "Interested for KYC": 6,
       "Closed Lost": 2,
-      "Future Lead": 8,
+      "Future Lead": 9,
       "File Login on LoS Pending": 1,
       "Not interested": 2,
       "Renewal": 1,
@@ -7847,7 +7847,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing RINGING busy ringing ringing busy ringing"
+      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing RINGING busy ringing ringing busy ringing busy"
     },
     {
       "lead_id": "56715697",
@@ -8135,7 +8135,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring busy on another call ring  call disconnected due to network issue ringing ringing voive issue  ring"
+      "notes": "ring busy on another call ring  call disconnected due to network issue ringing ringing voive issue  ring   busy"
     },
     {
       "lead_id": "57325072",
@@ -9719,7 +9719,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY busy busy busy busy busy busy on another call busy ringing ringing"
+      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY busy busy busy busy busy busy on another call busy ringing ringing ringing"
     },
     {
       "lead_id": "56861429",
@@ -11399,7 +11399,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable"
+      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable not reachable"
     },
     {
       "lead_id": "57864988",
@@ -12071,7 +12071,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX CALL RINGING - CALL RINGING - CX IS BUSY - CX DISCONNECT THE CALL -CX NUMBER IS BUSY   busy busy"
+      "notes": "CX CALL RINGING - CALL RINGING - CX IS BUSY - CX DISCONNECT THE CALL -CX NUMBER IS BUSY   busy busy   busy"
     },
     {
       "lead_id": "57866439",
@@ -14005,7 +14005,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -14015,7 +14015,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "just brief about the company Details cx is busy and want call back on monday RINGING ringing call received and disconnected by cx during introduction busy busy"
+      "notes": "just brief about the company Details cx is busy and want call back on monday RINGING ringing call received and disconnected by cx during introduction busy busy not interested"
     },
     {
       "lead_id": "57662585",
@@ -14087,7 +14087,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing RINGING incoming not received incoming not received incoming not received incoming not received"
+      "notes": "ringing RINGING incoming not received incoming not received incoming not received incoming not received incoming not received"
     },
     {
       "lead_id": "57662929",
@@ -14317,7 +14317,7 @@
       "campaign": "PID_Industry_DB_27thNov26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Future Lead",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -14327,7 +14327,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RING, RING, RING, RING, RING, RING, RING"
+      "notes": "ring  RING, RING, RING, RING, RING, RING, RING, ring"
     },
     {
       "lead_id": "57816823",
