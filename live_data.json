@@ -1,6 +1,6 @@
 {
-  "timestamp": "19-Dec-2026 01:53:01 PM",
-  "updated_at_iso": "2026-12-19T13:53:01.403971+05:30",
+  "timestamp": "19-Dec-2026 02:07:54 PM",
+  "updated_at_iso": "2026-12-19T14:07:54.759488+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -20,13 +20,13 @@
     "cost_fl": "₹4327",
     "kylas_stages": {
       "Not Interested": 124,
-      "Disqualified": 58,
+      "Disqualified": 59,
       "Meeting Done": 80,
       "Not Connected (New Lead Lending)": 71,
       "Meeting Scheduled": 30,
       "File Login on LoS": 5,
       "In Discussion (Lending)": 28,
-      "Interested to Meet": 8,
+      "Interested to Meet": 7,
       "New Lead Lending": 7,
       "Interested for KYC": 6,
       "Closed Lost": 2,
@@ -7583,7 +7583,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY - CX IS BUSY , Busy, ring"
+      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY - CX IS BUSY , Busy, ring, RING"
     },
     {
       "lead_id": "57114220",
@@ -10247,7 +10247,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy, ring , ring"
+      "notes": "Busy, ring , ring, RING"
     },
     {
       "lead_id": "56486720",
@@ -11245,7 +11245,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Interested to Meet",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11255,7 +11255,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "As discuss with laxmikant for pid cx business manufacturing cx interested for kyc, ring, ring, ring, docs complete"
+      "notes": "As discuss with laxmikant for pid cx business manufacturing cx interested for kyc, ring, ring, ring, docs complete.. CX LAST 6 MONTH 15+ ENQUARY CASE ALREADY LOGIN MASS AND ADITYA BIRLA CX NOT DUABLE LENDER NOT COMFORTABLE CX RUNNING CC LIMIT 10CR INDIAN BANK"
     },
     {
       "lead_id": "57258244",
@@ -12887,7 +12887,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RING, RING, ring, ring"
+      "notes": "ring  RING, RING, ring, ring,  RING"
     },
     {
       "lead_id": "57923268",
@@ -13055,7 +13055,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring cx business trading bto-60cr ........cx out of city call back after 4days 15dec, ring"
+      "notes": "ring cx business trading bto-60cr ........cx out of city call , RING back after 4days 15dec, ring"
     },
     {
       "lead_id": "58249259",
