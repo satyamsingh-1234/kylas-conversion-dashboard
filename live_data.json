@@ -1,47 +1,46 @@
 {
-  "timestamp": "24-Dec-2026 01:55:35 PM",
-  "updated_at_iso": "2026-12-24T13:55:35.414459+05:30",
+  "timestamp": "26-Dec-2026 02:39:29 PM",
+  "updated_at_iso": "2026-12-26T14:39:29.724505+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
     "delivered": "678,352",
     "delivery_rate": "62.9%",
-    "inbound_leads": 478,
-    "ms": 139,
-    "md": 111,
-    "fl": 26,
-    "meeting_scheduled": 139,
-    "meeting_done": 111,
-    "file_login": 26,
+    "inbound_leads": 479,
+    "ms": 141,
+    "md": 112,
+    "fl": 27,
+    "meeting_scheduled": 141,
+    "meeting_done": 112,
+    "file_login": 27,
     "total_spend": "₹103,844",
     "total_cost": 103844,
     "cpl": "₹217",
-    "cost_ms": "₹747",
-    "cost_fl": "₹3994",
+    "cost_ms": "₹736",
+    "cost_fl": "₹3846",
     "kylas_stages": {
-      "Not Interested": 141,
+      "Not Interested": 144,
       "Disqualified": 69,
-      "Meeting Done": 87,
-      "Meeting Scheduled": 28,
-      "Not Connected (New Lead Lending)": 80,
+      "Meeting Done": 89,
+      "Meeting Scheduled": 29,
+      "Not Connected (New Lead Lending)": 79,
       "File Login on LoS": 5,
-      "In Discussion (Lending)": 34,
+      "In Discussion (Lending)": 32,
       "Interested to Meet": 5,
-      "New Lead Lending": 7,
+      "New Lead Lending": 6,
       "Interested for KYC": 5,
       "Closed Lost": 2,
       "Future Lead": 9,
-      "File Login on LoS Pending": 1,
       "Not interested": 2,
       "Renewal": 1,
       "Won": 1,
       "File login on LoS": 1
     },
     "pid_vs_bl": {
-      "pid": 424,
+      "pid": 425,
       "bl": 54,
-      "new_lead_total": 7,
-      "new_lead_pid": 5,
+      "new_lead_total": 6,
+      "new_lead_pid": 4,
       "new_lead_bl": 2
     }
   },
@@ -51,14 +50,14 @@
     "nov": {
       "sent": 264391,
       "deliv": 166695,
-      "leads": 225,
-      "ms": 53,
-      "md": 42,
-      "fl": 8,
+      "leads": 226,
+      "ms": 55,
+      "md": 43,
+      "fl": 9,
       "cost": 21306,
-      "cpl": 95,
+      "cpl": 94,
       "deliv_rate": 63.0,
-      "cost_fl": 2663
+      "cost_fl": 2367
     },
     "oct": {
       "sent": 813617,
@@ -73,9 +72,9 @@
       "cost_fl": 4585
     },
     "growth": {
-      "leads": "+-11.1%",
-      "ms": "+-38.4%",
-      "fl": "+-55.6%",
+      "leads": "+-10.7%",
+      "ms": "+-36.0%",
+      "fl": "+-50.0%",
       "deliv": "+-67.4%"
     },
     "channel_stats": {
@@ -87,10 +86,10 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 224,
-          "ms": 53,
-          "md": 42,
-          "fl": 8
+          "leads": 225,
+          "ms": 55,
+          "md": 43,
+          "fl": 9
         },
         "WHATSAPP": {
           "leads": 0,
@@ -107,10 +106,10 @@
           "fl": 11
         },
         "SMS": {
-          "leads": 330,
-          "ms": 86,
-          "md": 67,
-          "fl": 15
+          "leads": 331,
+          "ms": 88,
+          "md": 68,
+          "fl": 16
         },
         "WHATSAPP": {
           "leads": 0,
@@ -125,7 +124,7 @@
         "camp_name": "PID_CP_Database_25Cr_3rdDec26",
         "leads": 129,
         "ms": 33,
-        "md": 27,
+        "md": 28,
         "fl": 5,
         "channel": "SMS",
         "date": "3rdDec26",
@@ -156,7 +155,7 @@
       {
         "camp_name": "PID_Database_25Cr_100Cr_17thDec26",
         "leads": 17,
-        "ms": 4,
+        "ms": 5,
         "md": 4,
         "fl": 0,
         "channel": "SMS",
@@ -172,9 +171,9 @@
       {
         "camp_name": "PID_Database_Above100Cr_19thDec26",
         "leads": 13,
-        "ms": 3,
+        "ms": 4,
         "md": 3,
-        "fl": 0,
+        "fl": 1,
         "channel": "SMS",
         "date": "19thDec26",
         "msg_num": "Live",
@@ -203,7 +202,7 @@
       },
       {
         "camp_name": "PID_Database_Above100Cr_15thDec26",
-        "leads": 5,
+        "leads": 6,
         "ms": 3,
         "md": 1,
         "fl": 0,
@@ -2214,7 +2213,7 @@
       "sent": 30778,
       "delivered": 15551,
       "cost": 2333.0,
-      "leads": 5,
+      "leads": 6,
       "ms": 3,
       "md": 1,
       "fl": 0,
@@ -2356,7 +2355,7 @@
       "delivered": 31222,
       "cost": 4683.0,
       "leads": 17,
-      "ms": 4,
+      "ms": 5,
       "md": 4,
       "fl": 0,
       "completed": "NO",
@@ -4406,7 +4405,7 @@
         "sent": 30778,
         "delivered": 15551,
         "cost": 2333.0,
-        "leads": 5,
+        "leads": 6,
         "ms": 3,
         "md": 1,
         "fl": 0,
@@ -4456,7 +4455,7 @@
         "delivered": 31222,
         "cost": 4683.0,
         "leads": 17,
-        "ms": 4,
+        "ms": 5,
         "md": 4,
         "fl": 0,
         "completed": "NO",
@@ -4824,7 +4823,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing, ring  No busy - cx is busy - cx is busy cx is busy - cx is busy, switchoff, RING, ring"
+      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing, ring  No busy - cx is busy - cx is busy cx is busy - cx is busy, switchoff, RING, ring , ringing , ringing"
     },
     {
       "lead_id": "56638738",
@@ -4949,7 +4948,7 @@
     {
       "lead_id": "56717897",
       "lsq_id": "729175",
-      "name": "Satish Rao",
+      "name": "YASHWARDHAN VINOD SHARMA",
       "phone": "9860094538",
       "company": "Pradeep Laminators Pvt Ltd",
       "turnover": "Above ₹100 Cr",
@@ -5256,7 +5255,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  will let you Know  Call Back After 4 Pm  - cx not answering - call ringing -"
+      "notes": "ring  ring  will let you Know  Call Back After 4 Pm  - cx not answering - call ringing -"
     },
     {
       "lead_id": "56388106",
@@ -5285,7 +5284,7 @@
     {
       "lead_id": "56680024",
       "lsq_id": "699017",
-      "name": "Rihen .",
+      "name": "Nilesh Hasmukh Shah .",
       "phone": "9930683089",
       "company": "ESSON PHARMA PRIVATE LIMITED",
       "turnover": "₹25 – 100 Cr",
@@ -5568,7 +5567,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx did not pick the call call back monday Ring disc the call No busy No busy No busy Ring call back Ring"
+      "notes": "cx did not pick the call call back monday Ring disc the call No busy No busy No busy Ring call back Ring - cx is busy another call -call ringing -"
     },
     {
       "lead_id": "56414083",
@@ -6456,7 +6455,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable NOT Reachable NOT Reachable ringing , Busy, ring, RING, ring, ring, ring"
+      "notes": "not reachable not reachable not reachable NOT Reachable NOT Reachable ringing , Busy, ring, RING, ring, ring, ring , ringing"
     },
     {
       "lead_id": "56555221",
@@ -6648,7 +6647,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off switched off Switch off Switch off Switch off"
+      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off switched off Switch off Switch off Switch off , ringing"
     },
     {
       "lead_id": "56395472",
@@ -6912,7 +6911,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  busy RING, ring  ring ring ring, ring, ring, ring, RING, RING, ring, RING, RING, RING, ring"
+      "notes": "ring  busy RING, ring  ring ring ring, ring, ring, ring, RING, RING, ring, RING, RING, RING, ring , ringing"
     },
     {
       "lead_id": "56639907",
@@ -7159,7 +7158,7 @@
       "lsq_id": "725781",
       "name": "Bhavik Shah .",
       "phone": "9825433902",
-      "company": "TIRSHIL ALGOCOMM TECHNOLOGIES LIMITED",
+      "company": "TIRSHIL ALGOCOMM TECHNOLOGIES LIMITED / Arihant Commodity",
       "turnover": "₹25 – 100 Cr",
       "turnover_bucket": "₹50 Cr – ₹100 Cr",
       "channel": "EMAIL",
@@ -7608,7 +7607,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY - CX IS BUSY , Busy, ring, RING, ring, ring"
+      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY - CX IS BUSY , Busy, ring, RING, ring, ring , ringing"
     },
     {
       "lead_id": "57114220",
@@ -7711,7 +7710,7 @@
       "lsq_id": "672330",
       "name": "Maguluri Harshitha .",
       "phone": "9052757799",
-      "company": "MAGULURI HARSHITHA",
+      "company": "M H ENTERPRISES",
       "turnover": "₹5 – 25 Cr",
       "turnover_bucket": "₹10 Cr – ₹24 Cr",
       "channel": "EMAIL",
@@ -8117,7 +8116,7 @@
     {
       "lead_id": "56673147",
       "lsq_id": "661265",
-      "name": "ZAMIRA LIFE SCIENCES INDIA PVT LTD .",
+      "name": "Debasis Panda .",
       "phone": "7709951708",
       "company": "ZAMIRA LIFESCIENCES INDIA PRIVATE LIMITED",
       "turnover": "₹25 – 100 Cr",
@@ -8352,7 +8351,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy busy ringing busy direct call-ringing ringing ringing ringing"
+      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy busy ringing busy direct call-ringing ringing ringing ringing  ringing"
     },
     {
       "lead_id": "56423000",
@@ -8429,7 +8428,7 @@
     {
       "lead_id": "56707297",
       "lsq_id": "623933",
-      "name": "Dishit Gosalia .",
+      "name": "DEEPU PREM KISHINCHANDANI .",
       "phone": "9833357973",
       "company": "INSC LIFE SCIENCES LLP",
       "turnover": "Above ₹100 Cr",
@@ -8453,7 +8452,7 @@
     {
       "lead_id": "56707388",
       "lsq_id": "620518",
-      "name": "OMPRAKASH SHARMA",
+      "name": "KUSHALKUMAR VANSRAJ BHANSALI SHARMA",
       "phone": "8185815211",
       "company": "MARINO FOOD PRODUCTS PRIVATE LIMITED",
       "turnover": "₹5 – 25 Cr",
@@ -8630,7 +8629,7 @@
       "campaign": "LSQ_Mumbai_25Cr_10thNov",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "File Login on LoS Pending",
+      "stage": "Meeting Done",
       "meet_time": "2026-11-17 12:00:00",
       "meet_done": "2026-11-17 17:30:00",
       "file_login": "2026-11-26 00:00:00",
@@ -8789,7 +8788,7 @@
     {
       "lead_id": "56679341",
       "lsq_id": "700286",
-      "name": "Pradeep Gaikwad .",
+      "name": "Prithviraj Prakash Solanke .",
       "phone": "8421955580",
       "company": "AASHI SOLUTIONS PRIVATE LIMITED",
       "turnover": "₹25 – 100 Cr",
@@ -8885,7 +8884,7 @@
     {
       "lead_id": "56487075",
       "lsq_id": "574604",
-      "name": "Bharat .",
+      "name": "DEVENDRA LILADHAR SHAH .",
       "phone": "9167698887",
       "company": "Solanki industries (p) ltd",
       "turnover": "₹5 – 25 Cr",
@@ -8933,7 +8932,7 @@
     {
       "lead_id": "56653500",
       "lsq_id": "618343",
-      "name": "Parimal Gandhi",
+      "name": "Sanjay Sinha",
       "phone": "7506975108",
       "company": "SEJUTI INTERNATIONAL",
       "turnover": "Above ₹100 Cr",
@@ -9053,7 +9052,7 @@
     {
       "lead_id": "56708804",
       "lsq_id": "621202",
-      "name": "Ganesh Rao Rao",
+      "name": "ATUL ISHWARDAS CHORDIA Rao",
       "phone": "9769639173",
       "company": "New Opportunity consultancy Pvt ltd",
       "turnover": "Above ₹100 Cr",
@@ -9125,7 +9124,7 @@
     {
       "lead_id": "56765132",
       "lsq_id": "732367",
-      "name": "Anas Mohd Arif Khan",
+      "name": "ANAS MOHD ARIF KHAN",
       "phone": "8657648405",
       "company": "Global Overseas",
       "turnover": "₹1 – 5 Cr",
@@ -9360,12 +9359,12 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy ring busy , Busy , Busy , Busy, RING, ring, RING, ring, RING"
+      "notes": "busy busy ring busy , Busy , Busy , Busy, RING, ring, RING, ring, RING , ringing"
     },
     {
       "lead_id": "56876520",
       "lsq_id": "56876520",
-      "name": "Puneetha v v",
+      "name": "AMBICA MALHOTRA",
       "phone": "9108685036",
       "company": "Khanal Foods Private Limited",
       "turnover": "₹25 – 100 Cr",
@@ -9533,7 +9532,7 @@
     {
       "lead_id": "56711045",
       "lsq_id": "627892",
-      "name": "Samip K Kolay .",
+      "name": "PANKAJ BHAGWANBHAI PATEL .",
       "phone": "7400368000",
       "company": "Spods Impex Pvt Ltd",
       "turnover": "Above ₹100 Cr",
@@ -9581,7 +9580,7 @@
     {
       "lead_id": "56772384",
       "lsq_id": "721944",
-      "name": "Manoj Kumar h m",
+      "name": "Kapil Modi",
       "phone": "9731384120",
       "company": "Chubb Systems Pvt Ltd",
       "turnover": "Below ₹1 Cr",
@@ -9816,7 +9815,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring, ring , RING  RIING  RING RING ring RING, ring, ring, ring, ring, ring, RING, RING, ring"
+      "notes": "ring ring, ring , RING  RIING  RING RING ring RING, ring, ring, ring, ring, ring, RING, RING, ring , ringing"
     },
     {
       "lead_id": "56872016",
@@ -9941,7 +9940,7 @@
     {
       "lead_id": "56729787",
       "lsq_id": "753888",
-      "name": "SURENDER KUMAR",
+      "name": "Anshuman Magazine",
       "phone": "7503010800",
       "company": "CBRE South Asia Private Limited",
       "turnover": "Above ₹100 Cr",
@@ -10032,7 +10031,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL BACK 14 DECEMBER MONAY CALL BACK CUSTOMER IS GOING OUT OFF STATION -CALL BACK voice mail  voice mail"
+      "notes": "CALL BACK 14 DECEMBER MONAY CALL BACK CUSTOMER IS GOING OUT OFF STATION -CALL BACK voice mail  voice mail - voice mail -"
     },
     {
       "lead_id": "56393212",
@@ -10133,7 +10132,7 @@
     {
       "lead_id": "56408015",
       "lsq_id": "401648",
-      "name": "SUNIL MATHREJA .",
+      "name": "HARINDERSINGH IQBALSINGH SABLOK .",
       "phone": "—",
       "company": "GL CONSTRUCTIONS PRIVATE LIMITED",
       "turnover": "Above ₹25 Cr",
@@ -10238,7 +10237,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -10248,7 +10247,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy, ring , ring, RING, ring., ring"
+      "notes": "Busy, ring , ring, RING, ring., ring , Not interested"
     },
     {
       "lead_id": "56486720",
@@ -10368,7 +10367,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING, ring, RING, ring, RING, ring, ring"
+      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING, ring, RING, ring, RING, ring, ring , ringing"
     },
     {
       "lead_id": "56500030",
@@ -10464,7 +10463,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing - call ringing, ring, RING, ring , ring, ring"
+      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing - call ringing, ring, RING, ring , ring, ring , ringi ng"
     },
     {
       "lead_id": "56618770",
@@ -10502,7 +10501,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Not Interested",
       "meet_time": "2026-12-07 14:00:00",
       "meet_done": "",
       "file_login": "",
@@ -10800,7 +10799,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call disc  not connected, ring, RING, ring, ring, RING, ring, ring"
+      "notes": "call disc  not connected, ring, RING, ring, ring, RING, ring, ring , ringing"
     },
     {
       "lead_id": "56772615",
@@ -10862,12 +10861,12 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Scheduled",
+      "stage": "Meeting Done",
       "meet_time": "2026-12-22 11:30:00",
-      "meet_done": "",
+      "meet_done": "2026-12-24 08:30:00",
       "file_login": "",
       "ms": true,
-      "md": false,
+      "md": true,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
@@ -11328,7 +11327,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring, ring, ring, RING, ring, ring, RING, ring, ring"
+      "notes": "ring  ring, ring, ring, RING, ring, ring, RING, ring, ring , ringing"
     },
     {
       "lead_id": "57864780",
@@ -11520,7 +11519,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "v-mail  ring, ring, ring, ring, ring,not reach, RING, ,ring, ring"
+      "notes": "v-mail  ring, ring, ring, ring, ring,not reach, RING, ,ring, ring , ringing"
     },
     {
       "lead_id": "57865441",
@@ -11957,7 +11956,7 @@
     {
       "lead_id": "57866330",
       "lsq_id": "",
-      "name": "Sunil .",
+      "name": "Amit Soni .",
       "phone": "—",
       "company": "Bharat Enterprises // RAMA INC",
       "turnover": "Above ₹25 Cr",
@@ -12888,7 +12887,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RING, RING, ring, ring,  RING, ring , ring, ring"
+      "notes": "ring  RING, RING, ring, ring,  RING, ring , ring, ring , ringing"
     },
     {
       "lead_id": "57923268",
@@ -13104,7 +13103,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring busy busy   ring busy cx not answering the call -cx disconnected the call - call ringing"
+      "notes": "ring busy busy   ring busy cx not answering the call -cx disconnected the call - call ringing cx number invalid -"
     },
     {
       "lead_id": "56401688",
@@ -13301,7 +13300,7 @@
     {
       "lead_id": "57240168",
       "lsq_id": "",
-      "name": "Pankaj Jaiswal .",
+      "name": "KRISHNA PANDEY .",
       "phone": "—",
       "company": "NUVEQ HOLIDAYS PRIVATE LIMITED",
       "turnover": "Above ₹25 Cr",
@@ -13325,7 +13324,7 @@
     {
       "lead_id": "57864824",
       "lsq_id": "",
-      "name": "UMESH GARG .",
+      "name": "UMESH GARG",
       "phone": "—",
       "company": "MKG GREEN ENERGY PVT LTD.",
       "turnover": "Above ₹25 Cr",
@@ -13334,17 +13333,17 @@
       "campaign": "PID_Database_25Cr_100Cr_17thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-29 12:00:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "discussed with director 31 March 2025-48 cr 31 March 2026-28 cr(dip due to payment stuck from govt. side). current year projection-120 cr till now done -100 cr NOB-  EXISTING FACILITY-od-8 cr bob- busy -20 cr PITCHED FOR PID ROI-15% LET ME CHECK DOCUMENTS FIRST FOR PID cx will share the documents ASAP busy cx having petrolpump already process from other sources  pithed for DOD ROI- 16.5-18% CX WILL CONFIRM ON MONDAY TO PROCESS WITH CREDFLOW OR NOT  cx will visit our office on wednesday will connect on wednesday cx will share the office locations"
+      "notes": "discussed with director 31 March 2025-48 cr 31 March 2026-28 cr(dip due to payment stuck from govt. side). current year projection-120 cr till now done -100 cr NOB-  EXISTING FACILITY-od-8 cr bob- busy -20 cr PITCHED FOR PID ROI-15% LET ME CHECK DOCUMENTS FIRST FOR PID cx will share the documents ASAP busy cx having petrolpump already process from other sources  pithed for DOD ROI- 16.5-18% CX WILL CONFIRM ON MONDAY TO PROCESS WITH CREDFLOW OR NOT  cx will visit our office on wednesday will connect on wednesday cx will share the office locations-"
     },
     {
       "lead_id": "58511706",
@@ -13776,7 +13775,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, ring"
+      "notes": "ring, ring , ringing"
     },
     {
       "lead_id": "56778108",
@@ -13800,7 +13799,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing, ring, ring"
+      "notes": "Ringing, ring, ring , ringing"
     },
     {
       "lead_id": "56966103",
@@ -13848,7 +13847,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, ring, ring"
+      "notes": "ring, ring, ring , ringing"
     },
     {
       "lead_id": "57079412",
@@ -14136,7 +14135,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forward"
+      "notes": "call forward ringing"
     },
     {
       "lead_id": "58723481",
@@ -14232,7 +14231,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring"
+      "notes": "Ring ringing"
     },
     {
       "lead_id": "56394964",
@@ -14355,6 +14354,30 @@
       "notes": "call ended number not on whatsapp call ended call ended call ended call ended call ended not reachable call ended not reachable"
     },
     {
+      "lead_id": "58564950",
+      "lsq_id": "607405",
+      "name": "VIMALKUMAR S SHAH .",
+      "phone": "—",
+      "company": "VIMALKUMAR SHANTILAL SHAH",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Database_Above100Cr_15thDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Disqualified",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "BASE METALS, SILVER OR GOLD, CLAD WITH PLATINUM, NOT FURTHER WORKED THAN SEMI- MANUFACTURED"
+    },
+    {
       "lead_id": "56391052",
       "lsq_id": "320688",
       "name": "JAGADISH GOPAL .",
@@ -14383,24 +14406,24 @@
       "lsq_id": "243667",
       "name": "Prashant .",
       "phone": "—",
-      "company": "NA",
+      "company": "SMK PETROCHEMICALS INDIA PRIVATE LIMITED",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
       "campaign": "PID_Database_Above100Cr_19thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Disqualified",
-      "meet_time": "",
+      "stage": "Meeting Scheduled",
+      "meet_time": "2026-12-29 17:30:00",
       "meet_done": "",
       "file_login": "",
-      "ms": false,
+      "ms": true,
       "md": false,
       "fl": false,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "wrong number&nbsp;"
+      "notes": "wrong number&nbsp; cx is out of city"
     },
     {
       "lead_id": "56490029",
@@ -14496,7 +14519,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring"
+      "notes": "ring  ring"
     },
     {
       "lead_id": "57084302",
@@ -14585,10 +14608,10 @@
       "stage": "Meeting Done",
       "meet_time": "2026-12-22 14:00:00",
       "meet_done": "2026-12-22 14:00:00",
-      "file_login": "",
+      "file_login": "2026-12-24 00:00:00",
       "ms": true,
       "md": true,
-      "fl": false,
+      "fl": true,
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
@@ -14654,7 +14677,7 @@
       "campaign": "PID_Database_Above100Cr_19thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -14664,7 +14687,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "cx said call back later after 2 day ringing"
     },
     {
       "lead_id": "57061303",
@@ -14832,7 +14855,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring Ring Ring"
+      "notes": "Ring Ring Ring Ringing"
     },
     {
       "lead_id": "58206855",
@@ -15192,7 +15215,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RINGING  CALL RINGING CALL RINGING CALL RINGING CX NOT ANSWERING THE CALL -"
+      "notes": "CALL RINGING  CALL RINGING CALL RINGING CALL RINGING CX NOT ANSWERING THE CALL -CX IS BUSY"
     },
     {
       "lead_id": "57816409",
@@ -15360,7 +15383,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable cx side call dis  not reachable busy busy cx disconnect the call - call ringing -cx disconnect the call -cx disconnect the call -"
+      "notes": "not reachable not reachable cx side call dis  not reachable busy busy cx disconnect the call - call ringing -cx disconnect the call -cx disconnect the call -call ringing -"
     },
     {
       "lead_id": "57816825",
@@ -15389,7 +15412,7 @@
     {
       "lead_id": "57978186",
       "lsq_id": "",
-      "name": "rajesh bansal .",
+      "name": "SAHIL BANSAL .",
       "phone": "—",
       "company": "FUR JADEN LIFESTYLE PRIVATE LIMITED",
       "turnover": "Above ₹25 Cr",
@@ -15480,7 +15503,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Disc the call 2 times No busy"
+      "notes": "Disc the call 2 times No busy , ringing"
     },
     {
       "lead_id": "58756469",
@@ -15518,7 +15541,7 @@
       "campaign": "PID_TReDs_Audience_BBB-&Above_22ndDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -15528,7 +15551,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Disc the call during discussion Ring"
+      "notes": "Disc the call during discussion Ring No need disc the call"
     },
     {
       "lead_id": "58769452",
@@ -15552,7 +15575,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx is busy"
+      "notes": "cx is busy ringing"
     },
     {
       "lead_id": "56646141",
@@ -15720,7 +15743,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring out of service Call drop ring busy   ring busy"
+      "notes": "ring out of service Call drop ring busy   ring busy  cx side call dis"
     },
     {
       "lead_id": "58220739",
@@ -15744,7 +15767,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring Ring busy client messages me call me Wednesday Ring Ring Ring call back evening Ring"
+      "notes": "ring Ring busy client messages me call me Wednesday Ring Ring Ring call back evening Ring - call ringing -"
     },
     {
       "lead_id": "58221108",
