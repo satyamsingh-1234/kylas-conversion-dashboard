@@ -1,6 +1,6 @@
 {
-  "timestamp": "28-Dec-2026 11:07:00 AM",
-  "updated_at_iso": "2026-12-28T11:07:00.594771+05:30",
+  "timestamp": "28-Dec-2026 11:22:31 AM",
+  "updated_at_iso": "2026-12-28T11:22:31.776842+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -23,9 +23,9 @@
       "Disqualified": 69,
       "Meeting Done": 88,
       "Meeting Scheduled": 29,
-      "Not Connected (New Lead Lending)": 79,
+      "Not Connected (New Lead Lending)": 78,
       "File Login on LoS": 6,
-      "In Discussion (Lending)": 32,
+      "In Discussion (Lending)": 33,
       "Interested to Meet": 5,
       "New Lead Lending": 6,
       "Interested for KYC": 5,
@@ -6911,7 +6911,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  busy RING, ring  ring ring ring, ring, ring, ring, RING, RING, ring, RING, RING, RING, ring , ringing"
+      "notes": "ring  busy RING, ring  ring ring ring, ring, ring, ring, RING, RING, ring, RING, RING, RING, ring , ringing, ring"
     },
     {
       "lead_id": "56639907",
@@ -14399,7 +14399,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>not connect<br>buzy<br>ring<br>not connect<br>ringing&nbsp;<br>ringing&nbsp;<br>ringing&nbsp;<br>ringing&nbsp;<br>SWITCH OFF&nbsp;<br>ringing&nbsp;<br>ringing&nbsp;<br>ringing&nbsp; ringing-not answered>not answered, ring, RING, RING, ring"
+      "notes": "ring<br>not connect<br>buzy<br>ring<br>not connect<br>ringing&nbsp;<br>ringing&nbsp;<br>ringing&nbsp;<br>ringing&nbsp;<br>SWITCH OFF&nbsp;<br>ringing&nbsp;<br>ringing&nbsp;<br>ringing&nbsp;, ring ringing-not answered>not answered, ring, RING, RING, ring"
     },
     {
       "lead_id": "56397570",
@@ -14447,7 +14447,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring&nbsp;<br>ring<br>ring not reachable, CALL BACK, ring"
+      "notes": "ring&nbsp;<br>ring<br>ring not reachable, CALL BACK, ring, ring"
     },
     {
       "lead_id": "56639599",
@@ -14550,14 +14550,14 @@
       "lsq_id": "",
       "name": "Neeraj shukla .",
       "phone": "—",
-      "company": "NEERAJ SHUKLA",
+      "company": "BALAJI TRADERS",
       "turnover": "Above ₹25 Cr",
       "turnover_bucket": "₹25 Cr – ₹50 Cr",
       "channel": "SMS",
       "campaign": "PID_Database_Above100Cr_19thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -14567,7 +14567,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL DISCONNECT BY CX busy, RING, ring ring"
+      "notes": "CALL DISCONNECT BY CX busy, RING, ring, CX SHARE ACCOUNTANT NUMBER CALL BACK 2ND HALF  ring"
     },
     {
       "lead_id": "58712355",
