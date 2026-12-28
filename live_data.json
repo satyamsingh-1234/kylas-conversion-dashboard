@@ -1,31 +1,31 @@
 {
-  "timestamp": "28-Dec-2026 02:52:46 PM",
-  "updated_at_iso": "2026-12-28T14:52:46.937526+05:30",
+  "timestamp": "28-Dec-2026 03:07:57 PM",
+  "updated_at_iso": "2026-12-28T15:07:57.218241+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
     "delivered": "678,352",
     "delivery_rate": "62.9%",
-    "inbound_leads": 479,
-    "ms": 141,
-    "md": 112,
-    "fl": 27,
-    "meeting_scheduled": 141,
-    "meeting_done": 112,
-    "file_login": 27,
+    "inbound_leads": 478,
+    "ms": 140,
+    "md": 111,
+    "fl": 26,
+    "meeting_scheduled": 140,
+    "meeting_done": 111,
+    "file_login": 26,
     "total_spend": "₹103,844",
     "total_cost": 103844,
     "cpl": "₹217",
-    "cost_ms": "₹736",
-    "cost_fl": "₹3846",
+    "cost_ms": "₹742",
+    "cost_fl": "₹3994",
     "kylas_stages": {
       "Not Interested": 144,
       "Disqualified": 69,
       "Meeting Done": 88,
       "Meeting Scheduled": 29,
-      "Not Connected (New Lead Lending)": 78,
-      "File Login on LoS": 6,
-      "In Discussion (Lending)": 33,
+      "Not Connected (New Lead Lending)": 77,
+      "File Login on LoS": 5,
+      "In Discussion (Lending)": 34,
       "Interested to Meet": 5,
       "New Lead Lending": 6,
       "Interested for KYC": 5,
@@ -37,7 +37,7 @@
       "File login on LoS": 1
     },
     "pid_vs_bl": {
-      "pid": 425,
+      "pid": 424,
       "bl": 54,
       "new_lead_total": 6,
       "new_lead_pid": 4,
@@ -62,19 +62,19 @@
     "oct": {
       "sent": 813617,
       "deliv": 511657,
-      "leads": 253,
-      "ms": 86,
-      "md": 69,
-      "fl": 18,
+      "leads": 252,
+      "ms": 85,
+      "md": 68,
+      "fl": 17,
       "cost": 82538,
-      "cpl": 326,
+      "cpl": 328,
       "deliv_rate": 62.9,
-      "cost_fl": 4585
+      "cost_fl": 4855
     },
     "growth": {
-      "leads": "+-10.7%",
-      "ms": "+-36.0%",
-      "fl": "+-50.0%",
+      "leads": "+-10.3%",
+      "ms": "+-35.3%",
+      "fl": "+-47.1%",
       "deliv": "+-67.4%"
     },
     "channel_stats": {
@@ -106,10 +106,10 @@
           "fl": 11
         },
         "SMS": {
-          "leads": 331,
-          "ms": 88,
-          "md": 68,
-          "fl": 16
+          "leads": 330,
+          "ms": 87,
+          "md": 67,
+          "fl": 15
         },
         "WHATSAPP": {
           "leads": 0,
@@ -1836,10 +1836,10 @@
       "sent": 19477,
       "delivered": 19477,
       "cost": 1948.0,
-      "leads": 24,
-      "ms": 3,
-      "md": 3,
-      "fl": 1,
+      "leads": 23,
+      "ms": 2,
+      "md": 2,
+      "fl": 0,
       "completed": "Scheduled",
       "campaign_live": "No",
       "raw_columns": {
@@ -4069,10 +4069,10 @@
         "sent": 19477,
         "delivered": 19477,
         "cost": 1948.0,
-        "leads": 24,
-        "ms": 3,
-        "md": 3,
-        "fl": 1,
+        "leads": 23,
+        "ms": 2,
+        "md": 2,
+        "fl": 0,
         "completed": "Scheduled",
         "campaign_live": "No",
         "raw_columns": {
@@ -7415,7 +7415,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy voice mail Ring Voice mail Voice mail voice mail"
+      "notes": "Voice mail voice mail Not reachable he is out of country call back next week discuss with personal mob voice mail 8977778312 Bharti Discuss with admin Bharti trading of spices many more product turn over 25 cr need to PID ROI PF Inform as per policy ready to meet virtual meeting tomorrow morning timing confirm in morning gst no will share on what's up No busy voice mail Ring Voice mail Voice mail voice mail call ringing -"
     },
     {
       "lead_id": "57023569",
@@ -9071,7 +9071,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy ringing busy busy busy busy busy BUSY busy"
+      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy ringing busy busy busy busy busy BUSY busy cx business correspond to bank discount and financial service"
     },
     {
       "lead_id": "56709472",
@@ -13084,7 +13084,7 @@
     {
       "lead_id": "58277844",
       "lsq_id": "",
-      "name": "Paramasivam PALANIRAJ P .",
+      "name": "Paramasivam P PALANIRAJ",
       "phone": "—",
       "company": "SHRI SAASTHA FABRICKS",
       "turnover": "Above ₹25 Cr",
@@ -13093,7 +13093,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13103,7 +13103,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring busy busy   ring busy cx not answering the call -cx disconnected the call - call ringing cx number invalid -"
+      "notes": "ring busy busy   ring busy cx not answering the call -cx disconnected the call - call ringing cx number invalid - cx back"
     },
     {
       "lead_id": "56401688",
@@ -13991,7 +13991,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX DISCONNECT THE CALL VOICE MAIL"
+      "notes": "CX DISCONNECT THE CALL VOICE MAIL VOICE MAIL"
     },
     {
       "lead_id": "58546064",
@@ -14882,30 +14882,6 @@
       "notes": "call back Voice mail voice mail No busy  Discuss with Partner He is trader or Manufacture of Coffee beans turnover 26-37 CR till now completed 40 cr Projection is 53 Cr ROI or PF inform as per Policy ready to meet virtual meeting Monday 12:30 email id confirm ratnagiri.intl@gmail.com"
     },
     {
-      "lead_id": "56388628",
-      "lsq_id": "290030",
-      "name": "Chandra Shekar Devatha",
-      "phone": "—",
-      "company": "Lakshmi venkateswara traders",
-      "turnover": "Above ₹25 Cr",
-      "turnover_bucket": "₹25 Cr – ₹50 Cr",
-      "channel": "SMS",
-      "campaign": "PID_Industry_DB_27thNov26",
-      "is_pid": true,
-      "product": "PID (>25 Cr)",
-      "stage": "File Login on LoS",
-      "meet_time": "2026-03-31 12:00:00",
-      "meet_done": "2026-03-31 00:00:00",
-      "file_login": "2026-04-02 00:00:00",
-      "ms": true,
-      "md": true,
-      "fl": true,
-      "is_ms_nov": true,
-      "is_md_nov": true,
-      "is_fl_nov": true,
-      "notes": "credit rejected"
-    },
-    {
       "lead_id": "56397275",
       "lsq_id": "241179",
       "name": "Balram Garg",
@@ -15311,7 +15287,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy busy not accepting call not reachable busy busy"
+      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy busy not accepting call not reachable busy busy ringing"
     },
     {
       "lead_id": "57816777",
@@ -15407,7 +15383,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing ringing ringing ringing ringing ringing not reachable not reachable ringing"
+      "notes": "busy ringing ringing ringing ringing ringing ringing not reachable not reachable ringing ringing"
     },
     {
       "lead_id": "57978186",
