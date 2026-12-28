@@ -1,6 +1,6 @@
 {
-  "timestamp": "27-Dec-2026 04:22:26 PM",
-  "updated_at_iso": "2026-12-27T16:22:26.065200+05:30",
+  "timestamp": "28-Dec-2026 10:37:48 AM",
+  "updated_at_iso": "2026-12-28T10:37:48.672303+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -21,10 +21,10 @@
     "kylas_stages": {
       "Not Interested": 144,
       "Disqualified": 69,
-      "Meeting Done": 89,
+      "Meeting Done": 88,
       "Meeting Scheduled": 29,
       "Not Connected (New Lead Lending)": 79,
-      "File Login on LoS": 5,
+      "File Login on LoS": 6,
       "In Discussion (Lending)": 32,
       "Interested to Meet": 5,
       "New Lead Lending": 6,
@@ -14605,7 +14605,7 @@
       "campaign": "PID_Database_Above100Cr_19thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Meeting Done",
+      "stage": "File Login on LoS",
       "meet_time": "2026-12-22 14:00:00",
       "meet_done": "2026-12-22 14:00:00",
       "file_login": "2026-12-24 00:00:00",
