@@ -1,30 +1,30 @@
 {
-  "timestamp": "28-Dec-2026 03:07:57 PM",
-  "updated_at_iso": "2026-12-28T15:07:57.218241+05:30",
+  "timestamp": "28-Dec-2026 03:22:33 PM",
+  "updated_at_iso": "2026-12-28T15:22:33.372999+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
     "delivered": "678,352",
     "delivery_rate": "62.9%",
-    "inbound_leads": 478,
-    "ms": 140,
-    "md": 111,
-    "fl": 26,
-    "meeting_scheduled": 140,
-    "meeting_done": 111,
-    "file_login": 26,
+    "inbound_leads": 479,
+    "ms": 141,
+    "md": 112,
+    "fl": 27,
+    "meeting_scheduled": 141,
+    "meeting_done": 112,
+    "file_login": 27,
     "total_spend": "₹103,844",
     "total_cost": 103844,
     "cpl": "₹217",
-    "cost_ms": "₹742",
-    "cost_fl": "₹3994",
+    "cost_ms": "₹736",
+    "cost_fl": "₹3846",
     "kylas_stages": {
       "Not Interested": 144,
       "Disqualified": 69,
       "Meeting Done": 88,
       "Meeting Scheduled": 29,
       "Not Connected (New Lead Lending)": 77,
-      "File Login on LoS": 5,
+      "File Login on LoS": 6,
       "In Discussion (Lending)": 34,
       "Interested to Meet": 5,
       "New Lead Lending": 6,
@@ -37,7 +37,7 @@
       "File login on LoS": 1
     },
     "pid_vs_bl": {
-      "pid": 424,
+      "pid": 425,
       "bl": 54,
       "new_lead_total": 6,
       "new_lead_pid": 4,
@@ -62,19 +62,19 @@
     "oct": {
       "sent": 813617,
       "deliv": 511657,
-      "leads": 252,
-      "ms": 85,
-      "md": 68,
-      "fl": 17,
+      "leads": 253,
+      "ms": 86,
+      "md": 69,
+      "fl": 18,
       "cost": 82538,
-      "cpl": 328,
+      "cpl": 326,
       "deliv_rate": 62.9,
-      "cost_fl": 4855
+      "cost_fl": 4585
     },
     "growth": {
-      "leads": "+-10.3%",
-      "ms": "+-35.3%",
-      "fl": "+-47.1%",
+      "leads": "+-10.7%",
+      "ms": "+-36.0%",
+      "fl": "+-50.0%",
       "deliv": "+-67.4%"
     },
     "channel_stats": {
@@ -106,10 +106,10 @@
           "fl": 11
         },
         "SMS": {
-          "leads": 330,
-          "ms": 87,
-          "md": 67,
-          "fl": 15
+          "leads": 331,
+          "ms": 88,
+          "md": 68,
+          "fl": 16
         },
         "WHATSAPP": {
           "leads": 0,
@@ -1836,10 +1836,10 @@
       "sent": 19477,
       "delivered": 19477,
       "cost": 1948.0,
-      "leads": 23,
-      "ms": 2,
-      "md": 2,
-      "fl": 0,
+      "leads": 24,
+      "ms": 3,
+      "md": 3,
+      "fl": 1,
       "completed": "Scheduled",
       "campaign_live": "No",
       "raw_columns": {
@@ -4069,10 +4069,10 @@
         "sent": 19477,
         "delivered": 19477,
         "cost": 1948.0,
-        "leads": 23,
-        "ms": 2,
-        "md": 2,
-        "fl": 0,
+        "leads": 24,
+        "ms": 3,
+        "md": 3,
+        "fl": 1,
         "completed": "Scheduled",
         "campaign_live": "No",
         "raw_columns": {
@@ -7295,7 +7295,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing ringing busy busy busy busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing ringing busy busy busy busy not reachable"
     },
     {
       "lead_id": "57022211",
@@ -8831,7 +8831,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call received and disconnected by cx during introductions ringing ringing not reachable call received and disconnected by cx during introduction call forwarded call received and disconnected by cx during introductions call received and disconnected by cx during introductions ringing ringing RINGING RINGING busy direct call- call received and disconnected by cx during introduction ringing ringing ringing ringing not reachable not reachable ringing ringing call received and disconnected by cx busy"
+      "notes": "ringing call received and disconnected by cx during introductions ringing ringing not reachable call received and disconnected by cx during introduction call forwarded call received and disconnected by cx during introductions call received and disconnected by cx during introductions ringing ringing RINGING RINGING busy direct call- call received and disconnected by cx during introduction ringing ringing ringing ringing not reachable not reachable ringing ringing call received and disconnected by cx busy ringing"
     },
     {
       "lead_id": "57200143",
@@ -8855,7 +8855,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
+      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
     },
     {
       "lead_id": "56402182",
@@ -9023,7 +9023,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY call forwarded busy busy ringing ringing call forwarded call forwarded"
+      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY call forwarded busy busy ringing ringing call forwarded call forwarded busy"
     },
     {
       "lead_id": "56705029",
@@ -13583,7 +13583,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING&nbsp;<br>Ringing BUSY CALL FORWARDED"
+      "notes": "RING&nbsp;<br>Ringing BUSY CALL FORWARDED ringing ringing"
     },
     {
       "lead_id": "56630872",
@@ -14039,7 +14039,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarded not reachable direct call- not reachable"
+      "notes": "call forwarded not reachable direct call- not reachable busy"
     },
     {
       "lead_id": "58566446",
@@ -14880,6 +14880,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "call back Voice mail voice mail No busy  Discuss with Partner He is trader or Manufacture of Coffee beans turnover 26-37 CR till now completed 40 cr Projection is 53 Cr ROI or PF inform as per Policy ready to meet virtual meeting Monday 12:30 email id confirm ratnagiri.intl@gmail.com"
+    },
+    {
+      "lead_id": "56388628",
+      "lsq_id": "290030",
+      "name": "Chandra Shekar Devatha",
+      "phone": "—",
+      "company": "Lakshmi venkateswara traders",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Industry_DB_27thNov26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "File Login on LoS",
+      "meet_time": "2026-03-31 12:00:00",
+      "meet_done": "2026-03-31 00:00:00",
+      "file_login": "2026-04-02 00:00:00",
+      "ms": true,
+      "md": true,
+      "fl": true,
+      "is_ms_nov": true,
+      "is_md_nov": true,
+      "is_fl_nov": true,
+      "notes": "credit rejected"
     },
     {
       "lead_id": "56397275",
