@@ -1,6 +1,6 @@
 {
-  "timestamp": "28-Dec-2026 03:37:33 PM",
-  "updated_at_iso": "2026-12-28T15:37:33.984114+05:30",
+  "timestamp": "28-Dec-2026 03:52:21 PM",
+  "updated_at_iso": "2026-12-28T15:52:21.921954+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,11 +19,11 @@
     "cost_ms": "₹736",
     "cost_fl": "₹3846",
     "kylas_stages": {
-      "Not Interested": 144,
+      "Not Interested": 145,
       "Disqualified": 69,
       "Meeting Done": 88,
       "Meeting Scheduled": 29,
-      "Not Connected (New Lead Lending)": 77,
+      "Not Connected (New Lead Lending)": 76,
       "File Login on LoS": 6,
       "In Discussion (Lending)": 34,
       "Interested to Meet": 5,
@@ -7271,7 +7271,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded call forwarded busy AI- call forwarded busy AI- call forwarded AI- call forwarded busy ringing busy ringing ringing call forwarded ringing"
+      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded call forwarded busy AI- call forwarded busy AI- call forwarded AI- call forwarded busy ringing busy ringing ringing call forwarded ringing not reachable"
     },
     {
       "lead_id": "57022181",
@@ -8447,7 +8447,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing busy ringing"
+      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing busy ringing busy on another call"
     },
     {
       "lead_id": "56707388",
@@ -13165,7 +13165,7 @@
       "campaign": "PID_Database_25Cr_100Cr_17thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13175,7 +13175,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RINGING&nbsp;<br>ringing&nbsp; not reachable busy busy busy busy busy on another call"
+      "notes": "RINGING&nbsp;<br>ringing&nbsp; not reachable busy busy busy busy busy on another call cx told by mistake ho gya tha and no requirement now and disconnected the call"
     },
     {
       "lead_id": "56753944",
@@ -15071,7 +15071,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy ringing busy not reachable busy busy BUSY direct call-busy busy ringing busy busy busy busy busy busy busy"
+      "notes": "busy busy ringing busy not reachable busy busy BUSY direct call-busy busy ringing busy busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "57662694",
@@ -15455,7 +15455,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing busy direct call-busy cx confirmed on whatsapp want call back at 1pm discussed with owner 31 March 2025-135 cr 31 March 2026-117 cr Current year Projection-120 cr Nob- daal manufacturing unit in narela PID ROI-14-15% CX HAVING CIBIL ISSUE -689  LET ME CHECK THE AUDITED FINANCIALS TO CHECK WHETHER WE CAN PROCESS OR NOT Notes: discussed with lokesh sir and will share audited financial on whatsapp and accordingly will scheduled meeting cx will try to share documents asap busy busy busy RINGING busy"
+      "notes": "ringing busy direct call-busy cx confirmed on whatsapp want call back at 1pm discussed with owner 31 March 2025-135 cr 31 March 2026-117 cr Current year Projection-120 cr Nob- daal manufacturing unit in narela PID ROI-14-15% CX HAVING CIBIL ISSUE -689  LET ME CHECK THE AUDITED FINANCIALS TO CHECK WHETHER WE CAN PROCESS OR NOT Notes: discussed with lokesh sir and will share audited financial on whatsapp and accordingly will scheduled meeting cx will try to share documents asap busy busy busy RINGING busy busy"
     },
     {
       "lead_id": "56671187",
