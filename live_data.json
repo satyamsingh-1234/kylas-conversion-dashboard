@@ -1,6 +1,6 @@
 {
-  "timestamp": "28-Dec-2026 01:07:12 PM",
-  "updated_at_iso": "2026-12-28T13:07:12.111095+05:30",
+  "timestamp": "28-Dec-2026 01:22:36 PM",
+  "updated_at_iso": "2026-12-28T13:22:36.908593+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -14111,7 +14111,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "BUSY RINGING Just brief about the company and cx want call back after 2pm today"
+      "notes": "BUSY RINGING Just brief about the company and cx want call back after 2pm today ringing"
     },
     {
       "lead_id": "58722853",
