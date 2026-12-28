@@ -1,6 +1,6 @@
 {
-  "timestamp": "28-Dec-2026 11:22:31 AM",
-  "updated_at_iso": "2026-12-28T11:22:31.776842+05:30",
+  "timestamp": "28-Dec-2026 11:53:01 AM",
+  "updated_at_iso": "2026-12-28T11:53:01.786185+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -4823,7 +4823,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing, ring  No busy - cx is busy - cx is busy cx is busy - cx is busy, switchoff, RING, ring , ringing , ringing"
+      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing, ring  No busy - cx is busy - cx is busy cx is busy - cx is busy, switchoff, RING, ring , ringing , ringing, RING"
     },
     {
       "lead_id": "56638738",
@@ -7223,7 +7223,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring,  ring ring, cx busienss petrol pump cx bto- 30cr cx busy family wedding cx back december  1st week, ring, ring, ring, RING, ring, RING, ring"
+      "notes": "RING ring,  ring ring, cx busienss petrol pump cx bto- 30cr cx busy family wedding cx back december  1st week, ring, ring, ring, RING, ring, RING, ring, RING, RING"
     },
     {
       "lead_id": "56862287",
@@ -7607,7 +7607,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY - CX IS BUSY , Busy, ring, RING, ring, ring , ringing"
+      "notes": "Busy - CX NUMBER IS BUSY 0- CX NOT RESPONDING THE CALL CX IS BUSY - CX IS BUSY - CX IS BUSY , Busy, ring, RING, ring, ring , ringing, RING"
     },
     {
       "lead_id": "57114220",
@@ -8567,7 +8567,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring, ring, RING, CALLC UT., call cut, RING, RING, RING, ring"
+      "notes": "ring  RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring, ring, RING, CALLC UT., call cut, RING, RING, RING, ring, RING"
     },
     {
       "lead_id": "56968213",
@@ -9815,7 +9815,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring, ring , RING  RIING  RING RING ring RING, ring, ring, ring, ring, ring, RING, RING, ring , ringing"
+      "notes": "ring ring, ring , RING  RIING  RING RING ring RING, ring, ring, ring, ring, ring, RING, RING, ring , ringing, RING"
     },
     {
       "lead_id": "56872016",
@@ -10367,7 +10367,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING, ring, RING, ring, RING, ring, ring , ringing"
+      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING, ring, RING, ring, RING, ring, ring , ringing, CALLCUT"
     },
     {
       "lead_id": "56500030",
@@ -10463,7 +10463,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing - call ringing, ring, RING, ring , ring, ring , ringi ng"
+      "notes": "ring<br>ring<br>ring&nbsp;<br>voicemail&nbsp; ringing - call ringing -cx not answering the call - call ringing - call ringing, ring, RING, ring , ring, ring , ringi ng, RING"
     },
     {
       "lead_id": "56618770",
@@ -10799,7 +10799,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call disc  not connected, ring, RING, ring, ring, RING, ring, ring , ringing"
+      "notes": "call disc  not connected, ring, RING, ring, ring, RING, ring, ring , ringing, RING"
     },
     {
       "lead_id": "56772615",
@@ -11135,7 +11135,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "steel trading  bto- 29cr ........ projection 31cr ....... propritership firm cx pitch pid and pay later cvx interested for kyc DETAILS SHARE ON MAIL, ring, ring, ring, RING call back, CALL BACK AFTER 4 DAYS, ring , ring,"
+      "notes": "steel trading  bto- 29cr ........ projection 31cr ....... propritership firm cx pitch pid and pay later cvx interested for kyc DETAILS SHARE ON MAIL, ring, ring, ring, RING call back, CALL BACK AFTER 4 DAYS, ring , ring,RING"
     },
     {
       "lead_id": "57116898",
@@ -11447,7 +11447,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "As discuss with shivam sangwan cx business medicien wholesale and trading bto-70cr projection 100cr cx currently busy in meeting call back after some time. CALL BACK, CALL BACK, CALL BACK, call cut not responding answer any call, RING, CALL CUT, RING, ring"
+      "notes": "As discuss with shivam sangwan cx business medicien wholesale and trading bto-70cr projection 100cr cx currently busy in meeting call back after some time. CALL BACK, CALL BACK, CALL BACK, call cut not responding answer any call, RING, CALL CUT, RING, ring, RING"
     },
     {
       "lead_id": "57865179",
@@ -11519,7 +11519,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "v-mail  ring, ring, ring, ring, ring,not reach, RING, ,ring, ring , ringing"
+      "notes": "v-mail  ring, ring, ring, ring, ring,not reach, RING, ,ring, ring , ringing, RING"
     },
     {
       "lead_id": "57865441",
@@ -12887,7 +12887,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RING, RING, ring, ring,  RING, ring , ring, ring , ringing"
+      "notes": "ring  RING, RING, ring, ring,  RING, ring , ring, ring , ringing, RING, RING"
     },
     {
       "lead_id": "57923268",
@@ -13055,7 +13055,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring cx business iron steel trading bto-60cr .projection 70cr .......cx out of city call , RING back after 4days 15dec, ring, call back cx apne bhai se baat krayega, ring, ring"
+      "notes": "ring cx business iron steel trading bto-60cr .projection 70cr .......cx out of city call , RING back after 4days 15dec, ring, call back cx apne bhai se baat krayega, ring, ring, RING"
     },
     {
       "lead_id": "58249259",
@@ -13775,7 +13775,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, ring , ringing"
+      "notes": "ring, ring , ringing, RING"
     },
     {
       "lead_id": "56778108",
@@ -13799,7 +13799,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ringing, ring, ring , ringing"
+      "notes": "Ringing, ring, ring , ringing, RING"
     },
     {
       "lead_id": "56966103",
@@ -13847,7 +13847,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, ring, ring , ringing"
+      "notes": "ring, ring, ring , ringing, RING, RING"
     },
     {
       "lead_id": "57079412",
