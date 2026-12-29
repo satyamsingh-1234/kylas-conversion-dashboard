@@ -1,12 +1,12 @@
 {
-  "timestamp": "29-Dec-2026 11:11:26 AM",
-  "updated_at_iso": "2026-12-29T11:11:26.747683+05:30",
+  "timestamp": "29-Dec-2026 11:23:01 AM",
+  "updated_at_iso": "2026-12-29T11:23:01.484867+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
     "delivered": "678,352",
     "delivery_rate": "62.9%",
-    "inbound_leads": 480,
+    "inbound_leads": 481,
     "ms": 141,
     "md": 112,
     "fl": 27,
@@ -22,7 +22,7 @@
       "Not Interested": 145,
       "Disqualified": 69,
       "Meeting Done": 88,
-      "New Lead Lending": 7,
+      "New Lead Lending": 8,
       "Meeting Scheduled": 29,
       "Not Connected (New Lead Lending)": 76,
       "File Login on LoS": 6,
@@ -37,10 +37,10 @@
       "File login on LoS": 1
     },
     "pid_vs_bl": {
-      "pid": 425,
+      "pid": 426,
       "bl": 55,
-      "new_lead_total": 7,
-      "new_lead_pid": 4,
+      "new_lead_total": 8,
+      "new_lead_pid": 5,
       "new_lead_bl": 3
     }
   },
@@ -62,17 +62,17 @@
     "oct": {
       "sent": 813617,
       "deliv": 511657,
-      "leads": 253,
+      "leads": 254,
       "ms": 86,
       "md": 69,
       "fl": 18,
       "cost": 82538,
-      "cpl": 326,
+      "cpl": 325,
       "deliv_rate": 62.9,
       "cost_fl": 4585
     },
     "growth": {
-      "leads": "+-10.3%",
+      "leads": "+-10.6%",
       "ms": "+-36.0%",
       "fl": "+-50.0%",
       "deliv": "+-67.4%"
@@ -106,7 +106,7 @@
           "fl": 11
         },
         "SMS": {
-          "leads": 332,
+          "leads": 333,
           "ms": 88,
           "md": 68,
           "fl": 16
@@ -10199,7 +10199,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RINGING -&nbsp;<br>ringing<br>ringing DISCUSS WITH VIKAS KALRA LAST YEAR TURNOVER-66 CR CURRENT YEAR PROJECTION-80 CR NOB- STEEL TRADING PITCHED FOR PID ROI -15% NOTES: ROI SENSITIVE AND NOT INTERESTED FOR THIS RATE AND TRY CONVINCED HIM FOR VIRTUAL MEETING WILL CONNECT TOMORROW ringing cx told coordinate with rahul , call disconnected"
+      "notes": "CALL RINGING -&nbsp;<br>ringing<br>ringing DISCUSS WITH VIKAS KALRA LAST YEAR TURNOVER-66 CR CURRENT YEAR PROJECTION-80 CR NOB- STEEL TRADING PITCHED FOR PID ROI -15% NOTES: ROI SENSITIVE AND NOT INTERESTED FOR THIS RATE AND TRY CONVINCED HIM FOR VIRTUAL MEETING WILL CONNECT TOMORROW ringing cx told coordinate with rahul , call disconnected call disconnected"
     },
     {
       "lead_id": "56428290",
@@ -15600,6 +15600,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "cx is busy ringing"
+    },
+    {
+      "lead_id": "56767802",
+      "lsq_id": "728154",
+      "name": "Monika Kankani .",
+      "phone": "—",
+      "company": "SAFFRON SPECIALITY PAPERS LIMITED",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_unrated_above25Cr",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "New Lead Lending",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": ""
     },
     {
       "lead_id": "56646141",
