@@ -1,6 +1,6 @@
 {
-  "timestamp": "29-Dec-2026 01:09:51 PM",
-  "updated_at_iso": "2026-12-29T13:09:51.588221+05:30",
+  "timestamp": "29-Dec-2026 01:24:57 PM",
+  "updated_at_iso": "2026-12-29T13:24:57.049939+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,15 +19,15 @@
     "cost_ms": "₹731",
     "cost_fl": "₹3846",
     "kylas_stages": {
-      "Not Interested": 145,
-      "Disqualified": 69,
+      "Not Interested": 146,
+      "Disqualified": 70,
       "Meeting Done": 88,
-      "New Lead Lending": 7,
+      "Not Connected (New Lead Lending)": 76,
       "Meeting Scheduled": 30,
-      "Not Connected (New Lead Lending)": 75,
       "File Login on LoS": 6,
-      "In Discussion (Lending)": 36,
+      "In Discussion (Lending)": 35,
       "Interested to Meet": 5,
+      "New Lead Lending": 5,
       "Interested for KYC": 5,
       "Closed Lost": 2,
       "Future Lead": 9,
@@ -39,9 +39,9 @@
     "pid_vs_bl": {
       "pid": 427,
       "bl": 55,
-      "new_lead_total": 7,
-      "new_lead_pid": 4,
-      "new_lead_bl": 3
+      "new_lead_total": 5,
+      "new_lead_pid": 3,
+      "new_lead_bl": 2
     }
   },
   "this_month": {
@@ -4693,7 +4693,7 @@
       "campaign": "BL_5Cr_25Cr_DB_16thDec26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Not Connected (New Lead Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -4703,7 +4703,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "No busy"
     },
     {
       "lead_id": "56391831",
@@ -5471,7 +5471,7 @@
       "is_ms_nov": true,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring Discuss with personal Mob account manger Chetan he is Manufeture of Pharmasutical business turn over 46-44 cr DIP Due to war situation or tariff roi pf inform as per policy he will confirm monday meeting time ring client said he will confirm dirctor call back day after tomorrow cx still not discuss with director and want to confirm tomorrow whether do a meeting or not. RINGING DIRECT CALL- RINGING ringing ringing direct call- ringing ringing ringing RINGING ringing busy direct call-ringing ringing ringing busy busy ringing ringing ringing busy ringing RINGING busy busy"
+      "notes": "Ring Discuss with personal Mob account manger Chetan he is Manufeture of Pharmasutical business turn over 46-44 cr DIP Due to war situation or tariff roi pf inform as per policy he will confirm monday meeting time ring client said he will confirm dirctor call back day after tomorrow cx still not discuss with director and want to confirm tomorrow whether do a meeting or not. RINGING DIRECT CALL- RINGING ringing ringing direct call- ringing ringing ringing RINGING ringing busy direct call-ringing ringing ringing busy busy ringing ringing ringing busy ringing RINGING busy busy busy"
     },
     {
       "lead_id": "56632599",
@@ -8279,7 +8279,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm not reachable Call forwarded busy busy busy"
+      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm not reachable Call forwarded busy busy busy switched off"
     },
     {
       "lead_id": "56770512",
@@ -9719,7 +9719,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY busy busy busy busy busy busy on another call busy ringing ringing ringing not reachable ringing busy busy busy"
+      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY busy busy busy busy busy busy on another call busy ringing ringing ringing not reachable ringing busy busy busy busy"
     },
     {
       "lead_id": "56861429",
@@ -11125,7 +11125,7 @@
       "campaign": "PID_CP_Database_25Cr_3rdDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -11135,7 +11135,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "BUSY Discussed in Ankit (Finance) last year -20 cr current year projection-22 cr nob-flour mill manufacturing unit pitched for PID AND PAYLATER ROI-1.25% cx will share email on whatsapp and will try to do a virtual meeting on monday once received a confirmation from cx side ringing ringing cx will share the official email id on whatsapp and meeting time busy busy busy busy busy busy busy ringing busy call disconnected due to network issue busy"
+      "notes": "BUSY Discussed in Ankit (Finance) last year -20 cr current year projection-22 cr nob-flour mill manufacturing unit pitched for PID AND PAYLATER ROI-1.25% cx will share email on whatsapp and will try to do a virtual meeting on monday once received a confirmation from cx side ringing ringing cx will share the official email id on whatsapp and meeting time busy busy busy busy busy busy busy ringing busy call disconnected due to network issue busy cx told no requirement now"
     },
     {
       "lead_id": "57102747",
@@ -11207,7 +11207,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing ringing busy ringing ringing ringing busy busy busy busy ringing ringing direct call- cx is on the way and want call back after 1 hrs busy ringing ringing busy ringing"
+      "notes": "busy ringing ringing busy ringing ringing ringing busy busy busy busy ringing ringing direct call- cx is on the way and want call back after 1 hrs busy ringing ringing busy ringing busy"
     },
     {
       "lead_id": "57120272",
@@ -11399,7 +11399,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back cx want call back on friday busy ringing busy busy busy"
+      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back cx want call back on friday busy ringing busy busy busy call received and disconnected by cx"
     },
     {
       "lead_id": "57864916",
@@ -11423,7 +11423,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable not reachable busy not reachable call ended busy"
+      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable not reachable busy not reachable call ended busy busy"
     },
     {
       "lead_id": "57864988",
@@ -13103,7 +13103,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing call disconnected due to network issue not reachable cx is not comfortable on call to discuss and told will visit our office and shared details to srinivas ringing ringing busy ringing not reachable"
+      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing call disconnected due to network issue not reachable cx is not comfortable on call to discuss and told will visit our office and shared details to srinivas ringing ringing busy ringing not reachable ringing"
     },
     {
       "lead_id": "58277844",
@@ -13991,7 +13991,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable direct call- cx want call back after 10 mins ringing direct call- busy busy direct call-ringing busy"
+      "notes": "not reachable direct call- cx want call back after 10 mins ringing direct call- busy busy direct call-ringing busy busy"
     },
     {
       "lead_id": "58539796",
@@ -14567,7 +14567,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx shared CA NUMBER TO discuss in details about the product 9713120037- pawan discussed with CA and just brief about the company and products he is travelling will do a call back Discussed with CA Pawan F.Y-24-25-140  CR F.Y-25-26-150  CR NOB-TRADING OF Manufacturer And Wholesale Trading of a wide range of Psyllium Husk,Mustard Seeds, Soyabean Seeds etc. PITCHED FOR PID ROI-14-15% Notes: cx is roi sensitive looking for 8% CX confirm on whatsapp whether want to do a virtual meeting or not."
+      "notes": "cx shared CA NUMBER TO discuss in details about the product 9713120037- pawan discussed with CA and just brief about the company and products he is travelling will do a call back Discussed with CA Pawan F.Y-24-25-140  CR F.Y-25-26-150  CR NOB-TRADING OF Manufacturer And Wholesale Trading of a wide range of Psyllium Husk,Mustard Seeds, Soyabean Seeds etc. PITCHED FOR PID ROI-14-15% Notes: cx is roi sensitive looking for 8% CX confirm on whatsapp whether want to do a virtual meeting or not. busy"
     },
     {
       "lead_id": "58095474",
@@ -15949,7 +15949,7 @@
       "campaign": "TREds_BBB_500 Cr_12thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Disqualified",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -15959,7 +15959,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "already rejected by credit"
     },
     {
       "lead_id": "58294166",
