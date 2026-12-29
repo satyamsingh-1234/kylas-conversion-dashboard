@@ -1,6 +1,6 @@
 {
-  "timestamp": "29-Dec-2026 06:20:11 PM",
-  "updated_at_iso": "2026-12-29T18:20:11.248681+05:30",
+  "timestamp": "29-Dec-2026 06:35:25 PM",
+  "updated_at_iso": "2026-12-29T18:35:25.378053+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,11 +19,11 @@
     "cost_ms": "₹721",
     "cost_fl": "₹3846",
     "kylas_stages": {
-      "Not Interested": 148,
+      "Not Interested": 149,
       "Disqualified": 71,
       "Meeting Done": 89,
-      "Not Connected (New Lead Lending)": 75,
       "Meeting Scheduled": 30,
+      "Not Connected (New Lead Lending)": 74,
       "File Login on LoS": 6,
       "In Discussion (Lending)": 34,
       "Interested to Meet": 5,
@@ -4709,7 +4709,7 @@
       "campaign": "BL_5Cr_25Cr_DB_16thDec26",
       "is_pid": false,
       "product": "BL (10-24 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -4719,7 +4719,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "No busy"
+      "notes": "No busy Discuss with Personal mob client said need to SID buyer is not rated interested in PID"
     },
     {
       "lead_id": "56391831",
