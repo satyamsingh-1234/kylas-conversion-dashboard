@@ -1,12 +1,12 @@
 {
-  "timestamp": "29-Dec-2026 11:37:14 AM",
-  "updated_at_iso": "2026-12-29T11:37:14.441173+05:30",
+  "timestamp": "29-Dec-2026 11:52:16 AM",
+  "updated_at_iso": "2026-12-29T11:52:16.376696+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
     "delivered": "678,352",
     "delivery_rate": "62.9%",
-    "inbound_leads": 481,
+    "inbound_leads": 482,
     "ms": 141,
     "md": 112,
     "fl": 27,
@@ -15,7 +15,7 @@
     "file_login": 27,
     "total_spend": "₹103,844",
     "total_cost": 103844,
-    "cpl": "₹216",
+    "cpl": "₹215",
     "cost_ms": "₹736",
     "cost_fl": "₹3846",
     "kylas_stages": {
@@ -26,7 +26,7 @@
       "Meeting Scheduled": 29,
       "Not Connected (New Lead Lending)": 76,
       "File Login on LoS": 6,
-      "In Discussion (Lending)": 34,
+      "In Discussion (Lending)": 35,
       "Interested to Meet": 6,
       "Interested for KYC": 5,
       "Closed Lost": 2,
@@ -37,7 +37,7 @@
       "File login on LoS": 1
     },
     "pid_vs_bl": {
-      "pid": 426,
+      "pid": 427,
       "bl": 55,
       "new_lead_total": 7,
       "new_lead_pid": 4,
@@ -50,12 +50,12 @@
     "nov": {
       "sent": 264391,
       "deliv": 166695,
-      "leads": 227,
+      "leads": 228,
       "ms": 55,
       "md": 43,
       "fl": 9,
       "cost": 21306,
-      "cpl": 94,
+      "cpl": 93,
       "deliv_rate": 63.0,
       "cost_fl": 2367
     },
@@ -72,7 +72,7 @@
       "cost_fl": 4585
     },
     "growth": {
-      "leads": "+-10.6%",
+      "leads": "+-10.2%",
       "ms": "+-36.0%",
       "fl": "+-50.0%",
       "deliv": "+-67.4%"
@@ -86,7 +86,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 226,
+          "leads": 227,
           "ms": 55,
           "md": 43,
           "fl": 9
@@ -106,7 +106,7 @@
           "fl": 11
         },
         "SMS": {
-          "leads": 333,
+          "leads": 334,
           "ms": 88,
           "md": 68,
           "fl": 16
@@ -122,7 +122,7 @@
     "top_campaigns": [
       {
         "camp_name": "PID_CP_Database_25Cr_3rdDec26",
-        "leads": 129,
+        "leads": 130,
         "ms": 33,
         "md": 28,
         "fl": 5,
@@ -1082,7 +1082,7 @@
       "sent": 43670,
       "delivered": 21012,
       "cost": 4728.0,
-      "leads": 19,
+      "leads": 18,
       "ms": 10,
       "md": 9,
       "fl": 4,
@@ -3117,7 +3117,7 @@
         "sent": 43670,
         "delivered": 21012,
         "cost": 4728.0,
-        "leads": 19,
+        "leads": 18,
         "ms": 10,
         "md": 9,
         "fl": 4,
@@ -8018,30 +8018,6 @@
       "notes": "He said share all details on whts app customer said he will share docs tomorrow call disconnect by cx not interested due to high ROI not interested cx side call dis"
     },
     {
-      "lead_id": "57174827",
-      "lsq_id": "57174827",
-      "name": "Vishal Patel .",
-      "phone": "9638734008",
-      "company": "Dev Satya Infra Pvt Ltd",
-      "turnover": "Above ₹100 Cr",
-      "turnover_bucket": "Above ₹100 Cr",
-      "channel": "EMAIL",
-      "campaign": "LSQ_Final_Workable_25Cr_16thNov",
-      "is_pid": true,
-      "product": "PID (>25 Cr)",
-      "stage": "Disqualified",
-      "meet_time": "",
-      "meet_done": "",
-      "file_login": "",
-      "ms": false,
-      "md": false,
-      "fl": false,
-      "is_ms_nov": false,
-      "is_md_nov": false,
-      "is_fl_nov": false,
-      "notes": "In discussion with sales desk"
-    },
-    {
       "lead_id": "57176346",
       "lsq_id": "57176346",
       "name": "V SANTHANAM .",
@@ -10056,6 +10032,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "CALL BACK 14 DECEMBER MONAY CALL BACK CUSTOMER IS GOING OUT OFF STATION -CALL BACK voice mail  voice mail - voice mail -"
+    },
+    {
+      "lead_id": "56393054",
+      "lsq_id": "374795",
+      "name": "Satya Prakash Agarwal .",
+      "phone": "—",
+      "company": "M/S AJANTA STEELS",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_CP_Database_25Cr_3rdDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "In Discussion (Lending)",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "ringing<br>busy<br>ringing<br>piched pid he is father will discuss his son and told me<br>ringing RINGING  CALL DISCONNECT BY CX RINGING"
     },
     {
       "lead_id": "56393212",
@@ -15624,6 +15624,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "Discuss with Accountant Monika she said doing Notebook manufacturing turn over 350 cr projection 400 cr need to PID ready to meet virtual meeting today at 3 pm ROI or PF inform as per Policy"
+    },
+    {
+      "lead_id": "57174827",
+      "lsq_id": "57174827",
+      "name": "Vishal Patel .",
+      "phone": "9638734008",
+      "company": "Dev Satya Infra Pvt Ltd",
+      "turnover": "Above ₹100 Cr",
+      "turnover_bucket": "Above ₹100 Cr",
+      "channel": "EMAIL",
+      "campaign": "PID_unrated_above25Cr",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Disqualified",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "In discussion with sales desk"
     },
     {
       "lead_id": "56646141",
