@@ -1,6 +1,6 @@
 {
-  "timestamp": "29-Dec-2026 11:23:01 AM",
-  "updated_at_iso": "2026-12-29T11:23:01.484867+05:30",
+  "timestamp": "29-Dec-2026 11:37:14 AM",
+  "updated_at_iso": "2026-12-29T11:37:14.441173+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -22,12 +22,12 @@
       "Not Interested": 145,
       "Disqualified": 69,
       "Meeting Done": 88,
-      "New Lead Lending": 8,
+      "New Lead Lending": 7,
       "Meeting Scheduled": 29,
       "Not Connected (New Lead Lending)": 76,
       "File Login on LoS": 6,
       "In Discussion (Lending)": 34,
-      "Interested to Meet": 5,
+      "Interested to Meet": 6,
       "Interested for KYC": 5,
       "Closed Lost": 2,
       "Future Lead": 9,
@@ -39,8 +39,8 @@
     "pid_vs_bl": {
       "pid": 426,
       "bl": 55,
-      "new_lead_total": 8,
-      "new_lead_pid": 5,
+      "new_lead_total": 7,
+      "new_lead_pid": 4,
       "new_lead_bl": 3
     }
   },
@@ -15613,7 +15613,7 @@
       "campaign": "PID_unrated_above25Cr",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "New Lead Lending",
+      "stage": "Interested to Meet",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -15623,7 +15623,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": ""
+      "notes": "Discuss with Accountant Monika she said doing Notebook manufacturing turn over 350 cr projection 400 cr need to PID ready to meet virtual meeting today at 3 pm ROI or PF inform as per Policy"
     },
     {
       "lead_id": "56646141",
@@ -15983,7 +15983,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Discussed with Abhishek 31 March 2026-380 cr current year Projection-400 cr Nob- MANUFACTURING OF TRUNKS, SUIT-CASES, VANITY-CASES, EXECUTIVE- CASES, BRIEF-CASES, SCHOOL SATCHELS, SPECTACLE CASES, Product- Vendor financing rating-BBB Discussed with rahul sir and awaiting for confirmation on whatsapp for virtual meeting CALL FORWARDED call forwarded call ended call forwarded call forwarded cx confirmed on whatsapp will join office in tuesday next week and will do connect accordingly call forwarded"
+      "notes": "Discussed with Abhishek 31 March 2026-380 cr current year Projection-400 cr Nob- MANUFACTURING OF TRUNKS, SUIT-CASES, VANITY-CASES, EXECUTIVE- CASES, BRIEF-CASES, SCHOOL SATCHELS, SPECTACLE CASES, Product- Vendor financing rating-BBB Discussed with rahul sir and awaiting for confirmation on whatsapp for virtual meeting CALL FORWARDED call forwarded call ended call forwarded call forwarded cx confirmed on whatsapp will join office in tuesday next week and will do connect accordingly call forwarded call forwarded"
     },
     {
       "lead_id": "57464083",
