@@ -1,6 +1,6 @@
 {
-  "timestamp": "29-Dec-2026 04:51:25 PM",
-  "updated_at_iso": "2026-12-29T16:51:25.085375+05:30",
+  "timestamp": "29-Dec-2026 05:06:05 PM",
+  "updated_at_iso": "2026-12-29T17:06:05.794716+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,13 +19,13 @@
     "cost_ms": "₹721",
     "cost_fl": "₹3846",
     "kylas_stages": {
-      "Not Interested": 147,
+      "Not Interested": 148,
       "Disqualified": 71,
       "Meeting Done": 89,
       "Not Connected (New Lead Lending)": 76,
       "Meeting Scheduled": 29,
       "File Login on LoS": 6,
-      "In Discussion (Lending)": 35,
+      "In Discussion (Lending)": 34,
       "Interested to Meet": 5,
       "New Lead Lending": 6,
       "Interested for KYC": 5,
@@ -6951,7 +6951,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  busy RING, ring  ring ring ring, ring, ring, ring, RING, RING, ring, RING, RING, RING, ring , ringing, ring"
+      "notes": "ring  busy RING, ring  ring ring ring, ring, ring, ring, RING, RING, ring, RING, RING, RING, ring , ringing, ring, ring"
     },
     {
       "lead_id": "56639907",
@@ -8583,7 +8583,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring, ring, RING, CALLC UT., call cut, RING, RING, RING, ring, RING"
+      "notes": "ring  RINGING call forwarded call forwarded , Ringing , Ringing, RING, RING, ring, RING, ring, ring, RING, CALLC UT., call cut, RING, RING, RING, ring, RING, RING"
     },
     {
       "lead_id": "56968213",
@@ -14477,7 +14477,7 @@
       "campaign": "PID_Database_Above100Cr_19thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -14487,7 +14487,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring&nbsp;<br>ring<br>ring not reachable, CALL BACK, ring, ring"
+      "notes": "ring&nbsp;<br>ring<br>ring not reachable, CALL BACK, ring, ring, cx ni no need"
     },
     {
       "lead_id": "56639599",
