@@ -1,6 +1,6 @@
 {
-  "timestamp": "29-Dec-2026 04:21:49 PM",
-  "updated_at_iso": "2026-12-29T16:21:49.002592+05:30",
+  "timestamp": "29-Dec-2026 04:39:34 PM",
+  "updated_at_iso": "2026-12-29T16:39:33.993935+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -13341,7 +13341,7 @@
     {
       "lead_id": "57240168",
       "lsq_id": "",
-      "name": "KRISHNA PANDEY .",
+      "name": "KRISHNA PANDEY",
       "phone": "—",
       "company": "NUVEQ HOLIDAYS PRIVATE LIMITED",
       "turnover": "Above ₹25 Cr",
@@ -13360,7 +13360,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CALL RINGINGCALL RINGING RINGING"
+      "notes": "CALL RINGINGCALL RINGING RINGING CX IS BUSY -"
     },
     {
       "lead_id": "57864824",
@@ -14224,7 +14224,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx ringing -call ringing -call ringing -"
+      "notes": "cx ringing -call ringing -call ringing -voice mail -"
     },
     {
       "lead_id": "58725191",
