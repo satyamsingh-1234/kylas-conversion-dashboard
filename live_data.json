@@ -1,12 +1,12 @@
 {
-  "timestamp": "29-Dec-2026 01:54:48 PM",
-  "updated_at_iso": "2026-12-29T13:54:48.193471+05:30",
+  "timestamp": "29-Dec-2026 02:07:41 PM",
+  "updated_at_iso": "2026-12-29T14:07:41.666005+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
     "delivered": "678,352",
     "delivery_rate": "62.9%",
-    "inbound_leads": 482,
+    "inbound_leads": 483,
     "ms": 142,
     "md": 112,
     "fl": 27,
@@ -25,7 +25,7 @@
       "Not Connected (New Lead Lending)": 76,
       "Meeting Scheduled": 30,
       "File Login on LoS": 6,
-      "In Discussion (Lending)": 35,
+      "In Discussion (Lending)": 36,
       "Interested to Meet": 5,
       "New Lead Lending": 5,
       "Interested for KYC": 5,
@@ -37,7 +37,7 @@
       "File login on LoS": 1
     },
     "pid_vs_bl": {
-      "pid": 427,
+      "pid": 428,
       "bl": 55,
       "new_lead_total": 5,
       "new_lead_pid": 3,
@@ -50,7 +50,7 @@
     "nov": {
       "sent": 264391,
       "deliv": 166695,
-      "leads": 228,
+      "leads": 229,
       "ms": 55,
       "md": 43,
       "fl": 9,
@@ -72,7 +72,7 @@
       "cost_fl": 4585
     },
     "growth": {
-      "leads": "+-10.2%",
+      "leads": "+-9.8%",
       "ms": "+-36.8%",
       "fl": "+-50.0%",
       "deliv": "+-67.4%"
@@ -86,7 +86,7 @@
           "fl": 0
         },
         "SMS": {
-          "leads": 227,
+          "leads": 228,
           "ms": 55,
           "md": 43,
           "fl": 9
@@ -106,7 +106,7 @@
           "fl": 11
         },
         "SMS": {
-          "leads": 334,
+          "leads": 335,
           "ms": 89,
           "md": 68,
           "fl": 16
@@ -311,6 +311,22 @@
         "cost": 2540.0,
         "template": "DYK_BL",
         "seg_name": "BL_5Cr_25Cr_DB"
+      },
+      {
+        "camp_name": "PID_Database_Above100Cr_28thDec26",
+        "leads": 1,
+        "ms": 0,
+        "md": 0,
+        "fl": 0,
+        "channel": "SMS",
+        "date": "28thDec26",
+        "msg_num": "Live",
+        "completed": "Yes",
+        "sent": 0,
+        "delivered": 0,
+        "cost": 0,
+        "template": "",
+        "seg_name": "PID_Database_Above100Cr_28thDec26"
       }
     ]
   },
@@ -4847,7 +4863,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing, ring  No busy - cx is busy - cx is busy cx is busy - cx is busy, switchoff, RING, ring , ringing , ringing, RING"
+      "notes": "<strong><em>ring - cx is busy another call - call ringing - customer number is busy&nbsp;<strong id=\"isPasted\"><em>customer number is busy&nbsp;</em></strong></em></strong> CX IS BUSY ON ANNOTHER CALL ringing ringing, ring  No busy - cx is busy - cx is busy cx is busy - cx is busy, switchoff, RING, ring , ringing , ringing, RING, ring, ring"
     },
     {
       "lead_id": "56638738",
@@ -6479,7 +6495,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable NOT Reachable NOT Reachable ringing , Busy, ring, RING, ring, ring, ring , ringing, RING"
+      "notes": "not reachable not reachable not reachable NOT Reachable NOT Reachable ringing , Busy, ring, RING, ring, ring, ring , ringing, RING, ring"
     },
     {
       "lead_id": "56555221",
@@ -10391,7 +10407,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING, ring, RING, ring, RING, ring, ring , ringing, CALLCUT"
+      "notes": "V-mail  Ringing<br>Voice mail<br>Voice mail, ring, ring, ring, RING, ring, RING, ring, RING, ring, ring , ringing, CALLCUT, ring"
     },
     {
       "lead_id": "56500030",
@@ -11351,7 +11367,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring  ring, ring, ring, RING, ring, ring, RING, ring, ring , ringing, RING"
+      "notes": "ring  ring, ring, ring, RING, ring, ring, RING, ring, ring , ring, ringing, RING"
     },
     {
       "lead_id": "57864780",
@@ -14605,7 +14621,7 @@
       "campaign": "PID_Database_Above100Cr_19thDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "In Discussion (Lending)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -14615,7 +14631,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring, RING, ring, ring"
+      "notes": "ring, RING, ring, ring, call back"
     },
     {
       "lead_id": "58713726",
@@ -14712,6 +14728,30 @@
       "is_md_nov": false,
       "is_fl_nov": false,
       "notes": "cx said call back later after 2 day ringing"
+    },
+    {
+      "lead_id": "56760419",
+      "lsq_id": "753946",
+      "name": "aakash .",
+      "phone": "—",
+      "company": "TELE SALE TRADING",
+      "turnover": "Above ₹25 Cr",
+      "turnover_bucket": "₹25 Cr – ₹50 Cr",
+      "channel": "SMS",
+      "campaign": "PID_Database_Above100Cr_28thDec26",
+      "is_pid": true,
+      "product": "PID (>25 Cr)",
+      "stage": "Not Connected (New Lead Lending)",
+      "meet_time": "",
+      "meet_done": "",
+      "file_login": "",
+      "ms": false,
+      "md": false,
+      "fl": false,
+      "is_ms_nov": false,
+      "is_md_nov": false,
+      "is_fl_nov": false,
+      "notes": "Ringing"
     },
     {
       "lead_id": "57061303",
@@ -15215,7 +15255,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, RING , RING, call back, ring, ring, CALL CUT, ring, ring, RING"
+      "notes": "RING, RING , RING, call back, ring, ring, CALL CUT, ring, ring, RING, ring"
     },
     {
       "lead_id": "57691617",
