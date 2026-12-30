@@ -1,6 +1,6 @@
 {
-  "timestamp": "30-Dec-2026 11:23:37 AM",
-  "updated_at_iso": "2026-12-30T11:23:37.587327+05:30",
+  "timestamp": "30-Dec-2026 11:38:07 AM",
+  "updated_at_iso": "2026-12-30T11:38:07.870033+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -7335,7 +7335,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing ringing busy busy busy busy not reachable busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing ringing busy busy busy busy not reachable busy busy"
     },
     {
       "lead_id": "57022211",
@@ -8247,7 +8247,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing ringing busy busy ringing ringing busy"
+      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing ringing busy busy ringing ringing busy busy"
     },
     {
       "lead_id": "56671501",
@@ -8871,7 +8871,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
+      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
     },
     {
       "lead_id": "56402182",
@@ -9039,7 +9039,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY call forwarded busy busy ringing ringing call forwarded call forwarded busy call forwarded"
+      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY call forwarded busy busy ringing ringing call forwarded call forwarded busy call forwarded call forwarded"
     },
     {
       "lead_id": "56705029",
@@ -14079,7 +14079,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded"
+      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded call forwarded"
     },
     {
       "lead_id": "58566446",
