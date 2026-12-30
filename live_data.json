@@ -1,6 +1,6 @@
 {
-  "timestamp": "30-Dec-2026 02:38:12 PM",
-  "updated_at_iso": "2026-12-30T14:38:12.169546+05:30",
+  "timestamp": "30-Dec-2026 02:53:28 PM",
+  "updated_at_iso": "2026-12-30T14:53:28.305479+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -16124,7 +16124,7 @@
     {
       "lead_id": "57257254",
       "lsq_id": "",
-      "name": "SaCHIN teST kYLAS Copy",
+      "name": "SaCHIN teST kYLAS 2",
       "phone": "—",
       "company": "Ayush test . Enterprises",
       "turnover": "Above ₹25 Cr",
