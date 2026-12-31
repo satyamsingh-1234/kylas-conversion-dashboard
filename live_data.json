@@ -1,6 +1,6 @@
 {
-  "timestamp": "31-Dec-2026 06:22:52 PM",
-  "updated_at_iso": "2026-12-31T18:22:52.752136+05:30",
+  "timestamp": "31-Dec-2026 06:37:22 PM",
+  "updated_at_iso": "2026-12-31T18:37:22.783324+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -7311,7 +7311,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded call forwarded busy AI- call forwarded busy AI- call forwarded AI- call forwarded busy ringing busy ringing ringing call forwarded ringing not reachable busy busy busy ringing"
+      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded call forwarded busy AI- call forwarded busy AI- call forwarded AI- call forwarded busy ringing busy ringing ringing call forwarded ringing not reachable busy busy busy ringing busy"
     },
     {
       "lead_id": "57022181",
