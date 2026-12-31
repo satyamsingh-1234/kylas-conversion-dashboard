@@ -1,6 +1,6 @@
 {
-  "timestamp": "31-Dec-2026 05:22:02 PM",
-  "updated_at_iso": "2026-12-31T17:22:02.246432+05:30",
+  "timestamp": "31-Dec-2026 05:37:57 PM",
+  "updated_at_iso": "2026-12-31T17:37:57.042358+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -6687,7 +6687,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off switched off Switch off Switch off Switch off , ringing Switch off Switch off switched off Switch off Switch off Switch off switched off"
+      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off switched off Switch off Switch off Switch off , ringing Switch off Switch off switched off Switch off Switch off Switch off switched off Switch off"
     },
     {
       "lead_id": "56395472",
@@ -8295,7 +8295,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm not reachable Call forwarded busy busy busy switched off busy call received and disconnected by cx call received and disconnected by cx"
+      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm not reachable Call forwarded busy busy busy switched off busy call received and disconnected by cx call received and disconnected by cx busy"
     },
     {
       "lead_id": "56770512",
@@ -11439,7 +11439,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable not reachable busy not reachable call ended busy busy busy busy busy"
+      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable not reachable busy not reachable call ended busy busy busy busy busy busy"
     },
     {
       "lead_id": "57864988",
@@ -14079,7 +14079,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded call forwarded call forwarded call forwarded call forwarded ringing"
+      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded call forwarded call forwarded call forwarded call forwarded ringing ringing"
     },
     {
       "lead_id": "58566446",
