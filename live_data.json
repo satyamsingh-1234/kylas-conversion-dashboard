@@ -1,6 +1,6 @@
 {
-  "timestamp": "31-Dec-2026 06:07:05 PM",
-  "updated_at_iso": "2026-12-31T18:07:05.652165+05:30",
+  "timestamp": "31-Dec-2026 06:22:52 PM",
+  "updated_at_iso": "2026-12-31T18:22:52.752136+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -14391,7 +14391,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call ended number not on whatsapp call ended call ended call ended call ended call ended not reachable call ended not reachable not reachable not reachable call ended call ended call ended"
+      "notes": "call ended number not on whatsapp call ended call ended call ended call ended call ended not reachable call ended not reachable not reachable not reachable call ended call ended call ended call ended"
     },
     {
       "lead_id": "58564950",
