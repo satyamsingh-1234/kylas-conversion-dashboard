@@ -1,6 +1,6 @@
 {
-  "timestamp": "31-Dec-2026 05:37:57 PM",
-  "updated_at_iso": "2026-12-31T17:37:57.042358+05:30",
+  "timestamp": "31-Dec-2026 05:52:29 PM",
+  "updated_at_iso": "2026-12-31T17:52:29.088820+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -8871,7 +8871,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
+      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
     },
     {
       "lead_id": "56402182",
@@ -15423,7 +15423,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy busy not accepting call not reachable busy busy ringing busy not accepting call not reachable not accepting call"
+      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy busy not accepting call not reachable busy busy ringing busy not accepting call not reachable not accepting call not accepting call"
     },
     {
       "lead_id": "57816777",
