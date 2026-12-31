@@ -1,6 +1,6 @@
 {
-  "timestamp": "31-Dec-2026 05:52:29 PM",
-  "updated_at_iso": "2026-12-31T17:52:29.088820+05:30",
+  "timestamp": "31-Dec-2026 06:07:05 PM",
+  "updated_at_iso": "2026-12-31T18:07:05.652165+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -13311,7 +13311,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing ringing RINGING busy busy ringing ringing busy ringing ringing"
+      "notes": "ringing ringing ringing RINGING busy busy ringing ringing busy ringing ringing ringing"
     },
     {
       "lead_id": "57112624",
