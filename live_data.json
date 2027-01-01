@@ -1,6 +1,6 @@
 {
-  "timestamp": "01-Jan-2027 06:51:20 PM",
-  "updated_at_iso": "2027-01-01T18:51:20.040751+05:30",
+  "timestamp": "02-Jan-2027 12:24:40 AM",
+  "updated_at_iso": "2027-01-02T00:24:40.275689+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -8835,7 +8835,7 @@
     {
       "lead_id": "56705029",
       "lsq_id": "624934",
-      "name": "Shivraman Subramanian",
+      "name": "Subramaniam Shivram",
       "phone": "9820140413",
       "company": "SILVEREDGE FORMWORK pvt ltd",
       "turnover": "₹25 – 100 Cr",
