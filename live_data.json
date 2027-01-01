@@ -1,6 +1,6 @@
 {
-  "timestamp": "31-Dec-2026 06:52:29 PM",
-  "updated_at_iso": "2026-12-31T18:52:29.563833+05:30",
+  "timestamp": "01-Jan-2027 02:38:29 PM",
+  "updated_at_iso": "2027-01-01T14:38:29.693621+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -45,51 +45,51 @@
     }
   },
   "this_month": {
-    "month_label": "December 2026 (Current Month)",
-    "criteria": "Kylas Rule: MS = Meeting Date & Time in Dec 2026; MD = Meeting Done Date & Time in Dec 2026",
+    "month_label": "January 2027 (Current Month)",
+    "criteria": "Kylas Rule: MS = Meeting Date & Time in Jan 2027; MD = Meeting Done Date & Time in Jan 2027",
     "nov": {
-      "sent": 264391,
-      "deliv": 166695,
-      "leads": 231,
-      "ms": 57,
-      "md": 45,
-      "fl": 9,
-      "cost": 21306,
-      "cpl": 92,
-      "deliv_rate": 63.0,
-      "cost_fl": 2367
+      "sent": 548943,
+      "deliv": 342776,
+      "leads": 0,
+      "ms": 0,
+      "md": 0,
+      "fl": 0,
+      "cost": 87130,
+      "cpl": 0,
+      "deliv_rate": 62.4,
+      "cost_fl": 0
     },
     "oct": {
-      "sent": 813617,
-      "deliv": 511657,
-      "leads": 254,
-      "ms": 87,
-      "md": 69,
-      "fl": 18,
-      "cost": 82538,
-      "cpl": 325,
+      "sent": 1078008,
+      "deliv": 678352,
+      "leads": 485,
+      "ms": 144,
+      "md": 114,
+      "fl": 27,
+      "cost": 103844,
+      "cpl": 214,
       "deliv_rate": 62.9,
-      "cost_fl": 4585
+      "cost_fl": 3846
     },
     "growth": {
-      "leads": "+-9.1%",
-      "ms": "+-34.5%",
-      "fl": "+-50.0%",
-      "deliv": "+-67.4%"
+      "leads": "+-100.0%",
+      "ms": "+-100.0%",
+      "fl": "+-100.0%",
+      "deliv": "+-49.5%"
     },
     "channel_stats": {
       "current_month": {
         "EMAIL": {
-          "leads": 1,
+          "leads": 0,
           "ms": 0,
           "md": 0,
           "fl": 0
         },
         "SMS": {
-          "leads": 230,
-          "ms": 57,
-          "md": 45,
-          "fl": 9
+          "leads": 0,
+          "ms": 0,
+          "md": 0,
+          "fl": 0
         },
         "WHATSAPP": {
           "leads": 0,
@@ -119,216 +119,7 @@
         }
       }
     },
-    "top_campaigns": [
-      {
-        "camp_name": "PID_CP_Database_25Cr_3rdDec26",
-        "leads": 130,
-        "ms": 33,
-        "md": 28,
-        "fl": 5,
-        "channel": "SMS",
-        "date": "3rdDec26",
-        "msg_num": "Live",
-        "completed": "Yes",
-        "sent": 0,
-        "delivered": 0,
-        "cost": 0,
-        "template": "",
-        "seg_name": "PID_CP_Database_25Cr_3rdDec26"
-      },
-      {
-        "camp_name": "PID_Database_25Cr_100Cr_21stDec26",
-        "leads": 30,
-        "ms": 5,
-        "md": 3,
-        "fl": 1,
-        "channel": "SMS",
-        "date": "21stDec26",
-        "msg_num": "Live",
-        "completed": "Yes",
-        "sent": 0,
-        "delivered": 0,
-        "cost": 0,
-        "template": "",
-        "seg_name": "PID_Database_25Cr_100Cr_21stDec26"
-      },
-      {
-        "camp_name": "PID_Database_25Cr_100Cr_17thDec26",
-        "leads": 17,
-        "ms": 5,
-        "md": 5,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "",
-        "msg_num": "Message 1",
-        "completed": "NO",
-        "sent": 62987,
-        "delivered": 31222,
-        "cost": 4683.0,
-        "template": "PID_Big_Order_FY2627",
-        "seg_name": "PID_Database_25Cr_100Cr"
-      },
-      {
-        "camp_name": "PID_Database_Above100Cr_19thDec26",
-        "leads": 13,
-        "ms": 5,
-        "md": 3,
-        "fl": 1,
-        "channel": "SMS",
-        "date": "19thDec26",
-        "msg_num": "Live",
-        "completed": "Yes",
-        "sent": 0,
-        "delivered": 0,
-        "cost": 0,
-        "template": "",
-        "seg_name": "PID_Database_Above100Cr_19thDec26"
-      },
-      {
-        "camp_name": "PID_Industry_DB_10thDec26",
-        "leads": 8,
-        "ms": 1,
-        "md": 1,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "",
-        "msg_num": "Message 2",
-        "completed": "Yes",
-        "sent": 62868,
-        "delivered": 33013,
-        "cost": 4952.0,
-        "template": "PID_SMS_Industry_2",
-        "seg_name": "LSQ_Industry_25Cr"
-      },
-      {
-        "camp_name": "PID_Database_Above100Cr_15thDec26",
-        "leads": 6,
-        "ms": 3,
-        "md": 1,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "",
-        "msg_num": "Message 1",
-        "completed": "NO",
-        "sent": 30778,
-        "delivered": 15551,
-        "cost": 2333.0,
-        "template": "PID_Big_Order_FY2627",
-        "seg_name": "PID_Database_Above100Cr"
-      },
-      {
-        "camp_name": "PID_TReDs_Audience_BBB-&Above_22ndDec26",
-        "leads": 5,
-        "ms": 0,
-        "md": 0,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "22ndDec26",
-        "msg_num": "Live",
-        "completed": "Yes",
-        "sent": 0,
-        "delivered": 0,
-        "cost": 0,
-        "template": "",
-        "seg_name": "PID_TReDs_Audience_BBB-&Above_22ndDec26"
-      },
-      {
-        "camp_name": "TREds_BBB_500 Cr_11thDec26",
-        "leads": 5,
-        "ms": 1,
-        "md": 1,
-        "fl": 1,
-        "channel": "SMS",
-        "date": "",
-        "msg_num": "Message 4",
-        "completed": "NO",
-        "sent": 21900,
-        "delivered": 21900,
-        "cost": 2190.0,
-        "template": "TREds_4",
-        "seg_name": "TREds_BBB_500 Cr"
-      },
-      {
-        "camp_name": "TREds_BBB_500 Cr_12thDec26",
-        "leads": 5,
-        "ms": 2,
-        "md": 1,
-        "fl": 1,
-        "channel": "SMS",
-        "date": "",
-        "msg_num": "Message 1",
-        "completed": "NO",
-        "sent": 4823,
-        "delivered": 4823,
-        "cost": 482.0,
-        "template": "TREds_5",
-        "seg_name": "TREds_BBB_500 Cr"
-      },
-      {
-        "camp_name": "BL_5Cr_25Cr_DB_09thDec26",
-        "leads": 4,
-        "ms": 0,
-        "md": 0,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "",
-        "msg_num": "Message 1",
-        "completed": "Yes",
-        "sent": 14502,
-        "delivered": 6457,
-        "cost": 969.0,
-        "template": "BL_SMS_2",
-        "seg_name": "BL_5Cr_25Cr_DB"
-      },
-      {
-        "camp_name": "BL_5Cr_25Cr_DB_16thDec26",
-        "leads": 4,
-        "ms": 0,
-        "md": 0,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "",
-        "msg_num": "Message 2",
-        "completed": "Yes",
-        "sent": 22176,
-        "delivered": 20686,
-        "cost": 2069.0,
-        "template": "BL_Email_BBP",
-        "seg_name": "BL_5Cr_25Cr_DB"
-      },
-      {
-        "camp_name": "PID_Database_Above100Cr_28thDec26",
-        "leads": 3,
-        "ms": 1,
-        "md": 1,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "28thDec26",
-        "msg_num": "Live",
-        "completed": "Yes",
-        "sent": 0,
-        "delivered": 0,
-        "cost": 0,
-        "template": "",
-        "seg_name": "PID_Database_Above100Cr_28thDec26"
-      },
-      {
-        "camp_name": "BL_5Cr_25Cr_DB_10thDec26",
-        "leads": 1,
-        "ms": 1,
-        "md": 1,
-        "fl": 0,
-        "channel": "SMS",
-        "date": "",
-        "msg_num": "Message 1",
-        "completed": "Yes",
-        "sent": 22605,
-        "delivered": 11291,
-        "cost": 2540.0,
-        "template": "DYK_BL",
-        "seg_name": "BL_5Cr_25Cr_DB"
-      }
-    ]
+    "top_campaigns": []
   },
   "deep_campaigns": [
     {
@@ -5487,7 +5278,7 @@
       "is_ms_nov": true,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring Discuss with personal Mob account manger Chetan he is Manufeture of Pharmasutical business turn over 46-44 cr DIP Due to war situation or tariff roi pf inform as per policy he will confirm monday meeting time ring client said he will confirm dirctor call back day after tomorrow cx still not discuss with director and want to confirm tomorrow whether do a meeting or not. RINGING DIRECT CALL- RINGING ringing ringing direct call- ringing ringing ringing RINGING ringing busy direct call-ringing ringing ringing busy busy ringing ringing ringing busy ringing RINGING busy busy busy ringing ringing ringing ringing"
+      "notes": "Ring Discuss with personal Mob account manger Chetan he is Manufeture of Pharmasutical business turn over 46-44 cr DIP Due to war situation or tariff roi pf inform as per policy he will confirm monday meeting time ring client said he will confirm dirctor call back day after tomorrow cx still not discuss with director and want to confirm tomorrow whether do a meeting or not. RINGING DIRECT CALL- RINGING ringing ringing direct call- ringing ringing ringing RINGING ringing busy direct call-ringing ringing ringing busy busy ringing ringing ringing busy ringing RINGING busy busy busy ringing ringing ringing ringing ringing"
     },
     {
       "lead_id": "56632599",
@@ -6687,7 +6478,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off switched off Switch off Switch off Switch off , ringing Switch off Switch off switched off Switch off Switch off Switch off switched off Switch off"
+      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off switched off Switch off Switch off Switch off , ringing Switch off Switch off switched off Switch off Switch off Switch off switched off Switch off switched off"
     },
     {
       "lead_id": "56395472",
@@ -7191,7 +6982,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy busy busy direct call- busy not reachable BUSY busy busy busy busy busy busy busy busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy busy busy direct call- busy not reachable BUSY busy busy busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "56769664",
@@ -7311,7 +7102,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded call forwarded busy AI- call forwarded busy AI- call forwarded AI- call forwarded busy ringing busy ringing ringing call forwarded ringing not reachable busy busy busy ringing busy"
+      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded call forwarded busy AI- call forwarded busy AI- call forwarded AI- call forwarded busy ringing busy ringing ringing call forwarded ringing not reachable busy busy busy ringing busy busy"
     },
     {
       "lead_id": "57022181",
@@ -7335,7 +7126,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing ringing busy busy busy busy not reachable busy busy busy busy"
+      "notes": "RING ring RING, ring, RING, ring busy ringing busy ringing busy busy busy busy busy busy busy busy busy ringing ringing busy busy busy busy not reachable busy busy busy busy busy"
     },
     {
       "lead_id": "57022211",
@@ -7911,7 +7702,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing RINGING busy ringing ringing busy ringing busy ringing ringing busy busy busy call forwarded busy busy busy busy"
+      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing RINGING busy ringing ringing busy ringing busy ringing ringing busy busy busy call forwarded busy busy busy busy busy"
     },
     {
       "lead_id": "56715697",
@@ -8247,7 +8038,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing ringing busy busy ringing ringing busy busy ringing busy"
+      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing ringing busy busy ringing ringing busy busy ringing busy busy busy busy"
     },
     {
       "lead_id": "56671501",
@@ -8295,7 +8086,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm not reachable Call forwarded busy busy busy switched off busy call received and disconnected by cx call received and disconnected by cx busy"
+      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm not reachable Call forwarded busy busy busy switched off busy call received and disconnected by cx call received and disconnected by cx busy busy"
     },
     {
       "lead_id": "56770512",
@@ -8367,7 +8158,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy busy ringing busy direct call-ringing ringing ringing ringing  ringing busy ringing ringing ringing ringing ringing"
+      "notes": "busy ringing not reachable ringing ringing ringing not reachable direct call- ringing ringing busy busy ringing busy direct call-ringing ringing ringing ringing  ringing busy ringing ringing ringing ringing ringing call ended"
     },
     {
       "lead_id": "56423000",
@@ -8463,7 +8254,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing busy ringing busy on another call ringing busy RINGING"
+      "notes": "call back after sometime, RING, ring, ring, ring, ring, not reach discussed with partner last year turnover-85 cr current year-150 cr nob-distributor of chemicals pitched for PID ROI-14-15% Notes: cx is ROI SENSITIVE LOOKING FOR 9.5% let we check in SID ringing RINGING direct call- ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing busy ringing busy on another call ringing busy RINGING busy"
     },
     {
       "lead_id": "56707388",
@@ -8607,7 +8398,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing ringing not reachable ringing busy ringing busy busy ringing ringing cx told share me details on whatsapp after that we discuss busy ringing"
+      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing ringing not reachable ringing busy ringing busy busy ringing ringing cx told share me details on whatsapp after that we discuss busy ringing busy"
     },
     {
       "lead_id": "56984199",
@@ -8847,7 +8638,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call received and disconnected by cx during introductions ringing ringing not reachable call received and disconnected by cx during introduction call forwarded call received and disconnected by cx during introductions call received and disconnected by cx during introductions ringing ringing RINGING RINGING busy direct call- call received and disconnected by cx during introduction ringing ringing ringing ringing not reachable not reachable ringing ringing call received and disconnected by cx busy ringing busy not reachable ringing not reachable"
+      "notes": "ringing call received and disconnected by cx during introductions ringing ringing not reachable call received and disconnected by cx during introduction call forwarded call received and disconnected by cx during introductions call received and disconnected by cx during introductions ringing ringing RINGING RINGING busy direct call- call received and disconnected by cx during introduction ringing ringing ringing ringing not reachable not reachable ringing ringing call received and disconnected by cx busy ringing busy not reachable ringing not reachable ringing"
     },
     {
       "lead_id": "57200143",
@@ -8871,7 +8662,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
+      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
     },
     {
       "lead_id": "56402182",
@@ -9039,7 +8830,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY call forwarded busy busy ringing ringing call forwarded call forwarded busy call forwarded call forwarded call forwarded ringing"
+      "notes": "cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th cx confirmed on whatsapp and want call back on 13th Busy , Call Disconnect call forwarded busy call forwarded direct call - call forwarded call forwarded call forwarded RINGING call forwarded call forwarded call forwarded busy call forwarded busy call forwarded call forwarded call forwarded not reachable ringing call forwarded call forwarded BUSY call forwarded busy busy ringing ringing call forwarded call forwarded busy call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction"
     },
     {
       "lead_id": "56705029",
@@ -9303,7 +9094,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended call ended switched off switched off switched off switched off switched off busy switched off ringing busy busy"
+      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended call ended switched off switched off switched off switched off switched off busy switched off ringing busy busy busy busy"
     },
     {
       "lead_id": "56876517",
@@ -9399,7 +9190,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable busy call ended not reachable not reachable BUSY DIRECT CALL- RINGING ringing not reachable ringing busy not reachable not reachable Direct call last year turnover-80 cr nob- pet foods cx want call back on monday at 12pm not reachable not reachable direct call- just brief about the company F.Y-24-25-33 CR F.Y-25-26-74 CR Current year projection- more than 100 cr looking for 10-20 cr not interested in 1-2 cr will do a conference call with srinath accordingly will scheduled a meeting ringing"
+      "notes": "RING ring RING ring RING, ring, ring RINGING not reachable busy not reachable busy call ended not reachable not reachable BUSY DIRECT CALL- RINGING ringing not reachable ringing busy not reachable not reachable Direct call last year turnover-80 cr nob- pet foods cx want call back on monday at 12pm not reachable not reachable direct call- just brief about the company F.Y-24-25-33 CR F.Y-25-26-74 CR Current year projection- more than 100 cr looking for 10-20 cr not interested in 1-2 cr will do a conference call with srinath accordingly will scheduled a meeting ringing busy"
     },
     {
       "lead_id": "56876521",
@@ -9735,7 +9526,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY busy busy busy busy busy busy on another call busy ringing ringing ringing not reachable ringing busy busy busy busy ringing ringing busy call forwarded"
+      "notes": "busy busy switched off busy busy busy , Ringing , Ringing busy ringing ringing busy busy ringing discussed with Manish taking care of sales  last year turnover- 112 cr current year projection-150cr Nob-manufacturing and trading of steel  Pitched for PID ROI-13-155 Cx is interested to meet on wednesday in 2nd half to discuss in detail about product. meeting will be scheduled once office location received on whatsapp busy busy BUSY BUSY DIRECT CALL- BUSY BUSY busy busy busy busy busy busy on another call busy ringing ringing ringing not reachable ringing busy busy busy busy ringing ringing busy call forwarded busy"
     },
     {
       "lead_id": "56861429",
@@ -10868,7 +10659,7 @@
     {
       "lead_id": "56773056",
       "lsq_id": "720856",
-      "name": "Naresh Kumar .",
+      "name": "Naresh Kumar",
       "phone": "—",
       "company": "OBGENIX SOFTWARE PRIVATE LIMITED",
       "turnover": "Above ₹25 Cr",
@@ -10887,7 +10678,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not answered Ring Discuss with personal mob client said he is Lighting trader turn over 1.5 to 1 cr dip we cannot any fund as per policy   voice issue cx side call dis cx is buys call ringing -cx is switch off -"
+      "notes": "not answered Ring Discuss with personal mob client said he is Lighting trader turn over 1.5 to 1 cr dip we cannot any fund as per policy   voice issue cx side call dis cx is buys call ringing -cx is switch off -call ringing -"
     },
     {
       "lead_id": "56774230",
@@ -11223,7 +11014,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing ringing busy ringing ringing ringing busy busy busy busy ringing ringing direct call- cx is on the way and want call back after 1 hrs busy ringing ringing busy ringing busy ringing ringing busy ringing"
+      "notes": "busy ringing ringing busy ringing ringing ringing busy busy busy busy ringing ringing direct call- cx is on the way and want call back after 1 hrs busy ringing ringing busy ringing busy ringing ringing busy ringing busy"
     },
     {
       "lead_id": "57120272",
@@ -11415,7 +11206,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back cx want call back on friday busy ringing busy busy busy call received and disconnected by cx ringing busy busy"
+      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back cx want call back on friday busy ringing busy busy busy call received and disconnected by cx ringing busy busy ringing"
     },
     {
       "lead_id": "57864916",
@@ -11439,7 +11230,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable not reachable busy not reachable call ended busy busy busy busy busy busy"
+      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable not reachable busy not reachable call ended busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "57864988",
@@ -11780,7 +11571,7 @@
     {
       "lead_id": "57865588",
       "lsq_id": "",
-      "name": "Sasmita kumari panigrahi .",
+      "name": "Sasmita kumari panigrahi",
       "phone": "—",
       "company": "Swagat transport",
       "turnover": "Above ₹25 Cr",
@@ -11799,7 +11590,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Number busy switch off - cx not answering the call - call ringing - call ringing - ring ringing -  call back  busy  busy call ringing cx is busy - call ringing -"
+      "notes": "Number busy switch off - cx not answering the call - call ringing - call ringing - ring ringing -  call back  busy  busy call ringing cx is busy - call ringing -cx disconnect the call -"
     },
     {
       "lead_id": "57865589",
@@ -12423,7 +12214,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introductions ringing ringing busy ringing busy ringing ringing ringing busy ringing ringing ringing ringing ringing call disconnected due to network issue not reachable ringing ringing ringing"
+      "notes": "call received and disconnected by cx during introductions ringing ringing busy ringing busy ringing ringing ringing busy ringing ringing ringing ringing ringing call disconnected due to network issue not reachable ringing ringing ringing busy"
     },
     {
       "lead_id": "57868280",
@@ -13119,7 +12910,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing call disconnected due to network issue not reachable cx is not comfortable on call to discuss and told will visit our office and shared details to srinivas ringing ringing busy ringing not reachable ringing busy busy ringing ringing"
+      "notes": "cx want call back after 1 hrs not reachable call received and disconnected by cx Due to network issue call disconnected and cx told will connect you after 30 mins ringing ringing ringing busy busy ringing call disconnected due to network issue not reachable cx is not comfortable on call to discuss and told will visit our office and shared details to srinivas ringing ringing busy ringing not reachable ringing busy busy ringing ringing cx dont want to discuss on call and want to do a in person meeting only"
     },
     {
       "lead_id": "58277844",
@@ -13143,7 +12934,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring busy busy   ring busy cx not answering the call -cx disconnected the call - call ringing cx number invalid - cx back"
+      "notes": "ring busy busy   ring busy cx not answering the call -cx disconnected the call - call ringing cx number invalid - cx back cx disconnect the call -"
     },
     {
       "lead_id": "56401688",
@@ -13311,7 +13102,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing ringing RINGING busy busy ringing ringing busy ringing ringing ringing"
+      "notes": "ringing ringing ringing RINGING busy busy ringing ringing busy ringing ringing ringing ringing"
     },
     {
       "lead_id": "57112624",
@@ -13412,7 +13203,7 @@
     {
       "lead_id": "58512006",
       "lsq_id": "",
-      "name": "Karan goel .",
+      "name": "Karan Goel",
       "phone": "—",
       "company": "Kmg rolling pvt ltd",
       "turnover": "Above ₹25 Cr",
@@ -13431,7 +13222,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX ROI WANT 10% ] CALL RINGING -CALL DISCONNECTED -"
+      "notes": "CX ROI WANT 10% ] CALL RINGING -CALL DISCONNECTED -CALL RINGING -"
     },
     {
       "lead_id": "58512008",
@@ -14007,12 +13798,12 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable direct call- cx want call back after 10 mins ringing direct call- busy busy direct call-ringing busy busy busy busy ringing busy"
+      "notes": "not reachable direct call- cx want call back after 10 mins ringing direct call- busy busy direct call-ringing busy busy busy busy ringing busy busy"
     },
     {
       "lead_id": "58539796",
       "lsq_id": "454505",
-      "name": "Jyoti Gupta .",
+      "name": "Jyoti Gupta",
       "phone": "—",
       "company": "SHREEKANTH INFOTECH",
       "turnover": "Above ₹25 Cr",
@@ -14031,7 +13822,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "CX DISCONNECT THE CALL VOICE MAIL VOICE MAIL VOICE MAIL"
+      "notes": "CX DISCONNECT THE CALL VOICE MAIL VOICE MAIL VOICE MAIL CALL RINGING -"
     },
     {
       "lead_id": "58546064",
@@ -14079,7 +13870,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded call forwarded call forwarded call forwarded call forwarded ringing ringing"
+      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded call forwarded call forwarded call forwarded call forwarded ringing ringing  busy"
     },
     {
       "lead_id": "58566446",
@@ -14151,7 +13942,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "BUSY RINGING Just brief about the company and cx want call back after 2pm today ringing ringing busy ringing"
+      "notes": "BUSY RINGING Just brief about the company and cx want call back after 2pm today ringing ringing busy ringing busy"
     },
     {
       "lead_id": "58722853",
@@ -14367,7 +14158,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy Direct call-busy busy busy direct call-ringing busy busy busy busy BUSY busy busy busy busy busy busy busy"
+      "notes": "busy busy Direct call-busy busy busy direct call-ringing busy busy busy busy BUSY busy busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "58349972",
@@ -14391,7 +14182,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call ended number not on whatsapp call ended call ended call ended call ended call ended not reachable call ended not reachable not reachable not reachable call ended call ended call ended call ended"
+      "notes": "call ended number not on whatsapp call ended call ended call ended call ended call ended not reachable call ended not reachable not reachable not reachable call ended call ended call ended call ended call ended"
     },
     {
       "lead_id": "58564950",
@@ -15183,7 +14974,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy ringing busy not reachable busy busy BUSY direct call-busy busy ringing busy busy busy busy busy busy busy busy busy busy busy busy busy"
+      "notes": "busy busy ringing busy not reachable busy busy BUSY direct call-busy busy ringing busy busy busy busy busy busy busy busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "57662694",
@@ -15423,7 +15214,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy busy not accepting call not reachable busy busy ringing busy not accepting call not reachable not accepting call not accepting call"
+      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy busy not accepting call not reachable busy busy ringing busy not accepting call not reachable not accepting call not accepting call not reachable"
     },
     {
       "lead_id": "57816777",
@@ -15476,7 +15267,7 @@
     {
       "lead_id": "57816823",
       "lsq_id": "",
-      "name": "Ashok mahantappa kotrannavar .",
+      "name": "Ashok mahantappa kotrannavar",
       "phone": "—",
       "company": "Sangameshwar traders bagalkote",
       "turnover": "Above ₹25 Cr",
@@ -15495,7 +15286,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable cx side call dis  not reachable busy busy cx disconnect the call - call ringing -cx disconnect the call -cx disconnect the call -call ringing -"
+      "notes": "not reachable not reachable cx side call dis  not reachable busy busy cx disconnect the call - call ringing -cx disconnect the call -cx disconnect the call -call ringing --call ringing -"
     },
     {
       "lead_id": "57816825",
@@ -15519,7 +15310,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy ringing ringing ringing ringing ringing ringing not reachable not reachable ringing ringing ringing ringing ringing ringing"
+      "notes": "busy ringing ringing ringing ringing ringing ringing not reachable not reachable ringing ringing ringing ringing ringing ringing ringing"
     },
     {
       "lead_id": "57978186",
