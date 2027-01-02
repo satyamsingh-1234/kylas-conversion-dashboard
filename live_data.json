@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Jan-2027 05:51:43 PM",
-  "updated_at_iso": "2027-01-02T17:51:43.872556+05:30",
+  "timestamp": "02-Jan-2027 06:06:35 PM",
+  "updated_at_iso": "2027-01-02T18:06:35.397062+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -7102,7 +7102,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded call forwarded busy AI- call forwarded busy AI- call forwarded AI- call forwarded busy ringing busy ringing ringing call forwarded ringing not reachable busy busy busy ringing busy busy busy"
+      "notes": "RING ring, ring, ring  RING busy not reachable ringing AI assistance se baat hua hau ringing call forwarded call forwarded busy AI- call forwarded busy AI- call forwarded AI- call forwarded busy ringing busy ringing ringing call forwarded ringing not reachable busy busy busy ringing busy busy busy busy"
     },
     {
       "lead_id": "57022181",
@@ -8662,7 +8662,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
+      "notes": "not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable not reachable"
     },
     {
       "lead_id": "56402182",
@@ -13102,7 +13102,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing ringing RINGING busy busy ringing ringing busy ringing ringing ringing ringing ringing"
+      "notes": "ringing ringing ringing RINGING busy busy ringing ringing busy ringing ringing ringing ringing ringing not reachable"
     },
     {
       "lead_id": "57112624",
@@ -14182,7 +14182,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call ended number not on whatsapp call ended call ended call ended call ended call ended not reachable call ended not reachable not reachable not reachable call ended call ended call ended call ended call ended call ended"
+      "notes": "call ended number not on whatsapp call ended call ended call ended call ended call ended not reachable call ended not reachable not reachable not reachable call ended call ended call ended call ended call ended call ended call ended"
     },
     {
       "lead_id": "58564950",
@@ -15214,7 +15214,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy busy not accepting call not reachable busy busy ringing busy not accepting call not reachable not accepting call not accepting call not reachable busy"
+      "notes": "busy not accepting call busy busy busy direct call-busy busy busy busy busy busy not accepting call not reachable busy busy ringing busy not accepting call not reachable not accepting call not accepting call not reachable busy not reachable"
     },
     {
       "lead_id": "57816777",
