@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Jan-2027 04:21:25 PM",
-  "updated_at_iso": "2027-01-02T16:21:25.115105+05:30",
+  "timestamp": "02-Jan-2027 04:35:49 PM",
+  "updated_at_iso": "2027-01-02T16:35:49.912477+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -8398,7 +8398,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing ringing not reachable ringing busy ringing busy busy ringing ringing cx told share me details on whatsapp after that we discuss busy ringing busy"
+      "notes": "RING, ring, RING, ring, ring ringing ringing ringing busy busy ringing busy busy busy busy busy ringing ringing not reachable ringing busy ringing busy busy ringing ringing cx told share me details on whatsapp after that we discuss busy ringing busy busy"
     },
     {
       "lead_id": "56984199",
@@ -11206,7 +11206,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back cx want call back on friday busy ringing busy busy busy call received and disconnected by cx ringing busy busy ringing"
+      "notes": "during introduction cx want call back tomorrow between 1-2pm busy call received but not getting response from cx side busy busy cx want call back after 2 days ringing ringing call received and disconnected by cx call disconnected by cx in between call and try direct call- cx told i will do a call back cx want call back on friday busy ringing busy busy busy call received and disconnected by cx ringing busy busy ringing ringing"
     },
     {
       "lead_id": "57864916",
@@ -13942,7 +13942,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "BUSY RINGING Just brief about the company and cx want call back after 2pm today ringing ringing busy ringing busy"
+      "notes": "BUSY RINGING Just brief about the company and cx want call back after 2pm today ringing ringing busy ringing busy ringing"
     },
     {
       "lead_id": "58722853",
