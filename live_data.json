@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Jan-2027 05:24:43 PM",
-  "updated_at_iso": "2027-01-02T17:24:43.340989+05:30",
+  "timestamp": "02-Jan-2027 05:37:25 PM",
+  "updated_at_iso": "2027-01-02T17:37:25.649255+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -25,7 +25,7 @@
       "Meeting Scheduled": 29,
       "Not Connected (New Lead Lending)": 71,
       "File Login on LoS": 6,
-      "In Discussion (Lending)": 34,
+      "In Discussion (Lending)": 33,
       "Interested to Meet": 5,
       "New Lead Lending": 5,
       "Interested for KYC": 5,
@@ -34,7 +34,8 @@
       "Not interested": 2,
       "Renewal": 1,
       "Won": 1,
-      "File login on LoS": 1
+      "File login on LoS": 1,
+      "Pre-Approved Run (Thor)": 1
     },
     "pid_vs_bl": {
       "pid": 430,
@@ -8878,7 +8879,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy ringing busy busy busy busy busy BUSY busy cx business correspond to bank discount and financial service"
+      "notes": "ring RING, ring, RING, ring ringing not reachable ringing busy busy busy busy ringing call forwarded RINGING busy ringing busy ringing busy busy busy busy busy BUSY busy cx business correspond to bank discount and financial service ringing"
     },
     {
       "lead_id": "56709472",
@@ -13500,7 +13501,7 @@
       "campaign": "PID_Database_25Cr_100Cr_21stDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "In Discussion (Lending)",
+      "stage": "Pre-Approved Run (Thor)",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -13510,7 +13511,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Busy"
+      "notes": "Busy ,  Discussed with Owner Mr. Kurakula Kamalakar regarding PayLater. Customer is engaged in the manufacturing of packaging products, with an annual turnover of 25 Cr. Meeting is scheduled for Monday at 12:00 PM."
     },
     {
       "lead_id": "56720028",
