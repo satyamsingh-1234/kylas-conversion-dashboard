@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Jan-2027 03:22:00 PM",
-  "updated_at_iso": "2027-01-02T15:22:00.207183+05:30",
+  "timestamp": "02-Jan-2027 03:37:13 PM",
+  "updated_at_iso": "2027-01-02T15:37:13.637864+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -6478,7 +6478,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off switched off Switch off Switch off Switch off , ringing Switch off Switch off switched off Switch off Switch off Switch off switched off Switch off switched off"
+      "notes": "Switch off Switch off Switch off Switch off Switch off switched off Switch off Switch off switched off switched off busy Switch off Switch off Switch off Switch off Switch off switched off Switch off switched off Switch off Switch off Switch off , ringing Switch off Switch off switched off Switch off Switch off Switch off switched off Switch off switched off switched off"
     },
     {
       "lead_id": "56395472",
@@ -6982,7 +6982,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy busy busy direct call- busy not reachable BUSY busy busy busy busy busy busy busy busy busy"
+      "notes": "ring<br>ring<br>ring, ring, ring, ring busy busy busy busy busy busy busy busy BUSY DIRECT CALL-BUSY switched off busy not reachable busy busy busy busy direct call- busy not reachable BUSY busy busy busy busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "56769664",
@@ -7702,7 +7702,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing RINGING busy ringing ringing busy ringing busy ringing ringing busy busy busy call forwarded busy busy busy busy busy"
+      "notes": "ringing call forwarded ringing call forwarded call forwarded call forwarded call forwarded ringing call received and disconnected by cx during introduction call received and disconnected by cx during introduction ringing ringing ringing RINGING busy ringing ringing busy ringing busy ringing ringing busy busy busy call forwarded busy busy busy busy busy busy"
     },
     {
       "lead_id": "56715697",
@@ -8038,7 +8038,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing ringing busy busy ringing ringing busy busy ringing busy busy busy busy"
+      "notes": "ring ring ring ringing...no response CALL FORWARDED RINGING CALL FORWARDED ringing busy call forwarded call forwarded call forwarded busy ringing busy ringing busy ringing ringing busy busy ringing ringing busy busy ringing busy busy busy busy ringing"
     },
     {
       "lead_id": "56671501",
@@ -8086,7 +8086,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm not reachable Call forwarded busy busy busy switched off busy call received and disconnected by cx call received and disconnected by cx busy busy"
+      "notes": "call received and disconnected by cx during introduction call received and disconnected by cx busy not reachable ringing call received and disconnected by cx during introduction busy call received and disconnected by cx busy ringing busy busy ringing call forwarded cx want  call back tomorrow after 12pm not reachable Call forwarded busy busy busy switched off busy call received and disconnected by cx call received and disconnected by cx busy busy ringing"
     },
     {
       "lead_id": "56770512",
@@ -9094,7 +9094,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended call ended switched off switched off switched off switched off switched off busy switched off ringing busy busy busy busy"
+      "notes": "ringing ringing ringing ringing busy busy , Busy busy not reachable busy busy RINGING ringing busy direct call-ringing Busy ringing ringing BUSY busy busy busy busy ringing ringing call ended call ended switched off switched off switched off switched off switched off busy switched off ringing busy busy busy busy not reachable"
     },
     {
       "lead_id": "56876517",
@@ -11230,7 +11230,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable not reachable busy not reachable call ended busy busy busy busy busy busy busy"
+      "notes": "busy just brief about the company cx want call back on monday at 11am ringing busy busy busy ringing busy call received and disconnected  by cx during introduction not reachable not reachable busy not reachable call ended busy busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "57864988",
@@ -12214,7 +12214,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call received and disconnected by cx during introductions ringing ringing busy ringing busy ringing ringing ringing busy ringing ringing ringing ringing ringing call disconnected due to network issue not reachable ringing ringing ringing busy"
+      "notes": "call received and disconnected by cx during introductions ringing ringing busy ringing busy ringing ringing ringing busy ringing ringing ringing ringing ringing call disconnected due to network issue not reachable ringing ringing ringing busy busy on another call"
     },
     {
       "lead_id": "57868280",
@@ -13870,7 +13870,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded call forwarded call forwarded call forwarded call forwarded ringing ringing  busy"
+      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded call forwarded call forwarded call forwarded call forwarded ringing ringing  busy busy"
     },
     {
       "lead_id": "58566446",
