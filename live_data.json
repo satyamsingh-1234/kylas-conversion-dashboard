@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Jan-2027 03:37:13 PM",
-  "updated_at_iso": "2027-01-02T15:37:13.637864+05:30",
+  "timestamp": "02-Jan-2027 03:52:06 PM",
+  "updated_at_iso": "2027-01-02T15:52:06.648230+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -13870,7 +13870,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded call forwarded call forwarded call forwarded call forwarded ringing ringing  busy busy"
+      "notes": "call forwarded not reachable direct call- not reachable busy call forwarded call forwarded call forwarded call forwarded call forwarded ringing ringing  busy busy call forwarded"
     },
     {
       "lead_id": "58566446",
@@ -14974,7 +14974,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "busy busy ringing busy not reachable busy busy BUSY direct call-busy busy ringing busy busy busy busy busy busy busy busy busy busy busy busy busy busy"
+      "notes": "busy busy ringing busy not reachable busy busy BUSY direct call-busy busy ringing busy busy busy busy busy busy busy busy busy busy busy busy busy busy busy"
     },
     {
       "lead_id": "57662694",
