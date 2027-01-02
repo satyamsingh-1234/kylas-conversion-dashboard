@@ -1,6 +1,6 @@
 {
-  "timestamp": "02-Jan-2027 01:10:21 PM",
-  "updated_at_iso": "2027-01-02T13:10:21.262997+05:30",
+  "timestamp": "02-Jan-2027 01:27:13 PM",
+  "updated_at_iso": "2027-01-02T13:27:13.671847+05:30",
   "sync_source": "Kylas CRM REST API (api.kylas.io/v1) - Live Auto-Sync",
   "kpis": {
     "total_sent": "1,078,008",
@@ -19,11 +19,11 @@
     "cost_ms": "₹721",
     "cost_fl": "₹3846",
     "kylas_stages": {
-      "Not Interested": 151,
+      "Not Interested": 152,
       "Disqualified": 72,
       "Meeting Done": 90,
       "Meeting Scheduled": 29,
-      "Not Connected (New Lead Lending)": 72,
+      "Not Connected (New Lead Lending)": 71,
       "File Login on LoS": 6,
       "In Discussion (Lending)": 34,
       "Interested to Meet": 5,
@@ -13534,7 +13534,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Ring Ring Ring"
+      "notes": "Ring Ring Ring Ring"
     },
     {
       "lead_id": "56754671",
@@ -15396,7 +15396,7 @@
       "campaign": "PID_TReDs_Audience_BBB-&Above_22ndDec26",
       "is_pid": true,
       "product": "PID (>25 Cr)",
-      "stage": "Not Connected (New Lead Lending)",
+      "stage": "Not Interested",
       "meet_time": "",
       "meet_done": "",
       "file_login": "",
@@ -15406,7 +15406,7 @@
       "is_ms_nov": false,
       "is_md_nov": false,
       "is_fl_nov": false,
-      "notes": "Disc the call 2 times No busy , ringing"
+      "notes": "Disc the call 2 times No busy , ringing client said no need to loan"
     },
     {
       "lead_id": "58756469",
